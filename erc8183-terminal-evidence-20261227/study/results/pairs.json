@@ -1,0 +1,1670 @@
+{
+  "untilSettlement": {
+    "H12-H32": {
+      "H12": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            94,
+            "S",
+            "WAIT",
+            "A",
+            90,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            95,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C95"
+      },
+      "H32": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            95,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            95,
+            "N1",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            97,
+            "S",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C95"
+      },
+      "sameEvaluatorInput": true,
+      "sameFinalBalances": true
+    },
+    "H12-H4": {
+      "H12": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            94,
+            "S",
+            "WAIT",
+            "A",
+            90,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            95,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C95"
+      },
+      "H4": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            97,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C97"
+      },
+      "sameEvaluatorInput": true,
+      "sameFinalBalances": true
+    },
+    "H17-H18": {
+      "H17": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            97,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C97"
+      },
+      "H18": {
+        "balances": [
+          100,
+          0,
+          0
+        ],
+        "callsFrom94": [
+          [
+            97,
+            "S",
+            "NO_VERDICT",
+            "A",
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            101,
+            "F",
+            "REFUND",
+            "A",
+            0,
+            1,
+            0,
+            5,
+            100,
+            0,
+            0
+          ]
+        ],
+        "roundVote": null,
+        "terminal": "F101"
+      },
+      "sameEvaluatorInput": false,
+      "sameFinalBalances": false
+    },
+    "H32-H33": {
+      "H32": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            95,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            95,
+            "N1",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            97,
+            "S",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C95"
+      },
+      "H33": {
+        "balances": [
+          100,
+          0,
+          0
+        ],
+        "callsFrom94": [
+          [
+            95,
+            "N1",
+            "CONFLICT",
+            "A",
+            90,
+            1,
+            1,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            95,
+            "S",
+            "VOID",
+            "A",
+            90,
+            1,
+            1,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            97,
+            "S",
+            "VOID",
+            "A",
+            90,
+            1,
+            1,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            1,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            101,
+            "F",
+            "REFUND",
+            "A",
+            90,
+            1,
+            1,
+            5,
+            100,
+            0,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "F101"
+      },
+      "sameEvaluatorInput": false,
+      "sameFinalBalances": false
+    },
+    "H4-H13": {
+      "H13": {
+        "balances": [
+          100,
+          0,
+          0
+        ],
+        "callsFrom94": [
+          [
+            100,
+            "S",
+            "EXPIRED",
+            "A",
+            90,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            101,
+            "F",
+            "REFUND",
+            "A",
+            90,
+            1,
+            0,
+            5,
+            100,
+            0,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "F101"
+      },
+      "H4": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            97,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C97"
+      },
+      "sameEvaluatorInput": true,
+      "sameFinalBalances": false
+    },
+    "H4-H36": {
+      "H36": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            99,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C99"
+      },
+      "H4": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            97,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C97"
+      },
+      "sameEvaluatorInput": true,
+      "sameFinalBalances": true
+    },
+    "H5-H14": {
+      "H14": {
+        "balances": [
+          100,
+          0,
+          0
+        ],
+        "callsFrom94": [
+          [
+            100,
+            "S",
+            "EXPIRED",
+            "A",
+            90,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            101,
+            "F",
+            "REFUND",
+            "A",
+            90,
+            1,
+            0,
+            5,
+            100,
+            0,
+            0
+          ]
+        ],
+        "roundVote": false,
+        "terminal": "F101"
+      },
+      "H5": {
+        "balances": [
+          100,
+          0,
+          0
+        ],
+        "callsFrom94": [
+          [
+            97,
+            "S",
+            "REJECT",
+            "A",
+            90,
+            1,
+            0,
+            4,
+            100,
+            0,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            4,
+            100,
+            0,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            4,
+            100,
+            0,
+            0
+          ]
+        ],
+        "roundVote": false,
+        "terminal": "R97"
+      },
+      "sameEvaluatorInput": true,
+      "sameFinalBalances": true
+    }
+  },
+  "window": {
+    "H12-H32": {
+      "H12": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            94,
+            "S",
+            "WAIT",
+            "A",
+            90,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            95,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C95"
+      },
+      "H32": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            95,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            95,
+            "N1",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            97,
+            "S",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C95"
+      },
+      "sameEvaluatorInput": true,
+      "sameFinalBalances": true
+    },
+    "H12-H4": {
+      "H12": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            94,
+            "S",
+            "WAIT",
+            "A",
+            90,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            95,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C95"
+      },
+      "H4": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            97,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C97"
+      },
+      "sameEvaluatorInput": true,
+      "sameFinalBalances": true
+    },
+    "H17-H18": {
+      "H17": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            97,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C97"
+      },
+      "H18": {
+        "balances": [
+          100,
+          0,
+          0
+        ],
+        "callsFrom94": [
+          [
+            97,
+            "S",
+            "NO_VERDICT",
+            "A",
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            101,
+            "F",
+            "REFUND",
+            "A",
+            0,
+            1,
+            0,
+            5,
+            100,
+            0,
+            0
+          ]
+        ],
+        "roundVote": null,
+        "terminal": "F101"
+      },
+      "sameEvaluatorInput": false,
+      "sameFinalBalances": false
+    },
+    "H32-H33": {
+      "H32": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            95,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            95,
+            "N1",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            97,
+            "S",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C95"
+      },
+      "H33": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            95,
+            "N1",
+            "LATE_EVIDENCE",
+            "A",
+            90,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            95,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            97,
+            "S",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C95"
+      },
+      "sameEvaluatorInput": true,
+      "sameFinalBalances": true
+    },
+    "H4-H13": {
+      "H13": {
+        "balances": [
+          100,
+          0,
+          0
+        ],
+        "callsFrom94": [
+          [
+            100,
+            "S",
+            "EXPIRED",
+            "A",
+            90,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            101,
+            "F",
+            "REFUND",
+            "A",
+            90,
+            1,
+            0,
+            5,
+            100,
+            0,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "F101"
+      },
+      "H4": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            97,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C97"
+      },
+      "sameEvaluatorInput": true,
+      "sameFinalBalances": false
+    },
+    "H4-H36": {
+      "H36": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            99,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C99"
+      },
+      "H4": {
+        "balances": [
+          0,
+          100,
+          0
+        ],
+        "callsFrom94": [
+          [
+            97,
+            "S",
+            "COMPLETE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            3,
+            0,
+            100,
+            0
+          ]
+        ],
+        "roundVote": true,
+        "terminal": "C97"
+      },
+      "sameEvaluatorInput": true,
+      "sameFinalBalances": true
+    },
+    "H5-H14": {
+      "H14": {
+        "balances": [
+          100,
+          0,
+          0
+        ],
+        "callsFrom94": [
+          [
+            100,
+            "S",
+            "EXPIRED",
+            "A",
+            90,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            2,
+            0,
+            0,
+            100
+          ],
+          [
+            101,
+            "F",
+            "REFUND",
+            "A",
+            90,
+            1,
+            0,
+            5,
+            100,
+            0,
+            0
+          ]
+        ],
+        "roundVote": false,
+        "terminal": "F101"
+      },
+      "H5": {
+        "balances": [
+          100,
+          0,
+          0
+        ],
+        "callsFrom94": [
+          [
+            97,
+            "S",
+            "REJECT",
+            "A",
+            90,
+            1,
+            0,
+            4,
+            100,
+            0,
+            0
+          ],
+          [
+            100,
+            "E",
+            "OBSERVE",
+            "A",
+            90,
+            1,
+            0,
+            4,
+            100,
+            0,
+            0
+          ],
+          [
+            101,
+            "F",
+            "TERMINAL",
+            "A",
+            90,
+            1,
+            0,
+            4,
+            100,
+            0,
+            0
+          ]
+        ],
+        "roundVote": false,
+        "terminal": "R97"
+      },
+      "sameEvaluatorInput": true,
+      "sameFinalBalances": true
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "collector": "https://github.com/pipavlo82/erc8373-independent-review/blob/c3e2f5d3e02b0a02fc4a6817b232e031918293f6/erc8183-vote-accepted-20261227/study/capture.py#L146-L173",
+  "core": "https://github.com/pipavlo82/erc8373-independent-review/blob/6742ae5b97c697e906d7cd78ed9386b9146ec375/erc8183-revision-authority-20261227/study/vendor/erc8183-reference/contracts/ACPCore.sol#L185-L270",
+  "discussion": {
+    "author": "ThoughtProof",
+    "bodySHA256": "100262b242938abf0094ca09333b0a5fb964253181849083faee518fb00dea00",
+    "createdAt": "2026-12-27T18:41:06.592Z",
+    "id": 79702,
+    "url": "https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902/534",
+    "version": 1
+  },
+  "evaluator": "https://github.com/pipavlo82/erc8373-independent-review/blob/c3e2f5d3e02b0a02fc4a6817b232e031918293f6/erc8183-vote-accepted-20261227/study/src/Review.sol#L107-L137",
+  "harness": "https://github.com/pipavlo82/erc8373-independent-review/blob/6742ae5b97c697e906d7cd78ed9386b9146ec375/erc8183-revision-authority-20261227/study/test/Harness.t.sol#L100-L124",
+  "inputs": {
+    "evm.json": {
+      "bytes": 29567,
+      "sha256": "b7f340febad9aea9a39cd46c989d90984b754c31953db11037f3ba218cc8b17a",
+      "url": "https://github.com/pipavlo82/erc8373-independent-review/blob/6742ae5b97c697e906d7cd78ed9386b9146ec375/erc8183-revision-authority-20261227/study/results/evm.json"
+    },
+    "logs.json.gz": {
+      "bytes": 11730,
+      "sha256": "86b7bb296d0ee0f71ab5026718b6a191ff6995f9049a73a40a59cadd11c10de0",
+      "url": "https://github.com/pipavlo82/erc8373-independent-review/blob/c3e2f5d3e02b0a02fc4a6817b232e031918293f6/erc8183-vote-accepted-20261227/study/results/logs.json.gz"
+    },
+    "orders.json": {
+      "bytes": 104832,
+      "sha256": "6e872d43261a3b66f0c2903c215756be68e7cec4f1a9bafb8e606efa0f3258fb",
+      "url": "https://github.com/pipavlo82/erc8373-independent-review/blob/6742ae5b97c697e906d7cd78ed9386b9146ec375/erc8183-revision-authority-20261227/study/results/orders.json"
+    }
+  }
+}

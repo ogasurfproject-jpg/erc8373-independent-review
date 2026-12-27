@@ -1,0 +1,118 @@
+{
+  "untilSettlement": {
+    "cases": 158,
+    "evaluatorOnly": {
+      "ambiguousTerminalKinds": [
+        {
+          "H12": "C95",
+          "H13": "F101",
+          "H21": "C97",
+          "H32": "C95",
+          "H35": "C97",
+          "H36": "C99",
+          "H4": "C97"
+        },
+        {
+          "H14": "F101",
+          "H5": "R97"
+        }
+      ],
+      "distinctInputs": 81,
+      "oneKindDifferentTicks": []
+    },
+    "settleChecks": 162,
+    "settleReturns": {
+      "COMPLETE": 15,
+      "EXPIRED": 2,
+      "NO_VERDICT": 130,
+      "REJECT": 1,
+      "TERMINAL": 2,
+      "VOID": 11,
+      "WAIT": 1
+    },
+    "terminalCounts": {
+      "C": 15,
+      "F": 142,
+      "R": 1
+    },
+    "withFinalBalances": {
+      "ambiguousTerminalKinds": [
+        {
+          "H14": "F101",
+          "H5": "R97"
+        }
+      ],
+      "distinctInputs": 82,
+      "oneKindDifferentTicks": [
+        {
+          "H12": "C95",
+          "H21": "C97",
+          "H32": "C95",
+          "H35": "C97",
+          "H36": "C99",
+          "H4": "C97"
+        }
+      ]
+    }
+  },
+  "window": {
+    "cases": 158,
+    "evaluatorOnly": {
+      "ambiguousTerminalKinds": [
+        {
+          "H12": "C95",
+          "H13": "F101",
+          "H19": "C97",
+          "H21": "C97",
+          "H32": "C95",
+          "H33": "C95",
+          "H35": "C97",
+          "H36": "C99",
+          "H4": "C97"
+        },
+        {
+          "H14": "F101",
+          "H5": "R97"
+        }
+      ],
+      "distinctInputs": 81,
+      "oneKindDifferentTicks": []
+    },
+    "settleChecks": 162,
+    "settleReturns": {
+      "COMPLETE": 18,
+      "EXPIRED": 2,
+      "NO_VERDICT": 130,
+      "REJECT": 1,
+      "TERMINAL": 3,
+      "VOID": 7,
+      "WAIT": 1
+    },
+    "terminalCounts": {
+      "C": 18,
+      "F": 139,
+      "R": 1
+    },
+    "withFinalBalances": {
+      "ambiguousTerminalKinds": [
+        {
+          "H14": "F101",
+          "H5": "R97"
+        }
+      ],
+      "distinctInputs": 82,
+      "oneKindDifferentTicks": [
+        {
+          "H12": "C95",
+          "H19": "C97",
+          "H21": "C97",
+          "H32": "C95",
+          "H33": "C95",
+          "H35": "C97",
+          "H36": "C99",
+          "H4": "C97"
+        }
+      ]
+    }
+  }
+}
