@@ -1,0 +1,76 @@
+{
+  "environment_mapping": {
+    "unprefixed": "Windows 3.12.10 / cryptography 51.0.1",
+    "lf-only": "Windows 3.12.10 / cryptography 51.0.1 with a one-line change to the test restore in a separate copy",
+    "linux": "WSL2 Ubuntu 3.12.3 / cryptography 41.0.7",
+    "linux51": "WSL2 Ubuntu 3.12.3 / cryptography 51.0.1"
+  },
+  "observations": {
+    "cases": {
+      "log_sha256_lf": "8cddacd99a6c27420065b07fb83e56c2eca9bb217fec93b0ef44cfe716e82f28",
+      "last_line": "35/35 cases",
+      "methods_reported": 35
+    },
+    "core": {
+      "log_sha256_lf": "27ddef97d017922a1eeaf5efc0ca4866400ec0625f1e802b792a4d242b20049f",
+      "last_line": "OK",
+      "methods_reported": 19
+    },
+    "umbrella": {
+      "log_sha256_lf": "33b296d803a8ed26df8f0204a80b05032edc3f8793cd41f526cce820c61b6c8f",
+      "last_line": "FAILED (failures=15, errors=1)",
+      "methods_reported": 106,
+      "key_tests_ok": 10,
+      "affected_methods": [
+        "test_no_file_of_a_run_may_list_any_name_twice"
+      ]
+    },
+    "lf-only": {
+      "log_sha256_lf": "405628b43ce08e21008b9d174d0d9704b783e494c08c66b9f78e49e6d0f3d6f4",
+      "last_line": "OK",
+      "methods_reported": 106,
+      "key_tests_ok": 10,
+      "affected_methods": []
+    },
+    "linux-cases": {
+      "log_sha256_lf": "8cddacd99a6c27420065b07fb83e56c2eca9bb217fec93b0ef44cfe716e82f28",
+      "last_line": "35/35 cases",
+      "methods_reported": 35
+    },
+    "linux-core": {
+      "log_sha256_lf": "a87a5884f25b0460c5958bf161a4cf1b4a902e5bb0a6dda50707b2ab030f04cb",
+      "last_line": "OK",
+      "methods_reported": 19
+    },
+    "linux-umbrella": {
+      "log_sha256_lf": "26849d14ba3e4707c0033061bcf79abca1b3aaec1cc4206f30f0d8019915e529",
+      "last_line": "FAILED (errors=1)",
+      "methods_reported": 106,
+      "key_tests_ok": 10,
+      "affected_methods": [
+        "test_a_key_on_another_curve_is_refused"
+      ]
+    },
+    "linux51-cases": {
+      "log_sha256_lf": "8cddacd99a6c27420065b07fb83e56c2eca9bb217fec93b0ef44cfe716e82f28",
+      "last_line": "35/35 cases",
+      "methods_reported": 35
+    },
+    "linux51-core": {
+      "log_sha256_lf": "f0d0d9ab9aba2b17cd4181abdbf87f3729db223ce0ebfd0360714e199468c4b9",
+      "last_line": "OK",
+      "methods_reported": 19
+    },
+    "linux51-umbrella": {
+      "log_sha256_lf": "d72172feaa0cce63a0c196bd90e5f9a2b09fd59aca67cd53cf71aff1378ac045",
+      "last_line": "OK",
+      "methods_reported": 106,
+      "key_tests_ok": 10,
+      "affected_methods": []
+    }
+  },
+  "restore_file": "umbrella/test_names.py",
+  "original_sha256": "1f3fae66f067997faa2929dc317d902b8e021cdac40929b93058df026d7c8257",
+  "local_test_copy_sha256": "fa0e180c0482192c3f4c6b185dd19bcca519f9955ac434d981fa41f3627daab5",
+  "independent_results_sha256": "39c6b77831979a6b5a12e76ed851b21f65e4fbc9b41e68d7c560b8876b05618d"
+}

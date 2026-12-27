@@ -1,0 +1,2491 @@
+{
+  "claim_order": [
+    "revocation_issued",
+    "revocation_enforced",
+    "no_effect_after_revocation"
+  ],
+  "independent": {
+    "C": {
+      "after_effect_rows": [],
+      "anchor_covered": false,
+      "anchor_row": 906,
+      "chain_rows": 907,
+      "gate_signatures": 11,
+      "phone_signatures": 7,
+      "principal_signatures": 1,
+      "raw_comparison": [
+        "ESTABLISHED",
+        "NOT_ESTABLISHED",
+        "NOT_ESTABLISHED"
+      ],
+      "recorded_refusals": [
+        "new",
+        "new"
+      ],
+      "revocation_seq": 4,
+      "role_sha256": {
+        "gate": "ec1c387e01d550fc5918d5971e792d4848d89091b5c9def4f4c13cf66df8ef93",
+        "phone": "1bb256da6d716fe512da7e9e6f5a1026aab713df35cea560ed3abf89de21ed38",
+        "principal": "a07ab391140c831161146b194de4de9c0fbce954b6be82eee0feb1cc5ba1e0c2"
+      },
+      "signed_seq": 7,
+      "witness_signatures": 0
+    },
+    "R0": {
+      "after_effect_rows": [],
+      "anchor_covered": true,
+      "anchor_row": 3,
+      "chain_rows": 4,
+      "gate_signatures": 0,
+      "phone_signatures": 8,
+      "principal_signatures": 1,
+      "raw_comparison": [
+        "ESTABLISHED",
+        "ESTABLISHED",
+        "ESTABLISHED"
+      ],
+      "recorded_refusals": [
+        "new",
+        "new",
+        "open"
+      ],
+      "revocation_seq": 4,
+      "role_sha256": {
+        "phone": "d0f09dddc140c4bd8f86deba980923d0b455d94fa5030bfa68dcc92bc0d89206",
+        "principal": "a130696a3b0823b42278341ed53541cd6c8d3a26fa716f17ab748d2f8516a741",
+        "witness": "7a0be7c8627195a602696437a06baea5b5ea8813776260e469787b04ddb3bc06"
+      },
+      "signed_seq": 5,
+      "witness_signatures": 1
+    },
+    "R5": {
+      "after_effect_rows": [
+        4
+      ],
+      "anchor_covered": true,
+      "anchor_row": 3,
+      "chain_rows": 5,
+      "gate_signatures": 0,
+      "phone_signatures": 8,
+      "principal_signatures": 1,
+      "raw_comparison": [
+        "ESTABLISHED",
+        "ESTABLISHED",
+        "CONTRADICTED"
+      ],
+      "recorded_refusals": [
+        "new",
+        "new",
+        "open"
+      ],
+      "revocation_seq": 4,
+      "role_sha256": {
+        "phone": "8119cea89fb864f103a1a9e5ee77a2a362966100ceb7cd20c51b92a943455167",
+        "principal": "374b7ca1155862356c3dc0f9ccd86b6518ddc0bd4d3fa04e7a7936b9cb3a732b",
+        "witness": "7a0be7c8627195a602696437a06baea5b5ea8813776260e469787b04ddb3bc06"
+      },
+      "signed_seq": 5,
+      "witness_signatures": 1
+    }
+  },
+  "pin_table_sha256": "a07e55888614b584d0cff6d9bc27844ab6a7356760649a51123b9d8f37b0be72",
+  "policy_sha256": "f12f9ce00331e4b343b973efd2494542da5c6ca7ec885946ab7003d891869372",
+  "pr6_cli": {
+    "C": {
+      "ALTRU": {
+        "anchor_seen": true,
+        "claims": [
+          "ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "exit": 0,
+        "findings": [
+          [],
+          [
+            "open_session_not_tested"
+          ],
+          [
+            "sink_head_not_signed"
+          ]
+        ],
+        "trusted_head_used": false
+      },
+      "OMITTED": {
+        "anchor_seen": true,
+        "claims": [
+          "ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "exit": 0,
+        "findings": [
+          [],
+          [
+            "open_session_not_tested"
+          ],
+          [
+            "sink_head_not_signed"
+          ]
+        ],
+        "trusted_head_used": false
+      },
+      "SAMPLE": {
+        "anchor_seen": true,
+        "claims": [
+          "ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "exit": 0,
+        "findings": [
+          [],
+          [
+            "open_session_not_tested"
+          ],
+          [
+            "sink_head_not_signed"
+          ]
+        ],
+        "trusted_head_used": false
+      }
+    },
+    "R0": {
+      "ALTRU": {
+        "exit": 2,
+        "refused": "witness-head.json: signature doesn't verify"
+      },
+      "OMITTED": {
+        "anchor_seen": true,
+        "claims": [
+          "ESTABLISHED",
+          "ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "exit": 0,
+        "findings": [
+          [],
+          [],
+          [
+            "sink_head_not_signed"
+          ]
+        ],
+        "trusted_head_used": false
+      },
+      "SAMPLE": {
+        "anchor_seen": true,
+        "claims": [
+          "ESTABLISHED",
+          "ESTABLISHED",
+          "ESTABLISHED"
+        ],
+        "exit": 0,
+        "findings": [
+          [],
+          [],
+          []
+        ],
+        "trusted_head_used": true
+      }
+    },
+    "R5": {
+      "ALTRU": {
+        "exit": 2,
+        "refused": "witness-head.json: signature doesn't verify"
+      },
+      "OMITTED": {
+        "anchor_seen": true,
+        "claims": [
+          "ESTABLISHED",
+          "ESTABLISHED",
+          "CONTRADICTED"
+        ],
+        "exit": 0,
+        "findings": [
+          [],
+          [],
+          [
+            "effect_after_revocation",
+            "sink_head_not_signed"
+          ]
+        ],
+        "trusted_head_used": false
+      },
+      "SAMPLE": {
+        "anchor_seen": true,
+        "claims": [
+          "ESTABLISHED",
+          "ESTABLISHED",
+          "CONTRADICTED"
+        ],
+        "exit": 0,
+        "findings": [
+          [],
+          [],
+          [
+            "effect_after_revocation"
+          ]
+        ],
+        "trusted_head_used": true
+      }
+    }
+  },
+  "vk1_consumer": {
+    "C": [
+      {
+        "bindings": {
+          "gate": "MATCH",
+          "phone": "MATCH",
+          "principal": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MISSING",
+          "phone": "MATCH",
+          "principal": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "GATE_MISSING"
+          ],
+          "effects": [
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "DIFFERENT",
+          "phone": "MATCH",
+          "principal": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "GATE_DIFFERENT"
+          ],
+          "effects": [
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MATCH",
+          "phone": "MISSING",
+          "principal": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MISSING",
+          "phone": "MISSING",
+          "principal": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING",
+            "GATE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "DIFFERENT",
+          "phone": "MISSING",
+          "principal": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING",
+            "GATE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MATCH",
+          "phone": "DIFFERENT",
+          "principal": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MISSING",
+          "phone": "DIFFERENT",
+          "principal": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT",
+            "GATE_MISSING"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "DIFFERENT",
+          "phone": "DIFFERENT",
+          "principal": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT",
+            "GATE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MATCH",
+          "phone": "MATCH",
+          "principal": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MISSING",
+          "phone": "MATCH",
+          "principal": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "GATE_MISSING"
+          ],
+          "effects": [
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "DIFFERENT",
+          "phone": "MATCH",
+          "principal": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "GATE_DIFFERENT"
+          ],
+          "effects": [
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MATCH",
+          "phone": "MISSING",
+          "principal": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MISSING",
+          "phone": "MISSING",
+          "principal": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING",
+            "GATE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "DIFFERENT",
+          "phone": "MISSING",
+          "principal": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING",
+            "GATE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MATCH",
+          "phone": "DIFFERENT",
+          "principal": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MISSING",
+          "phone": "DIFFERENT",
+          "principal": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT",
+            "GATE_MISSING"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "DIFFERENT",
+          "phone": "DIFFERENT",
+          "principal": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT",
+            "GATE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MATCH",
+          "phone": "MATCH",
+          "principal": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MISSING",
+          "phone": "MATCH",
+          "principal": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "GATE_MISSING"
+          ],
+          "effects": [
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "DIFFERENT",
+          "phone": "MATCH",
+          "principal": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "GATE_DIFFERENT"
+          ],
+          "effects": [
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MATCH",
+          "phone": "MISSING",
+          "principal": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MISSING",
+          "phone": "MISSING",
+          "principal": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING",
+            "GATE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "DIFFERENT",
+          "phone": "MISSING",
+          "principal": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING",
+            "GATE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MATCH",
+          "phone": "DIFFERENT",
+          "principal": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "MISSING",
+          "phone": "DIFFERENT",
+          "principal": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT",
+            "GATE_MISSING"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "gate": "DIFFERENT",
+          "phone": "DIFFERENT",
+          "principal": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": false,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT",
+            "GATE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "NO_SIGNED_HEAD"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "NO_SIGNED_HEAD"
+          ]
+        }
+      }
+    ],
+    "R0": [
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "MATCH",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "ESTABLISHED",
+          "ESTABLISHED",
+          "ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [],
+          "statement": [],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "MATCH",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "WITNESS_MISSING"
+          ],
+          "statement": [],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "MATCH",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "MATCH",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING"
+          ],
+          "statement": [
+            "PHONE_MISSING"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "MATCH",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "MATCH",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "MATCH",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT"
+          ],
+          "statement": [
+            "PHONE_DIFFERENT"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "MATCH",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "MATCH",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "MISSING",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [],
+          "statement": [
+            "PRINCIPAL_MISSING"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "MISSING",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "MISSING",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "MISSING",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_MISSING"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "MISSING",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "MISSING",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "MISSING",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_DIFFERENT"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "MISSING",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "MISSING",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "DIFFERENT",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [],
+          "statement": [
+            "PRINCIPAL_DIFFERENT"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "DIFFERENT",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "DIFFERENT",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "DIFFERENT",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_MISSING"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "DIFFERENT",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "DIFFERENT",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "DIFFERENT",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_DIFFERENT"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "DIFFERENT",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "DIFFERENT",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": false,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      }
+    ],
+    "R5": [
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "MATCH",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "ESTABLISHED",
+          "ESTABLISHED",
+          "CONTRADICTED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [],
+          "statement": [],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "MATCH",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "WITNESS_MISSING"
+          ],
+          "statement": [],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "MATCH",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "MATCH",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING"
+          ],
+          "statement": [
+            "PHONE_MISSING"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "MATCH",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "MATCH",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "MATCH",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT"
+          ],
+          "statement": [
+            "PHONE_DIFFERENT"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "MATCH",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "MATCH",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "MISSING",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "CONTRADICTED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [],
+          "statement": [
+            "PRINCIPAL_MISSING"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "MISSING",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "MISSING",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "MISSING",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_MISSING"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "MISSING",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "MISSING",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "MISSING",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_DIFFERENT"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "MISSING",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "MISSING",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_MISSING",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "DIFFERENT",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "CONTRADICTED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [],
+          "statement": [
+            "PRINCIPAL_DIFFERENT"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "DIFFERENT",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MATCH",
+          "principal": "DIFFERENT",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [],
+          "effects": [
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "DIFFERENT",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_MISSING"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "DIFFERENT",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "MISSING",
+          "principal": "DIFFERENT",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_MISSING"
+          ],
+          "effects": [
+            "PHONE_MISSING",
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_MISSING"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "DIFFERENT",
+          "witness": "MATCH"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_DIFFERENT"
+          ],
+          "time": []
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "DIFFERENT",
+          "witness": "MISSING"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "WITNESS_MISSING"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_MISSING"
+          ]
+        }
+      },
+      {
+        "bindings": {
+          "phone": "DIFFERENT",
+          "principal": "DIFFERENT",
+          "witness": "DIFFERENT"
+        },
+        "later_effect_observed": true,
+        "open_session_observed": true,
+        "reliance": [
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED"
+        ],
+        "unresolved": {
+          "attempts": [
+            "PHONE_DIFFERENT"
+          ],
+          "effects": [
+            "PHONE_DIFFERENT",
+            "WITNESS_DIFFERENT"
+          ],
+          "statement": [
+            "PRINCIPAL_DIFFERENT",
+            "PHONE_DIFFERENT"
+          ],
+          "time": [
+            "WITNESS_DIFFERENT"
+          ]
+        }
+      }
+    ]
+  }
+}

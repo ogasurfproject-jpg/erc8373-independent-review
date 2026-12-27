@@ -1,0 +1,83 @@
+{
+  "base": "40c921886c76f158354b48ba2745f38e77661a27",
+  "head": "7078b16c9cdd5d6ff7a5191dcee42a563b101a79",
+  "pr": 6,
+  "project": "altrudev/revocation-evidence",
+  "role_encoding": {
+    "gate": "Ed25519 raw",
+    "phone": "P-256 DER SPKI",
+    "principal": "P-256 DER SPKI",
+    "witness": "Ed25519 raw"
+  },
+  "scopes": {
+    "C": {
+      "dir": "runs/2026-12-17-c",
+      "files": {
+        "expected.json": "4473a65689a83c051a05efc9e78cb45eceebf7e7f9ec7fa4fd90ffed52e08723",
+        "gate-public-key.txt": "8bec69a15502041dc87d0f4dea871464730f2eb1f8bc7683c97215650941a1bc",
+        "gate-receipts.jsonl": "803746d4508fcdc9dbe95b4552889fee9bee61c8a21f0429dd961d5b4eddc2d9",
+        "ots/README.md": "38d926f89ab0d8e12a06db135f2bc900f0701333f13ddaac171f00e99e3ba586",
+        "ots/bitcoin-headers.json": "7f359de68a99f617868df8fead126c65ec652aa7ad1106c96f56ad2a5998aec9",
+        "ots/receipt-7.jsonl": "907012f04e7e633c9de68dd081873914730af0c99aa54c8c87f72990ba7785a5",
+        "ots/receipt-7.jsonl.ots": "f2db2d7760b8c5c8c4f5574495489b27c29b7b506c140d385b545a57b7f65a66",
+        "ots/row-906.json": "92f5a9db695e4bcb5fe363f9e41ee8e019fd7c80722087332d8d8bede989ca5e",
+        "ots/row-906.json.ots": "2b9a7d1786ac7a6837e87849ab2520f73e95abe636fc286d4345ab83c3df323c",
+        "principal-passkey.txt": "f7fb51e60dd3a7ecef8dd39c33ddcae92668481e850b3cfea4a6c1e2491b3913",
+        "receipt-public-key.txt": "245c1d3c916037e42de482b4370c5a2a56770b245bb08b65e8907c1135ba8c3a",
+        "receipts.jsonl": "77b2ac781144d2330e097c4e404034baaa8333997ce345b93cf0565d5d24a4c8",
+        "run.json": "493d94185b32139a2babb2462c95d8ea91953790dfb0e23a41175222eeb7f868",
+        "witness.json": "ece2970f81e8c6238708c1331b745bcf5e9bccfb0b18fdc5b56be423e63089ca"
+      },
+      "role_sha256": {
+        "gate": "ec1c387e01d550fc5918d5971e792d4848d89091b5c9def4f4c13cf66df8ef93",
+        "phone": "1bb256da6d716fe512da7e9e6f5a1026aab713df35cea560ed3abf89de21ed38",
+        "principal": "a07ab391140c831161146b194de4de9c0fbce954b6be82eee0feb1cc5ba1e0c2"
+      }
+    },
+    "R0": {
+      "dir": "umbrella/samples/r0-signed-and-enforced",
+      "files": {
+        "expected.json": "c6bf0948757f7ad5f84774a6f4aa32a4df94519bc1fcf164cd216dbf9cfda111",
+        "principal-passkey.txt": "4f024bd0aff31bfc5aea62f0cd2e094899691204b5382bfa416cd23b23ae23fe",
+        "receipt-public-key.txt": "9f3d20be80a480b045aaec6da4205ae79f05592f26d56d7ff923db223a5cedea",
+        "receipts.jsonl": "24d115efcd4b24c7b74920c51cfecc2f839fe178ba14e9d830cd09508711e99b",
+        "run.json": "dbefbea99b0a435477f57f45da0e4d2e5d60bb694ad5235e5e89a63fd868ea80",
+        "witness-head.json": "29f2764b51aae83bd96239481d86c0ff850c42b1be2f1abdf513ccd332dedef8",
+        "witness-public-key.txt": "77f747a20155ed9dbd5f41c1b4315b166a9e7052afb6dc945ac2681201bc1356",
+        "witness.json": "87fdbb86053e3a4e926a088c391602549a60dfcaef1ac538ad1d099a2784e0ed"
+      },
+      "role_sha256": {
+        "phone": "d0f09dddc140c4bd8f86deba980923d0b455d94fa5030bfa68dcc92bc0d89206",
+        "principal": "a130696a3b0823b42278341ed53541cd6c8d3a26fa716f17ab748d2f8516a741",
+        "witness": "7a0be7c8627195a602696437a06baea5b5ea8813776260e469787b04ddb3bc06"
+      }
+    },
+    "R5": {
+      "dir": "umbrella/samples/r5-effect-after-revocation",
+      "files": {
+        "expected.json": "c08f7ddecd54a07acc2c82bf747ba478b65c55784a50f0bc9523b06168626933",
+        "principal-passkey.txt": "0f9baf5c18a60ab8cc976c3857212bd3402cb5527758de9237b980930e0c1b81",
+        "receipt-public-key.txt": "c07055baa101698fc4d58eca554321e2556d2f6eaa27880c00f77045f731fe29",
+        "receipts.jsonl": "14314c7270dfbe8ad5c69b15018a4e4884d1a93fb83b76555459640cedf985d1",
+        "run.json": "4561d1bcde12e6bdfadd1ba3877722e01bd9aaf604c23c02d7730ecaf2010ed6",
+        "witness-head.json": "0c5d8c750320274818fb10cf8f6b46ab7caf493c7c4a704a49f712f5540b76ef",
+        "witness-public-key.txt": "77f747a20155ed9dbd5f41c1b4315b166a9e7052afb6dc945ac2681201bc1356",
+        "witness.json": "69c7eb03780466a7942a3706da17df8c232f1c1b18238d35413c9a4f9f59abf1"
+      },
+      "role_sha256": {
+        "phone": "8119cea89fb864f103a1a9e5ee77a2a362966100ceb7cd20c51b92a943455167",
+        "principal": "374b7ca1155862356c3dc0f9ccd86b6518ddc0bd4d3fa04e7a7936b9cb3a732b",
+        "witness": "7a0be7c8627195a602696437a06baea5b5ea8813776260e469787b04ddb3bc06"
+      }
+    }
+  },
+  "upstream_sources": {
+    "check.py": "b419b20b20b664323ca4b091d6081a232f6a7f4dd3f72d23f67b7cd05362d9b0",
+    "strict_json.py": "c89c1d306d5d69756a869b946cc9c79da59e5eefa4460a48c7fcc7359eee1ecb",
+    "umbrella/altru-witness-public-key.txt": "11fd51af74e5aa91bc5f06d46c5e41a7b8c1340776e228eb31ac16ec31e1ddec",
+    "umbrella/ots_proof.py": "7453777653d1bdf81652bd2bcd23174394fc00db7cd6d454b5428b719e6d8c2e",
+    "umbrella/read_umbrella.py": "4620df3f639b230671fe635016873e276f4c6297d291b365074e54aadf1d5d06",
+    "umbrella/samples/witness-public-key.txt": "77f747a20155ed9dbd5f41c1b4315b166a9e7052afb6dc945ac2681201bc1356"
+  },
+  "witness_control_sha256": "9f726d5b398aee8f3ccb21893ae495062ad42be4c69f8dcff0009421e2b825eb"
+}

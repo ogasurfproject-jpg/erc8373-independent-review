@@ -1,0 +1,30 @@
+{
+  "input_sha256": "ad8a3a912912d9f40c396ea1eb3f94438a2f2cd2128b7749797799787ab4a4d1",
+  "platform": "win32",
+  "pr6": {
+    "commit": "7078b16c9cdd5d6ff7a5191dcee42a563b101a79",
+    "crlf": 14,
+    "enforcement_or_refusal": "receipt 2: the chain or key doesn't hold",
+    "log_bytes": 31682,
+    "log_sha256": "133c6957b6244730d5b8d0b46792c28f07e05f1e2da544e76ec009ee5efc911a",
+    "matches_input": false,
+    "reader_exit": 2
+  },
+  "pr7": {
+    "commit": "eeecc4f236c5cf2ff3a937a87762daec5394a6ee",
+    "crlf": 0,
+    "enforcement_or_refusal": "ESTABLISHED",
+    "log_bytes": 31668,
+    "log_sha256": "ad8a3a912912d9f40c396ea1eb3f94438a2f2cd2128b7749797799787ab4a4d1",
+    "matches_input": true,
+    "reader_exit": 0
+  },
+  "published_outputs_lf": {
+    "2026-12-15-a.reader-3600e8a.json": "fb94d966f8a7228862012d5e6c1091c2f4b9f66d73eb6ce34d0eb205ffe6a4d5",
+    "2026-12-15-a.reader-3600e8a.no-keys.json": "20f18ca55f84b33c32378ccbde2430e5f83e9dd053637045332085fa54ea767f",
+    "2026-12-15-b.reader-3600e8a.json": "a7ca74dba2533ea53be4d6f735fc1f3084f18ef19cf023d31174ad9589cc1f89",
+    "2026-12-15-b.reader-3600e8a.no-keys.json": "dd0e10b1270b7fd6eb17ac8814c3312f7feffde1113ef2076a9a46acd701a988",
+    "2026-12-17-c.reader-3600e8a.json": "551734735800b872c1de51bd1c03426274da2ed197215fc16f9d01a857045b82",
+    "2026-12-17-c.reader-3600e8a.no-keys.json": "250fa155ae0f99d94b4da949e375195dd419cadea13e6701e10b4cf5158e3cd3"
+  }
+}

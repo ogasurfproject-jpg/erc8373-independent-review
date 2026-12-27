@@ -1,0 +1,47 @@
+{
+  "checkouts": [
+    {
+      "cases": {
+        "normalized_log_sha256": "8cddacd99a6c27420065b07fb83e56c2eca9bb217fec93b0ef44cfe716e82f28",
+        "passed": 35
+      },
+      "core": {
+        "normalized_log_sha256": "dbcb259e0b2e59b8a61088480ca8023eef4bccd19459094e9f4ce15e00dbc146",
+        "passed": 19,
+        "skipped": 0
+      },
+      "core.autocrlf": "false",
+      "git_eol": "i/lf    w/lf    attr/-text            \truns/2026-12-15-b/receipts.jsonl",
+      "umbrella": {
+        "normalized_log_sha256": "8c3d042381505ef7b22a4ed10bc511e6d053b1b0b81b980b7ed2c97e2ab73071",
+        "passed": 118,
+        "skipped": 0
+      }
+    },
+    {
+      "cases": {
+        "normalized_log_sha256": "8cddacd99a6c27420065b07fb83e56c2eca9bb217fec93b0ef44cfe716e82f28",
+        "passed": 35
+      },
+      "core": {
+        "normalized_log_sha256": "c0772b5ee4aa2307bb8f703fbe07590cc307d3eec75bf4706aa427698d822403",
+        "passed": 19,
+        "skipped": 0
+      },
+      "core.autocrlf": "true",
+      "git_eol": "i/lf    w/lf    attr/-text            \truns/2026-12-15-b/receipts.jsonl",
+      "umbrella": {
+        "normalized_log_sha256": "e9dd170ad609e9097fc1437dcbefc370b9fe1bc18d3146d8c80159f622ed0cac",
+        "passed": 118,
+        "skipped": 0
+      }
+    }
+  ],
+  "commit": "eeecc4f236c5cf2ff3a937a87762daec5394a6ee",
+  "cryptography": "51.0.1",
+  "host_count": 1,
+  "log_hash_encoding": "UTF-8, stdout followed by stderr with CRLF converted to LF. Timings may vary. Logs kept locally.",
+  "node": "22.15.0",
+  "platform": "Windows x64",
+  "python": "3.12.10"
+}
