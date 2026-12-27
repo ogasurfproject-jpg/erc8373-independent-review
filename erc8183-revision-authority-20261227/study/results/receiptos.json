@@ -1,0 +1,76 @@
+{
+  "adapterSource": "9dd36e882dd372f264b77b179130948aa5adcbde",
+  "checks": [
+    {
+      "bytes": 28,
+      "canonicalResultDigest": "f63fb31044023c42dee2be02d2e69ed2a688cfffb9a82dd1aeb7cbe675d8b9ab",
+      "expectedSHA256": "2df8d043ec4d2b8c4d8aeb5f173ebc22e093a5fef79138b9670e02fdb2a410ea",
+      "label": "D0 / original pin",
+      "observedSHA256": "2df8d043ec4d2b8c4d8aeb5f173ebc22e093a5fef79138b9670e02fdb2a410ea",
+      "outcome": "VERIFIED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    },
+    {
+      "bytes": 28,
+      "canonicalResultDigest": "5c7e465ba07d433dfe469cb8148eb86e96fc8ef852e897462f2cae6441bfcfbc",
+      "expectedSHA256": "2df8d043ec4d2b8c4d8aeb5f173ebc22e093a5fef79138b9670e02fdb2a410ea",
+      "label": "D1 / original pin",
+      "observedSHA256": "26152e3510d1d45952c50f846f939730ac22e01801e28a4c4fc9573931791bd7",
+      "outcome": "REFUTED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    },
+    {
+      "bytes": 28,
+      "canonicalResultDigest": "ddff7684a731b102354bec21c26ae9e0972ca85177e54f2e3ac06a4edd8dadce",
+      "expectedSHA256": "26152e3510d1d45952c50f846f939730ac22e01801e28a4c4fc9573931791bd7",
+      "label": "D1 / revision pin",
+      "observedSHA256": "26152e3510d1d45952c50f846f939730ac22e01801e28a4c4fc9573931791bd7",
+      "outcome": "VERIFIED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    },
+    {
+      "bytes": 408,
+      "canonicalResultDigest": "804656a1b0c0c96a58c13ef9c93ea31162e0241fcf4f177187cac6ebdf9feb28",
+      "expectedSHA256": "16242dcd9faa17259e670b76358a154e2883deba2d906a50b71a41536b49e07e",
+      "label": "H17 EVM / H17 Python",
+      "observedSHA256": "16242dcd9faa17259e670b76358a154e2883deba2d906a50b71a41536b49e07e",
+      "outcome": "VERIFIED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    },
+    {
+      "bytes": 408,
+      "canonicalResultDigest": "948214924a5589d9ff965258873e4d435c6a5c91f19d2325021885af9c69fa20",
+      "expectedSHA256": "77f793fecff710088c3d5187e21af1dc0439ab2e47fa1082381f309019085e4d",
+      "label": "H18 EVM / H18 Python",
+      "observedSHA256": "77f793fecff710088c3d5187e21af1dc0439ab2e47fa1082381f309019085e4d",
+      "outcome": "VERIFIED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    },
+    {
+      "bytes": 408,
+      "canonicalResultDigest": "93391115ee2de2fc1e181f8d7191b111cb9445c51a4be03f6aafe788b51f1e15",
+      "expectedSHA256": "16242dcd9faa17259e670b76358a154e2883deba2d906a50b71a41536b49e07e",
+      "label": "H18 EVM / H17 Python",
+      "observedSHA256": "77f793fecff710088c3d5187e21af1dc0439ab2e47fa1082381f309019085e4d",
+      "outcome": "REFUTED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    },
+    {
+      "bytes": 29566,
+      "canonicalResultDigest": "acd53e5a5420f726ebf9f1d6b9b1e90b6cc3fdfedc621c43fb0a30ca88d248ce",
+      "expectedSHA256": "06c7949c5f7784d7e5b56e896146572248146819da5c1ecc9f8ad51fdbeb07ae",
+      "label": "All EVM steps / Python predictions",
+      "observedSHA256": "06c7949c5f7784d7e5b56e896146572248146819da5c1ecc9f8ad51fdbeb07ae",
+      "outcome": "VERIFIED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    }
+  ],
+  "profile": "rvr-generic-sha256-equals-v0"
+}

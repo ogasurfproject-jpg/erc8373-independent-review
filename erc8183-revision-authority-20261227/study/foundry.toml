@@ -1,0 +1,21 @@
+[profile.default]
+src = "src"
+test = "test"
+libs = []
+auto_detect_remappings = false
+remappings = [
+  "@openzeppelin/contracts/=vendor/openzeppelin-contracts/contracts/",
+  "acp/=vendor/erc8183-reference/contracts/"
+]
+evm_version = "shanghai"
+optimizer = true
+optimizer_runs = 200
+via_ir = false
+ffi = false
+offline = true
+fs_permissions = [{ access = "read-write", path = "./raw" }]
+chain_id = 31337
+
+[profile.default.fuzz]
+runs = 128
+seed = "0x8183"

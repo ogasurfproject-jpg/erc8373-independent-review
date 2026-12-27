@@ -1,0 +1,63 @@
+{
+  "differentPolicyOutcomes": [
+    "H19",
+    "H29",
+    "H33"
+  ],
+  "untilSettlement": {
+    "freshVote90": "C97",
+    "freshVote91": "F101",
+    "mainOutcomes": {
+      "C95": 2,
+      "C97": 7,
+      "C99": 1,
+      "F101": 25,
+      "R97": 1
+    },
+    "permutations": [
+      {
+        "actor": "A",
+        "count": 4,
+        "result": "C97"
+      },
+      {
+        "actor": "A",
+        "count": 16,
+        "result": "F101"
+      },
+      {
+        "actor": "D",
+        "count": 100,
+        "result": "F101"
+      }
+    ]
+  },
+  "window": {
+    "freshVote90": "C97",
+    "freshVote91": "F101",
+    "mainOutcomes": {
+      "C95": 3,
+      "C97": 9,
+      "C99": 1,
+      "F101": 22,
+      "R97": 1
+    },
+    "permutations": [
+      {
+        "actor": "A",
+        "count": 4,
+        "result": "C97"
+      },
+      {
+        "actor": "A",
+        "count": 16,
+        "result": "F101"
+      },
+      {
+        "actor": "D",
+        "count": 100,
+        "result": "F101"
+      }
+    ]
+  }
+}

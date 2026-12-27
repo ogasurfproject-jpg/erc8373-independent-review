@@ -1,0 +1,83 @@
+{
+  "forum": [
+    {
+      "post": 528,
+      "handle": "ThoughtProof",
+      "postId": 79674,
+      "version": 1,
+      "createdAt": "2026-12-27T08:48:48.655Z",
+      "url": "https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902/528",
+      "rawUtf8SHA256": "29ac85d23e6fb2210bd6c7f7909088e4088efde61c3176e8d35ca6233b6af2cd"
+    },
+    {
+      "post": 529,
+      "handle": "babyblueviper1",
+      "postId": 79685,
+      "version": 1,
+      "createdAt": "2026-12-27T15:19:11.486Z",
+      "url": "https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902/529",
+      "rawUtf8SHA256": "5fd57bb4f52ee74a0f8260244605f443d149ee60df263257903dce1f328cc4a6"
+    },
+    {
+      "post": 530,
+      "handle": "ThoughtProof",
+      "postId": 79688,
+      "version": 1,
+      "createdAt": "2026-12-27T16:34:14.524Z",
+      "url": "https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902/530",
+      "rawUtf8SHA256": "942cabc1407f41776d2013ef888fe84711d753551c193be9f8d8e8fbc4e7f856"
+    }
+  ],
+  "checkedUTC": "2026-12-27T17:33:45Z",
+  "standard": {
+    "commit": "a078cab5cc8e9581c15f76c091ed96eed28f02f7",
+    "url": "https://github.com/ethereum/ERCs/blob/a078cab5cc8e9581c15f76c091ed96eed28f02f7/ERCS/erc-8183.md",
+    "sha256": "257c35bbaecab58d0c36823fe8fb2d0fffc83d6f1fd7301d97674707784efa3a"
+  },
+  "core": {
+    "commit": "693097f1ac8a32770aed2576039ac41252f2caad",
+    "url": "https://github.com/erc8183/erc8183-reference/blob/693097f1ac8a32770aed2576039ac41252f2caad/contracts/ACPCore.sol",
+    "sha256": "e9d077e112addd07c1adab8807c9541399cfb459e9790e37c87b7ee8da7b977d"
+  },
+  "thoughtProof": {
+    "commit": "b575643ec7b63c8b5f0d7d949ff9e3d08940c673",
+    "url": "https://raw.githubusercontent.com/ThoughtProof/erc8183-reference/b575643ec7b63c8b5f0d7d949ff9e3d08940c673/TP8183-B01T-Foundry-03-G5-G6-Review/TP8183-B01T-Foundry-03-G5-G6-Review.zip",
+    "bytes": 3335498,
+    "sha256": "e9d144f30c7faa01753043cccef6d12326ef7fff932f92f3f93c76471a921f13",
+    "sha256sums": "a979584e6990f4b700a2f9ca3645407753c03e96eb5759d5159097252abdb542",
+    "manifestEntries": 1123,
+    "selected": "projects/baseline",
+    "files": {
+      "plan/inputs.json": "59b0dce5dc1d4e07c4b8a46e6cf5a4dabd5224f9e2806cfe2ced80491ab1b19e",
+      "reference/expected.csv": "bfc61c8ad1affd8e1a74f318337181371f05e0f34013d7dcb3d511855408d4c0",
+      "projects/baseline/test/GeneratedPlanTest.t.sol": "175ba670c6a26f1c8da5d61a9b7fceebd8b12cb4236f5182e1e5a707df274da4",
+      "projects/baseline/foundry.toml": "c9c5b9fd2fa1d211af2c68a98072a6681236d5b38ea19dc6df69363b3347f52b"
+    }
+  },
+  "receiptos": {
+    "commit": "6271cbc93fcc2f639f0e6d9b53e55ea6804b4ba1",
+    "url": "https://github.com/pipavlo82/receiptos-verify/tree/6271cbc93fcc2f639f0e6d9b53e55ea6804b4ba1",
+    "fileCount": 19,
+    "originReview": "8384709076f13f9677d462964dcb7ef461083a5c",
+    "originZipSha256": "012442b8cced5c0039f8fc166685c8ca587bebcfa2b9b1b5cf38c153378236fd"
+  },
+  "rvr": {
+    "profile": "rvr-generic-sha256-equals-v0",
+    "url": "https://github.com/pipavlo82/recomputable-verification-receipts/tree/9dd36e882dd372f264b77b179130948aa5adcbde",
+    "commit": "9dd36e882dd372f264b77b179130948aa5adcbde"
+  },
+  "execution": {
+    "platform": "Windows x86_64",
+    "python": "3.12.10",
+    "node": "22.15.0",
+    "forge": "1.7.1",
+    "forgeCommit": "4072e48705af9d93e3c0f6e29e93b5e9a40caed8",
+    "solc": "0.8.24+commit.e11b9ed9.Windows.msvc",
+    "evm": "shanghai",
+    "chainIdExtension": 31337,
+    "origin": 1800000000,
+    "optimizerRuns": 200,
+    "fuzzSeed": "0x8183",
+    "fuzzTrialsPerProperty": 128
+  }
+}

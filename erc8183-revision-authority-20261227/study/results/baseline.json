@@ -1,0 +1,938 @@
+[
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/A1/immediate",
+    "jsonlSHA256": "70a5fb199e54bb28f3854385bb9c17d8c1e8fab1bec8b01d70a7a91971fcd766",
+    "localEqualsBoth": true,
+    "outcome": "C90",
+    "planIdx": 0,
+    "steps": 5
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/A1/window",
+    "jsonlSHA256": "c128455fff86710368f1b3bb86c0951ab4c29ffe6f94621aeeec35b0d90f7d82",
+    "localEqualsBoth": true,
+    "outcome": "C97",
+    "planIdx": 1,
+    "steps": 5
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/A1/untilSettlement",
+    "jsonlSHA256": "33ede7fd93e5fd063e376d7afb935aa549e4ba727ab8f4bd5ed7adbdc6df9f9b",
+    "localEqualsBoth": true,
+    "outcome": "C97",
+    "planIdx": 2,
+    "steps": 5
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/B1/immediate",
+    "jsonlSHA256": "54ba7ee907fdee5d14aa0440e225e3eb115fdd2f6365f53e2d1bd958816249e8",
+    "localEqualsBoth": true,
+    "outcome": "C90",
+    "planIdx": 3,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/B1/window",
+    "jsonlSHA256": "870e7aca3a847ba7f58467b74511ba054f147f3f622e38343d6da07bcf768cc7",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 4,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/B1/untilSettlement",
+    "jsonlSHA256": "741698a7095e5c377aa578d7ad6a45a9dcae7e4aa86284387d67cfdc892d9fb2",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 5,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/B2/immediate",
+    "jsonlSHA256": "4810f36e88d9207fb9523c3b53bf077467b193e26d9bc10c96281bb7233003c8",
+    "localEqualsBoth": true,
+    "outcome": "R90",
+    "planIdx": 6,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/B2/window",
+    "jsonlSHA256": "a24f7ab97b40a0c336f20d06228581c514c444276942d21a1ad94985ec63e290",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 7,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/B2/untilSettlement",
+    "jsonlSHA256": "e9f3ced72ce2d4b0ae690423442f2ed8c3b2520d735012f42567b5397b76e57b",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 8,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/C1/immediate",
+    "jsonlSHA256": "8586e102307cf2636c0020944b6490c39f16bca27271d0f00e878455a350cbe6",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 9,
+    "steps": 4
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/C1/window",
+    "jsonlSHA256": "4ab429abfb338c52c8239060fa8076a9f9122f1f18b7a4e9a4270a3d49e9d342",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 10,
+    "steps": 4
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/C1/untilSettlement",
+    "jsonlSHA256": "ccd6bfeaea8903ec13dab2d7e401ecb72aef64d33b6c5c8cd810eb3e4e8f81d5",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 11,
+    "steps": 4
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/D1/immediate",
+    "jsonlSHA256": "ef43d3c7846f7851b85d21487bfddb21365504270f2726672944b5f668209eab",
+    "localEqualsBoth": true,
+    "outcome": "C90",
+    "planIdx": 12,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/D1/window",
+    "jsonlSHA256": "83eaaae2abe26c2f3ef387ac151d7b0e1758be5ddee62fe79dd7f768b6e910cf",
+    "localEqualsBoth": true,
+    "outcome": "C97",
+    "planIdx": 13,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/D1/untilSettlement",
+    "jsonlSHA256": "e615d45227bc7d978c66bb9f3b45ec9745870b2d8a972a17d2f7b9131afaf164",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 14,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/D2/immediate",
+    "jsonlSHA256": "d17ad8fdba881a06a11e981af9846a413ebc5a51af0db7acc81dd003168141d3",
+    "localEqualsBoth": true,
+    "outcome": "C90",
+    "planIdx": 15,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/D2/window",
+    "jsonlSHA256": "5ef08446a2a81f849c3fbdb33cd7df663882731dc02b2f79a946d875c6a12a6c",
+    "localEqualsBoth": true,
+    "outcome": "C97",
+    "planIdx": 16,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/D2/untilSettlement",
+    "jsonlSHA256": "b9885cdd233674289cbcaeafe32fc0f4c666ad4adcd2c61ae7fd092a208457ee",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 17,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/D3/immediate",
+    "jsonlSHA256": "ba2b3168759a4a6b2539dc28a7e28cbe63fb696f4da6295979923e9176f7cb25",
+    "localEqualsBoth": true,
+    "outcome": "C90",
+    "planIdx": 18,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/D3/window",
+    "jsonlSHA256": "5b85374f0ed5020231fe6c552391eab4aea6b5974f128b853fa4d8954b6666b5",
+    "localEqualsBoth": true,
+    "outcome": "C97",
+    "planIdx": 19,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/D3/untilSettlement",
+    "jsonlSHA256": "563955426740a79b6cf713d277cc256af6b7916985713df8aa1677e9f1dad7db",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 20,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/D4/immediate",
+    "jsonlSHA256": "19e78a17b290dbaf2caebe442d77abc54ab741b6d9ba2b1d2cbd8964de269a77",
+    "localEqualsBoth": true,
+    "outcome": "C90",
+    "planIdx": 21,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/D4/window",
+    "jsonlSHA256": "77a7b83917f783df88207319836e8f4441d4008c36c3f76c78c41cb992010dcf",
+    "localEqualsBoth": true,
+    "outcome": "C97",
+    "planIdx": 22,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/D4/untilSettlement",
+    "jsonlSHA256": "c2c4cb8d18080fd46162d4389206dee21dadedd5f183078d470dae66c03e5744",
+    "localEqualsBoth": true,
+    "outcome": "C97",
+    "planIdx": 23,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/E1/immediate",
+    "jsonlSHA256": "5702e4c74eeea20eb38e79815d31d9fbbd65649d1e208daa46c67cfbba04844e",
+    "localEqualsBoth": true,
+    "outcome": "C90",
+    "planIdx": 24,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/E1/window",
+    "jsonlSHA256": "6ec1621682aa28d0c1f4bbf32a858f76f50c66c69a80358f18954f66dab2f222",
+    "localEqualsBoth": true,
+    "outcome": "C95",
+    "planIdx": 25,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/E1/untilSettlement",
+    "jsonlSHA256": "87ddd5dce1aac31cc3e8f8983af8cb2628774c893cc2e2ce65af20bf1fd1b937",
+    "localEqualsBoth": true,
+    "outcome": "C95",
+    "planIdx": 26,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/E2/immediate",
+    "jsonlSHA256": "acc971369939c7422f9aa499add3e4f72ed6187b9f43b807fa6c82cc5e9cc539",
+    "localEqualsBoth": true,
+    "outcome": "R90",
+    "planIdx": 27,
+    "steps": 5
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/E2/window",
+    "jsonlSHA256": "5bc42e551ddf0468638962cdb00d3968c55a50f6cb07e894e0d98c2c496329ec",
+    "localEqualsBoth": true,
+    "outcome": "R97",
+    "planIdx": 28,
+    "steps": 5
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/E2/untilSettlement",
+    "jsonlSHA256": "27d66d7bde373f189699ecaa18353c19b0953b561364da94c067c97aad18eaa4",
+    "localEqualsBoth": true,
+    "outcome": "R97",
+    "planIdx": 29,
+    "steps": 5
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/E3/immediate",
+    "jsonlSHA256": "761b0b88610f749b3b93b414d26f85f645ccfae5e7e1565895dac075926e0dc2",
+    "localEqualsBoth": true,
+    "outcome": "C90",
+    "planIdx": 30,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/E3/window",
+    "jsonlSHA256": "9b6474e938655bae6b151c7e10a5c6f772221591890ea509b199e2bccff87b2d",
+    "localEqualsBoth": true,
+    "outcome": "C95",
+    "planIdx": 31,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/E3/untilSettlement",
+    "jsonlSHA256": "9679dc5e78122facf355e7516aeb437c8f107915dbdb42f69ce6d17dbe8d8b3b",
+    "localEqualsBoth": true,
+    "outcome": "C95",
+    "planIdx": 32,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/E4/immediate",
+    "jsonlSHA256": "62cc3f155ff3aff87e2239b0595397237b2e341c6e9caf0b29b20e98cc135b20",
+    "localEqualsBoth": true,
+    "outcome": "C90",
+    "planIdx": 33,
+    "steps": 5
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/E4/window",
+    "jsonlSHA256": "495cb01783106f31fbbb17919ad9ce713571608c84943b39a499ca5e3bdd606f",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 34,
+    "steps": 5
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/E4/untilSettlement",
+    "jsonlSHA256": "bbbaa3eba99629eb7acfd0c117caf4d0af0b7f6277019ea474c695c50ee1d2a0",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 35,
+    "steps": 5
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/E5/immediate",
+    "jsonlSHA256": "419258c6c5035721038b5e77c5dead286b338f0bdf23c54c8425b25165382c4f",
+    "localEqualsBoth": true,
+    "outcome": "R90",
+    "planIdx": 36,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/E5/window",
+    "jsonlSHA256": "440e5d7b7f9814f9fc7f8c3ec8f10e746462e13d84b4e264ed745ce7531887ec",
+    "localEqualsBoth": true,
+    "outcome": "R95",
+    "planIdx": 37,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/E5/untilSettlement",
+    "jsonlSHA256": "44d79aa10e5175474b3ea31f1fa8a06fd539b30ebdd6a8db38c6c2c57a8dc533",
+    "localEqualsBoth": true,
+    "outcome": "R95",
+    "planIdx": 38,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/F1/immediate",
+    "jsonlSHA256": "a5c9c410696218b936023242f3d2afd4f1151410c75174dfa747d1be7d788309",
+    "localEqualsBoth": true,
+    "outcome": "C90",
+    "planIdx": 39,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/F1/window",
+    "jsonlSHA256": "a460d54fec354b223a3a80c687d3b5c794842ce7bfb7bb75449397223afc109c",
+    "localEqualsBoth": true,
+    "outcome": "C95",
+    "planIdx": 40,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/F1/untilSettlement",
+    "jsonlSHA256": "b814a23778973a9ddf8743d9ec0b31434b69006dc76ff3178b0aba90ff008c14",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 41,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/F2/immediate",
+    "jsonlSHA256": "93e45c6d94b9eaaef0ea08623b94eb19af7e7998e4eea6ff065f4f53c9679b2f",
+    "localEqualsBoth": true,
+    "outcome": "C90",
+    "planIdx": 42,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/F2/window",
+    "jsonlSHA256": "bf947161a1e60fbcada20b59f25395c8d78eed13b84eab44d2c92173500a9c2d",
+    "localEqualsBoth": true,
+    "outcome": "C95",
+    "planIdx": 43,
+    "steps": 6
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/F2/untilSettlement",
+    "jsonlSHA256": "76b366c79627fa1b57cb217c39d7f2c4e78fa15ca37924d43e704c092a153012",
+    "localEqualsBoth": true,
+    "outcome": "C95",
+    "planIdx": 44,
+    "steps": 6
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G1/immediate",
+    "jsonlSHA256": "fd6a4d9acdb444ac6c01aebad02fec705f814c944bdb439d362e5685efde4a31",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 45,
+    "steps": 5
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G1/window",
+    "jsonlSHA256": "97283741ac040ac8e967f3a8e1e5d064fe4174ee62919551865f41037a1b60a9",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 46,
+    "steps": 5
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G1/untilSettlement",
+    "jsonlSHA256": "5183b8953cfefcbc6918b66aa04e1d4a78c576249e043091d5830d20e8887c09",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 47,
+    "steps": 5
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/G2/immediate",
+    "jsonlSHA256": "14a7fea9939c458b17a822fb76138fb7e28f1948964d27a9f4d548802b0dafeb",
+    "localEqualsBoth": true,
+    "outcome": "C90",
+    "planIdx": 48,
+    "steps": 7
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G2/window",
+    "jsonlSHA256": "a36703f9f615d66fd7c80f93ae4c8bbfd1f31b0f27cc4198bab9e8d6af3b1b98",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 49,
+    "steps": 7
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G2/untilSettlement",
+    "jsonlSHA256": "bb4e642c5e4db5e4fa8138ddeac90a0bf84ca3cd5d72ead954ce6b556c3226ab",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 50,
+    "steps": 7
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/G3/immediate",
+    "jsonlSHA256": "4c78e6ced9b5cca26a962bc0ecb44ad5d8417d7d8496a4ca773e967bf2c81d98",
+    "localEqualsBoth": true,
+    "outcome": "C85",
+    "planIdx": 51,
+    "steps": 7
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G3/window",
+    "jsonlSHA256": "57c956830dc8c0bda9e061b1cb0ba432d7e34c5390a849d4fc29736140b70a0b",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 52,
+    "steps": 7
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G3/untilSettlement",
+    "jsonlSHA256": "33557ad56a8a788b15ce0f087a7ea5dd94b1198617b10fc2825a39f949c46298",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 53,
+    "steps": 7
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G4/immediate",
+    "jsonlSHA256": "f5dcd6e443a4ff96d27d21fe1af9e5485848b2d6c4f1cdad6e4e80c5c7bbcf94",
+    "localEqualsBoth": true,
+    "outcome": "R90",
+    "planIdx": 111,
+    "steps": 5
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G4/window",
+    "jsonlSHA256": "265985f3fb53ba9df80711fd76f86e900e79737c7e6a6101417878500188da73",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 112,
+    "steps": 5
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G4/untilSettlement",
+    "jsonlSHA256": "7aaf176134c21beb857a2e9a6c23b91c414c080f4825f555186141bee4e274c3",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 113,
+    "steps": 5
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/G5/immediate",
+    "jsonlSHA256": "01fdbdfafebde356e1e75b482da4a532b6d18ce88ad956b4a1904c364f33a772",
+    "localEqualsBoth": true,
+    "outcome": "C85",
+    "planIdx": 171,
+    "steps": 7
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G5/window",
+    "jsonlSHA256": "0cc5ed2b332c47ebd159b452c86242247b01b72a56a1a2a59b6b1ac586429df2",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 172,
+    "steps": 7
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G5/untilSettlement",
+    "jsonlSHA256": "87a4be588c7c87e12df07e65c762f2ee9319cc09b2c2ddf48f8dbbd8eaf55e69",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 173,
+    "steps": 7
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G6/immediate",
+    "jsonlSHA256": "c08c379c25a934663d67b7fcf7cba6ca63effe708f1bf0cded46e6571c1a4d6a",
+    "localEqualsBoth": true,
+    "outcome": "R85",
+    "planIdx": 174,
+    "steps": 7
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G6/window",
+    "jsonlSHA256": "c51ccc3a1caa82906a81c72ad330655547ba5e09c29c7c30fdb3e4918110aeaf",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 175,
+    "steps": 7
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/G6/untilSettlement",
+    "jsonlSHA256": "a51fc9c4d3106eae8198e5a786765fd1ab7b724a130c890ab0a06edfd6e27aba",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 176,
+    "steps": 7
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/K3/immediate",
+    "jsonlSHA256": "08feeecff728dd1c848408e60de2bd9e55eacf017edb3cc567ca8d49f99576b5",
+    "localEqualsBoth": true,
+    "outcome": "R85",
+    "planIdx": 177,
+    "steps": 7
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/K3/window",
+    "jsonlSHA256": "d367015236f4d3abf7c5dfa9ae2eb7899641378427915b127f1f980bde1e1cf3",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 178,
+    "steps": 7
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/K3/untilSettlement",
+    "jsonlSHA256": "1cf6a5c482e2bc78a32e9ce76ca49f4a51cc9d094a5b4bda623eb637bb0b00f2",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 179,
+    "steps": 7
+  },
+  {
+    "balances": [
+      0,
+      100,
+      0
+    ],
+    "id": "baseline/K4/immediate",
+    "jsonlSHA256": "d4696f0b7f06bc57571cb1d98a8edcaa85889947c33cf4bb94cf5f8297ef8394",
+    "localEqualsBoth": true,
+    "outcome": "C85",
+    "planIdx": 180,
+    "steps": 9
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/K4/window",
+    "jsonlSHA256": "56da1de7931376a977c917827d68bd5d70f28ac989ddfd6cee9e234cd5475464",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 181,
+    "steps": 9
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/K4/untilSettlement",
+    "jsonlSHA256": "223af1b4e571ae052993afd20d6f8c216cb47c6b266a199143bbadda5f01a618",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 182,
+    "steps": 9
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/K5/immediate",
+    "jsonlSHA256": "169e8faea5b88e456ab036d7f06b03b83d5f1b90f49909532292772d1fa4c954",
+    "localEqualsBoth": true,
+    "outcome": "R85",
+    "planIdx": 183,
+    "steps": 9
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/K5/window",
+    "jsonlSHA256": "c06bd83dabbaf595d3f1fe11339f3aac71bec0f921c033b1bc04284e81e17380",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 184,
+    "steps": 9
+  },
+  {
+    "balances": [
+      100,
+      0,
+      0
+    ],
+    "id": "baseline/K5/untilSettlement",
+    "jsonlSHA256": "648f4464f57265d5f2aca9bd9e97761daa1b9c92f019f41f60dc4410d70c1d49",
+    "localEqualsBoth": true,
+    "outcome": "F101",
+    "planIdx": 185,
+    "steps": 9
+  }
+]

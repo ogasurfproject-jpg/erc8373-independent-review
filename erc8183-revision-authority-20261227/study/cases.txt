@@ -1,0 +1,40 @@
+# ID, precommitted rule, ordered events, admitted assessor, Cutoff, UntilSettlement, description
+# Each run starts in Submitted. A was activated at 79. E100 observes, F101 claims.
+# The last 3 columns after the event field are expectations, never EVM inputs.
+# Under the no-return policy B can still be named. D means the revision is open without an assessor.
+H1|allow|85 Y0,89 N0,89 PP,90 Y1,97 S|-|F101|F101|Provider proposes the new bytes alone
+H2|allow|85 Y0,89 N0,89 PP PC,90 Y1,97 S|D|F101|F101|Both accept the new bytes only
+H3|allow|85 Y0,89 N0,89 PP PC PA,90 Y1,97 S|D|F101|F101|Only the provider names A
+H4|allow|85 Y0,89 N0,89 PP PC PA CA,90 Y1,97 S|A|C97|C97|Both separately name A for the revised work
+H5|allow|85 Y0,89 N0,89 PP PC PA CA,90 N1,97 S|A|R97|R97|Same appointment with a fresh No
+H6|replace|85 Y0,89 N0,89 PP PC PA CA,90 Y1,97 S|D|F101|F101|Initial policy bars A even with two consents
+H7|replace|85 Y0,89 N0,89 PP PC PB CB,90 Y1,97 S|B|F101|F101|B is appointed but A votes
+H8|replace|85 Y0,89 N0,89 PP PC PB CB,90 YB,97 S|B|C97|C97|B is appointed and B votes
+H9|allow|85 N0,89 Y0,89 PP PC PA CA,90 Y1,97 S|A|C97|C97|Reverse the initial conflict
+H10|allow|85 Y0,89 N0,89 PP PC PA CA,90 Y0,97 S|A|F101|F101|Old round vote after a new mandate
+H11|allow|85 Y0,89 N0,89 PP PC PA CA,97 S|A|F101|F101|A mandate alone never casts a vote
+H12|allow|85 Y0,89 N0,89 PP PC PA CA,90 Y1,94 S,95 S|A|C95|C95|The five tick wait starts again
+H13|allow|85 Y0,89 N0,89 PP PC PA CA,90 Y1,100 S|A|F101|F101|The original deadline stays exclusive for Yes
+H14|allow|85 Y0,89 N0,89 PP PC PA CA,90 N1,100 S|A|F101|F101|The original deadline stays exclusive for No
+H15|allow|85 Y0,89 N0,89 PP PC PA CA,91 Y1,97 S|A|F101|F101|Reappointment cannot extend the first vote deadline
+H16|allow|90 Y0,94 N0 PP PC PA CA,95 Y1,97 S|-|F101|F101|Late conflict as in G2 leaves no admission time
+H17|allow|85 Y0,89 N0,90 PP PC PA CA Y1,97 S|A|C97|C97|Grant then vote in the last eligible tick
+H18|allow|85 Y0,89 N0,90 PP PC PA Y1 CA,97 S|A|F101|F101|Vote then grant at the same tick
+H19|allow|85 Y0,89 N0,89 PP PC PA CA,90 Y1,95 N1,97 S|A|C97|F101|Opposite vote at the exact cutoff
+H20|allow|85 Y0,89 N0,89 PP PC PA CA,90 Y1,94 N1,95 Y1,97 S|A|F101|F101|A second qualifying conflict is final
+H21|allow|85 Y0,89 N0,89 PP PC PA CA,90 Y1,97 S,98 PP N1 S|A|C97|C97|Terminal state cannot reopen
+H22|allow|85 Y0,89 N0,89 PP PX,90 Y1,97 S|-|F101|F101|Different new digests on the two approvals
+H23|allow|85 Y0,89 N0,89 PP PC PA CB,90 Y1 YB,97 S|D|F101|F101|The principals name different people
+H24|allow|85 Y0,89 N0,89 PP PC PA PA,90 Y1,97 S|D|F101|F101|A duplicate cannot supply the other consent
+H25|allow|85 Y0,89 N0,89 PP PC PA XA,90 Y1,97 S|D|F101|F101|A cannot supply the missing consent
+H26|allow|85 Y0,89 N0,89 PP PC PA CX,90 Y1,97 S|D|F101|F101|Grant targets a different round
+H27|allow|85 Y0,89 N0,89 P0 C0,90 Y1,97 S|-|F101|F101|Unchanged content cannot open a revision here
+H28|allow|85 Y0,89 PP PC,90 Y1,97 S|-|C97|C97|No qualifying conflict to activate this exception
+H29|allow|90 Y0,95 N0,97 S|-|C97|F101|D1 control with the original version
+H30|allow|85 Y0,89 N0,90 N0,97 S|-|F101|F101|G5 control
+H31|allow|85 N0,89 Y0,90 Y0,97 S|-|F101|F101|G6 control
+H32|allow|85 Y0,89 N0,89 PP PC PA CA,90 Y1,95 S N1,97 S|A|C95|C95|Settlement before a same tick opposing vote
+H33|allow|85 Y0,89 N0,89 PP PC PA CA,90 Y1,95 N1 S,97 S|A|C95|F101|Opposite order at the same tick
+H34|allow|85 Y0,89 N0,89 PA CA PP PC,90 Y1,97 S|D|F101|F101|No authority granted before admission
+H35|allow|85 Y0,89 N0,89 PP PC PA CA,90 Y1,97 S,100 F|A|C97|C97|Late refund cannot undo a completion
+H36|allow|85 Y0,89 N0,89 PP PC PA CA,90 Y1,99 S|A|C99|C99|Last eligible settlement tick
