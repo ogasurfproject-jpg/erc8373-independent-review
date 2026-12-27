@@ -1,0 +1,58 @@
+{
+  "captureRawSHA256": "edc1058b65710fd04f5620498d591e284593de326055ec35df19831f1ad91740",
+  "forum": [
+    {
+      "author": "pipavlo82",
+      "createdAt": "2026-12-27T17:48:11.231Z",
+      "id": 79697,
+      "postNumber": 531,
+      "rawUtf8SHA256": "bae1c3580e667348a34ae239895d056b73dfb3c46aefb27f7c394416d46aeab0",
+      "url": "https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902/531",
+      "version": 1
+    },
+    {
+      "author": "ThoughtProof",
+      "createdAt": "2026-12-27T18:04:39.545Z",
+      "id": 79699,
+      "postNumber": 532,
+      "rawUtf8SHA256": "e47cc24d27784434433eb19d6ca5ef7ce5d78417740099e1f7a0a502c80641bf",
+      "url": "https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902/532",
+      "version": 1
+    }
+  ],
+  "frozenStudy": {
+    "archive": "https://raw.githubusercontent.com/pipavlo82/erc8373-independent-review/6742ae5b97c697e906d7cd78ed9386b9146ec375/erc8183-revision-authority-20261227/ERC8183-Revision-Authority-20261227.zip",
+    "archiveSHA256": "cce3037823989a40b4e104c622e9f3bcd09efae67ab416ed2034bfa281bf5782",
+    "commit": "6742ae5b97c697e906d7cd78ed9386b9146ec375",
+    "url": "https://github.com/pipavlo82/erc8373-independent-review/tree/6742ae5b97c697e906d7cd78ed9386b9146ec375/erc8183-revision-authority-20261227"
+  },
+  "groupRuntimeKeccak256": {
+    "instrumented/untilSettlement/allow": "0xe34721bd556408a1d9c18cd1b5899acebca2c6343dee462099b346e8dfdfc8f5",
+    "instrumented/untilSettlement/replace": "0x49d807197b11d3d466e3a7914d406af9a64be9c7dec15f67bd2f198af5513bb8",
+    "instrumented/window/allow": "0x2e52db2920c3d822f5745e0258531625df3f3c065bda8f5d3ab24dbec1108c4f",
+    "instrumented/window/replace": "0xec30db90636e6c6303c58beebda3f7949367baba33c7eaf29d91e3f2ede863d6",
+    "legacy/untilSettlement/allow": "0x0bbf29644c93805ca7b51ba8f9c9f0a521a295ff34b72571a8811633bb376662",
+    "legacy/window/allow": "0xbf084eff4c530d9d7979161e0b9d5acc12634aa82a4eb2c924c2c2b3d02799f1"
+  },
+  "reference": {
+    "commit": "a078cab5cc8e9581c15f76c091ed96eed28f02f7",
+    "sha256": "257c35bbaecab58d0c36823fe8fb2d0fffc83d6f1fd7301d97674707784efa3a",
+    "url": "https://github.com/ethereum/ERCs/blob/a078cab5cc8e9581c15f76c091ed96eed28f02f7/ERCS/erc-8183.md"
+  },
+  "sources": {
+    "coreSHA256": "e9d077e112addd07c1adab8807c9541399cfb459e9790e37c87b7ee8da7b977d",
+    "eventTopic": "0x3ac6bbab9dcbf72fe9811542635d49a34d7f8e76c9e1c12f0680494513f02c13",
+    "legacyReviewSHA256": "8f39388d6946ddf7ab0869eb5725a34e07e5a3b13d6917f1f52eea0b70a0240f",
+    "proposedReviewSHA256": "1a1cbaa5be30c83e2b7618599edc3671024ea2f561e638070299e41cd07bf9d4"
+  },
+  "tools": {
+    "anvil": [
+      "anvil Version: 1.7.1",
+      "Commit SHA: 4072e48705af9d93e3c0f6e29e93b5e9a40caed8"
+    ],
+    "forge": [
+      "forge Version: 1.7.1",
+      "Commit SHA: 4072e48705af9d93e3c0f6e29e93b5e9a40caed8"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "additionalRuns": {
+    "legacy": 6,
+    "silentControls": 6
+  },
+  "emittedEvaluatorLogs": 2017,
+  "frozenComparison": {
+    "acceptanceEvents": {
+      "original": 316,
+      "revision": 40
+    },
+    "matched": 316,
+    "states": {
+      "ACCEPTED": 36,
+      "ACCEPTED_THEN_CONFLICT": 4,
+      "APPOINTED_NO_ACCEPTANCE": 44,
+      "NO_APPOINTMENT": 216,
+      "NO_REVISION": 16
+    },
+    "steps": 3136,
+    "terminalOutcomes": {
+      "C95": 5,
+      "C97": 26,
+      "C99": 2,
+      "F101": 281,
+      "R97": 2
+    }
+  },
+  "inputsSHA256": "edc1058b65710fd04f5620498d591e284593de326055ec35df19831f1ad91740",
+  "logProjectionComparisons": {
+    "untilSettlement": {
+      "legacyH18EqualsT1": true,
+      "patchedT1AddsOneVoteToH18": true,
+      "patchedX1EqualsH18": true,
+      "patchedX2EqualsH17": true,
+      "patchedX3EqualsH18": true
+    },
+    "window": {
+      "legacyH18EqualsT1": true,
+      "patchedT1AddsOneVoteToH18": true,
+      "patchedX1EqualsH18": true,
+      "patchedX2EqualsH17": true,
+      "patchedX3EqualsH18": true
+    }
+  },
+  "permutationSubsetsWithA": {
+    "untilSettlement": {
+      "ACCEPT": 4,
+      "NO_MANDATE": 8,
+      "NO_ROUND": 8
+    },
+    "window": {
+      "ACCEPT": 4,
+      "NO_MANDATE": 8,
+      "NO_ROUND": 8
+    }
+  },
+  "reasonSource": "Separate frozen call returns",
+  "scenarioReceipts": 2932,
+  "totalRuns": 328
+}

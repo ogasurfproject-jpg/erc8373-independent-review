@@ -1,0 +1,18 @@
+--- a/src/Review.sol
++++ b/src/Review.sol
+@@ -32,6 +32,7 @@
+     event VersionOpened(bytes32 indexed parent,bytes32 indexed child,bytes32 content);
+     event ActorAppointed(bytes32 indexed round,address indexed reviewer);
+     event Conflict(bytes32 indexed round,address indexed reviewer);
++    event VoteAccepted(bytes32 indexed scope,address indexed reviewer,bool answer);
+ 
+     constructor(IACP c,address buyer,address seller,address reporter,address a,address b,
+         bytes32 criteria,bytes32 v0,bool useCutoff,bool mayReturn) {
+@@ -113,6 +114,7 @@
+         if(acceptedAt==0){
+             if(block.timestamp>origin+90) return "TOO_LATE";
+             acceptedAt=block.timestamp; yes=answer;
++            emit VoteAccepted(scope,msg.sender,answer);
+             return "ACCEPT";
+         }
+         if(yes==answer) return "REPEAT";

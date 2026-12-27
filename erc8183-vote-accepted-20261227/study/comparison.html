@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>When did the vote count? · ERC-8183</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#16363c;background:#f4f7f4;font:17px/1.54 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:44px 24px}h1,h2{line-height:1.16;letter-spacing:-.032em}
+h1{font-size:clamp(33px,5vw,56px);margin:12px 0}h2{font-size:26px;margin:34px 0 10px}
+p{max-width:77ch;margin:8px 0 16px}small,.k{font-size:14px;color:#496366}.k{font-weight:700;letter-spacing:.09em}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0 10px}
+article{border:1px solid #c8d7d1;border-radius:12px;background:white;overflow:hidden;display:flex;flex-direction:column}
+article>*{padding:12px 18px}article div,article footer{border-top:1px solid #d4ded9}
+article header{flex:1 1 auto}article p{font-size:16px;margin:2px 0}b{font-size:23px}
+strong,small{display:block}.ok{background:#d8f4e8;color:#0b5a42}.off{background:#ffebe1;color:#883c1e}
+.ok small,.off small{color:inherit}.note{font-size:14px;color:#435e63}
+details{padding:12px 16px;background:white;border:1px solid #cfdbd9;border-radius:8px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}summary:focus-visible{outline:3px solid #1d7463}code,pre{font:14px/1.4 Consolas,monospace;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;background:#edf4f3;padding:14px}main>footer{border-top:1px solid #c8d7d1;padding:16px 0;margin-top:26px}
+@media(max-width:750px){main{padding:24px 15px}.cards{grid-template-columns:1fr}article div{padding:8px 16px}}
+@media print{body{font-size:13px;background:white}main{padding:4px}.cards{grid-template-columns:repeat(3,1fr)}article>*{padding:8px}details{break-inside:avoid}}
+</style><main>
+<div class="k">ERC-8183 &nbsp; / &nbsp; EVALUATOR STUDY &nbsp; / &nbsp; 27 DEC 2026</div>
+<h1>When did the vote count?</h1>
+<p>At the end of the same timestamp, A held the same appointment in all three runs. Only two runs recorded a vote on the revision. The extra event makes the order visible before settlement.</p>
+<h2>One block, three histories</h2>
+<p class="note">Block 13 · tick 90 · window policy · zero-based transaction and block-wide log positions</p>
+<section class="cards"><article><header><b>H17</b><p>Appoint A, then vote.</p></header>
+        <div><strong>Revision admitted</strong><small>tx 1 &middot; log 2</small></div>
+        <div><strong>A appointed</strong><small>tx 3 &middot; log 5</small></div>
+        <div class="ok"><strong>Yes accepted</strong><small>tx 4 &middot; log 6</small></div>
+        <footer><small>Later · 100 test units</small><strong>Provider at tick 97</strong></footer>
+        </article><article><header><b>H18</b><p>Vote, then appoint A.</p></header>
+        <div><strong>Revision admitted</strong><small>tx 1 &middot; log 2</small></div>
+        <div><strong>A appointed</strong><small>tx 4 &middot; log 5</small></div>
+        <div class="off"><strong>No acceptance</strong><small>No event on revision</small></div>
+        <footer><small>Later · 100 test units</small><strong>Client at tick 101</strong></footer>
+        </article><article><header><b>T1</b><p>Repeat H18, then vote again.</p></header>
+        <div><strong>Revision admitted</strong><small>tx 1 &middot; log 2</small></div>
+        <div><strong>A appointed</strong><small>tx 4 &middot; log 5</small></div>
+        <div class="ok"><strong>Yes accepted</strong><small>tx 5 &middot; log 6</small></div>
+        <footer><small>Later · 100 test units</small><strong>Provider at tick 97</strong></footer>
+        </article></section>
+<p class="note">The headers describe the test calls. The central rows come from evaluator events only. Later transfers were checked separately against core events and token balances.</p>
+<h2>What changed in T1?</h2>
+<p>Before the patch, H18 and T1 produced the same seven evaluator logs. With the patch, both also show the original vote at tick 85. T1 then adds one fresh <code>VoteAccepted</code> on the revision, after the appointment. The earlier attempt never counted.</p>
+<h2>What can silence tell us?</h2>
+<p>In H18, A voted too early. In X1, A used the previous scope. In X3, nobody tried to vote on the revision. Their event inputs are byte-for-byte identical. H17 and X2 also match because repeating an accepted vote adds no event.</p>
+<p class="note">Expand a group to see the exact shared input and its SHA-256. Each file contains only deployment assumptions and projected evaluator logs through tick 90. Transaction and block hashes are excluded.</p>
+<details><summary>H18 · X1 · X3 &nbsp; <code>d9745a0ebf72f81b…</code></summary><p>SHA-256 of the example JSON</p><code>d9745a0ebf72f81bf59d330273e73b33971581104cf4da5dca962e8adc5aacf0</code><pre>{
+  &quot;anchor&quot;: {
+    &quot;content&quot;: &quot;0x85f6603e3357f1dbc0cae7d4502d807b3e80a9f95db81cfe97c31b478739ecde&quot;,
+    &quot;eligible&quot;: [
+      &quot;0x15d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;,
+      &quot;0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc&quot;
+    ],
+    &quot;evaluator&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+    &quot;instrumented&quot;: true,
+    &quot;original&quot;: &quot;0x15d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;,
+    &quot;parent&quot;: &quot;0x3b93f128c195d984509f45137a52a5006ae4f15ac988acf29e760ddac0e27222&quot;,
+    &quot;revision&quot;: &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;
+  },
+  &quot;logs&quot;: [
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xb&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000001&quot;,
+      &quot;logIndex&quot;: &quot;0x0&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0x3ac6bbab9dcbf72fe9811542635d49a34d7f8e76c9e1c12f0680494513f02c13&quot;,
+        &quot;0x3b93f128c195d984509f45137a52a5006ae4f15ac988acf29e760ddac0e27222&quot;,
+        &quot;0x00000000000000000000000015d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x0&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xc&quot;,
+      &quot;data&quot;: &quot;0x&quot;,
+      &quot;logIndex&quot;: &quot;0x0&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0x3d87c4187abacaed9dc096cf6b8c4e130a46e375f7ee3951fa10231166617f42&quot;,
+        &quot;0x3b93f128c195d984509f45137a52a5006ae4f15ac988acf29e760ddac0e27222&quot;,
+        &quot;0x00000000000000000000000015d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x0&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000002&quot;,
+      &quot;logIndex&quot;: &quot;0x0&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xa9af5f6fea9d4637f344169a753bc3658ff62ad1b1ed8d721ad2a9565a7a581d&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;,
+        &quot;0x0000000000000000000000003c44cdddb6a900fa2b585dd299e03d12fa4293bc&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x0&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000003&quot;,
+      &quot;logIndex&quot;: &quot;0x1&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xa9af5f6fea9d4637f344169a753bc3658ff62ad1b1ed8d721ad2a9565a7a581d&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;,
+        &quot;0x00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x1&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x85f6603e3357f1dbc0cae7d4502d807b3e80a9f95db81cfe97c31b478739ecde&quot;,
+      &quot;logIndex&quot;: &quot;0x2&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xfe67f63b3263b72354306b261a95283ca12758892dd0727e292205e2f52c39aa&quot;,
+        &quot;0x3b93f128c195d984509f45137a52a5006ae4f15ac988acf29e760ddac0e27222&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x1&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000002&quot;,
+      &quot;logIndex&quot;: &quot;0x3&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xa9af5f6fea9d4637f344169a753bc3658ff62ad1b1ed8d721ad2a9565a7a581d&quot;,
+        &quot;0xe89cc6e997adc2a412930da1a264194d10b1030666e6191ca7ec69d7af3dbfe6&quot;,
+        &quot;0x0000000000000000000000003c44cdddb6a900fa2b585dd299e03d12fa4293bc&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x2&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000003&quot;,
+      &quot;logIndex&quot;: &quot;0x4&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xa9af5f6fea9d4637f344169a753bc3658ff62ad1b1ed8d721ad2a9565a7a581d&quot;,
+        &quot;0xe89cc6e997adc2a412930da1a264194d10b1030666e6191ca7ec69d7af3dbfe6&quot;,
+        &quot;0x00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x4&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x&quot;,
+      &quot;logIndex&quot;: &quot;0x5&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xb21b5c0fc6a831f102cc51c4d488fac0175fb12934ede11bb40537eac4449406&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;,
+        &quot;0x00000000000000000000000015d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x4&quot;
+    }
+  ]
+}
+</pre></details>
+<details><summary>T1 &nbsp; <code>62c5253f4d234d3b…</code></summary><p>SHA-256 of the example JSON</p><code>62c5253f4d234d3b212ada3015cc769548338c49c087ab6edb7c9e6dcd3d666d</code><pre>{
+  &quot;anchor&quot;: {
+    &quot;content&quot;: &quot;0x85f6603e3357f1dbc0cae7d4502d807b3e80a9f95db81cfe97c31b478739ecde&quot;,
+    &quot;eligible&quot;: [
+      &quot;0x15d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;,
+      &quot;0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc&quot;
+    ],
+    &quot;evaluator&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+    &quot;instrumented&quot;: true,
+    &quot;original&quot;: &quot;0x15d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;,
+    &quot;parent&quot;: &quot;0x3b93f128c195d984509f45137a52a5006ae4f15ac988acf29e760ddac0e27222&quot;,
+    &quot;revision&quot;: &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;
+  },
+  &quot;logs&quot;: [
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xb&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000001&quot;,
+      &quot;logIndex&quot;: &quot;0x0&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0x3ac6bbab9dcbf72fe9811542635d49a34d7f8e76c9e1c12f0680494513f02c13&quot;,
+        &quot;0x3b93f128c195d984509f45137a52a5006ae4f15ac988acf29e760ddac0e27222&quot;,
+        &quot;0x00000000000000000000000015d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x0&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xc&quot;,
+      &quot;data&quot;: &quot;0x&quot;,
+      &quot;logIndex&quot;: &quot;0x0&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0x3d87c4187abacaed9dc096cf6b8c4e130a46e375f7ee3951fa10231166617f42&quot;,
+        &quot;0x3b93f128c195d984509f45137a52a5006ae4f15ac988acf29e760ddac0e27222&quot;,
+        &quot;0x00000000000000000000000015d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x0&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000002&quot;,
+      &quot;logIndex&quot;: &quot;0x0&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xa9af5f6fea9d4637f344169a753bc3658ff62ad1b1ed8d721ad2a9565a7a581d&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;,
+        &quot;0x0000000000000000000000003c44cdddb6a900fa2b585dd299e03d12fa4293bc&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x0&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000003&quot;,
+      &quot;logIndex&quot;: &quot;0x1&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xa9af5f6fea9d4637f344169a753bc3658ff62ad1b1ed8d721ad2a9565a7a581d&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;,
+        &quot;0x00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x1&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x85f6603e3357f1dbc0cae7d4502d807b3e80a9f95db81cfe97c31b478739ecde&quot;,
+      &quot;logIndex&quot;: &quot;0x2&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xfe67f63b3263b72354306b261a95283ca12758892dd0727e292205e2f52c39aa&quot;,
+        &quot;0x3b93f128c195d984509f45137a52a5006ae4f15ac988acf29e760ddac0e27222&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x1&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000002&quot;,
+      &quot;logIndex&quot;: &quot;0x3&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xa9af5f6fea9d4637f344169a753bc3658ff62ad1b1ed8d721ad2a9565a7a581d&quot;,
+        &quot;0xe89cc6e997adc2a412930da1a264194d10b1030666e6191ca7ec69d7af3dbfe6&quot;,
+        &quot;0x0000000000000000000000003c44cdddb6a900fa2b585dd299e03d12fa4293bc&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x2&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000003&quot;,
+      &quot;logIndex&quot;: &quot;0x4&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xa9af5f6fea9d4637f344169a753bc3658ff62ad1b1ed8d721ad2a9565a7a581d&quot;,
+        &quot;0xe89cc6e997adc2a412930da1a264194d10b1030666e6191ca7ec69d7af3dbfe6&quot;,
+        &quot;0x00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x4&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x&quot;,
+      &quot;logIndex&quot;: &quot;0x5&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xb21b5c0fc6a831f102cc51c4d488fac0175fb12934ede11bb40537eac4449406&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;,
+        &quot;0x00000000000000000000000015d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x4&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000001&quot;,
+      &quot;logIndex&quot;: &quot;0x6&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0x3ac6bbab9dcbf72fe9811542635d49a34d7f8e76c9e1c12f0680494513f02c13&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;,
+        &quot;0x00000000000000000000000015d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x5&quot;
+    }
+  ]
+}
+</pre></details>
+<details><summary>H17 · X2 &nbsp; <code>54d6089b4d7bc43b…</code></summary><p>SHA-256 of the example JSON</p><code>54d6089b4d7bc43b026fcf78b22d0fb87f64eea60457e71a2c096a88637f7380</code><pre>{
+  &quot;anchor&quot;: {
+    &quot;content&quot;: &quot;0x85f6603e3357f1dbc0cae7d4502d807b3e80a9f95db81cfe97c31b478739ecde&quot;,
+    &quot;eligible&quot;: [
+      &quot;0x15d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;,
+      &quot;0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc&quot;
+    ],
+    &quot;evaluator&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+    &quot;instrumented&quot;: true,
+    &quot;original&quot;: &quot;0x15d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;,
+    &quot;parent&quot;: &quot;0x3b93f128c195d984509f45137a52a5006ae4f15ac988acf29e760ddac0e27222&quot;,
+    &quot;revision&quot;: &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;
+  },
+  &quot;logs&quot;: [
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xb&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000001&quot;,
+      &quot;logIndex&quot;: &quot;0x0&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0x3ac6bbab9dcbf72fe9811542635d49a34d7f8e76c9e1c12f0680494513f02c13&quot;,
+        &quot;0x3b93f128c195d984509f45137a52a5006ae4f15ac988acf29e760ddac0e27222&quot;,
+        &quot;0x00000000000000000000000015d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x0&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xc&quot;,
+      &quot;data&quot;: &quot;0x&quot;,
+      &quot;logIndex&quot;: &quot;0x0&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0x3d87c4187abacaed9dc096cf6b8c4e130a46e375f7ee3951fa10231166617f42&quot;,
+        &quot;0x3b93f128c195d984509f45137a52a5006ae4f15ac988acf29e760ddac0e27222&quot;,
+        &quot;0x00000000000000000000000015d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x0&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000002&quot;,
+      &quot;logIndex&quot;: &quot;0x0&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xa9af5f6fea9d4637f344169a753bc3658ff62ad1b1ed8d721ad2a9565a7a581d&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;,
+        &quot;0x0000000000000000000000003c44cdddb6a900fa2b585dd299e03d12fa4293bc&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x0&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000003&quot;,
+      &quot;logIndex&quot;: &quot;0x1&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xa9af5f6fea9d4637f344169a753bc3658ff62ad1b1ed8d721ad2a9565a7a581d&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;,
+        &quot;0x00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x1&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x85f6603e3357f1dbc0cae7d4502d807b3e80a9f95db81cfe97c31b478739ecde&quot;,
+      &quot;logIndex&quot;: &quot;0x2&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xfe67f63b3263b72354306b261a95283ca12758892dd0727e292205e2f52c39aa&quot;,
+        &quot;0x3b93f128c195d984509f45137a52a5006ae4f15ac988acf29e760ddac0e27222&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x1&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000002&quot;,
+      &quot;logIndex&quot;: &quot;0x3&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xa9af5f6fea9d4637f344169a753bc3658ff62ad1b1ed8d721ad2a9565a7a581d&quot;,
+        &quot;0xe89cc6e997adc2a412930da1a264194d10b1030666e6191ca7ec69d7af3dbfe6&quot;,
+        &quot;0x0000000000000000000000003c44cdddb6a900fa2b585dd299e03d12fa4293bc&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x2&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000003&quot;,
+      &quot;logIndex&quot;: &quot;0x4&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xa9af5f6fea9d4637f344169a753bc3658ff62ad1b1ed8d721ad2a9565a7a581d&quot;,
+        &quot;0xe89cc6e997adc2a412930da1a264194d10b1030666e6191ca7ec69d7af3dbfe6&quot;,
+        &quot;0x00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x3&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x&quot;,
+      &quot;logIndex&quot;: &quot;0x5&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0xb21b5c0fc6a831f102cc51c4d488fac0175fb12934ede11bb40537eac4449406&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;,
+        &quot;0x00000000000000000000000015d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x3&quot;
+    },
+    {
+      &quot;address&quot;: &quot;0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0&quot;,
+      &quot;blockNumber&quot;: &quot;0xd&quot;,
+      &quot;data&quot;: &quot;0x0000000000000000000000000000000000000000000000000000000000000001&quot;,
+      &quot;logIndex&quot;: &quot;0x6&quot;,
+      &quot;removed&quot;: false,
+      &quot;topics&quot;: [
+        &quot;0x3ac6bbab9dcbf72fe9811542635d49a34d7f8e76c9e1c12f0680494513f02c13&quot;,
+        &quot;0x17e6bbb949e4a9cc52f630791edb65e85f9e78913d63ab36b5817bae8d399cc7&quot;,
+        &quot;0x00000000000000000000000015d34aaf54267db7d7c367839aaf71a00a2c6a65&quot;
+      ],
+      &quot;transactionIndex&quot;: &quot;0x4&quot;
+    }
+  ]
+}
+</pre></details>
+<footer><strong>316 of 316 revised-round findings matched the call record.</strong>
+<small>Local Anvil · two waiting policies · 328 runs including controls · pinned evaluator and complete logs assumed. A later conflict can still prevent settlement.</small></footer>
+</main></html>

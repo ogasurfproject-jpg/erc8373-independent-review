@@ -1,0 +1,510 @@
+{
+  "untilSettlement": {
+    "instrumented": {
+      "H17": {
+        "coreOutcome": "C97",
+        "evaluatorLogCount": 9,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": true,
+          "appointment": [
+            13,
+            3,
+            5
+          ],
+          "position": [
+            13,
+            4,
+            6
+          ],
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "ACCEPTED"
+        },
+        "projectedLogsSHA256": "e59949419e8a29c3256c90377f9dbccd494436aa406eb8c919bfe5c03351cf6c"
+      },
+      "H18": {
+        "coreOutcome": "F101",
+        "evaluatorLogCount": 8,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": null,
+          "appointment": [
+            13,
+            4,
+            5
+          ],
+          "position": null,
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "APPOINTED_NO_ACCEPTANCE"
+        },
+        "projectedLogsSHA256": "6ad0e9eaff679da7c728e67371f5505614999b13ba005da4994ee0b71bf93c6c"
+      },
+      "H19": {
+        "coreOutcome": "F101",
+        "evaluatorLogCount": 10,
+        "finding": {
+          "admission": [
+            12,
+            2,
+            3
+          ],
+          "answer": true,
+          "appointment": [
+            12,
+            4,
+            6
+          ],
+          "position": [
+            13,
+            0,
+            0
+          ],
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "ACCEPTED_THEN_CONFLICT"
+        },
+        "projectedLogsSHA256": "2d872ad3e526be53d3e00be8b50df726efd948a092f8e74dc68a26308856d85e"
+      },
+      "H5": {
+        "coreOutcome": "R97",
+        "evaluatorLogCount": 9,
+        "finding": {
+          "admission": [
+            12,
+            2,
+            3
+          ],
+          "answer": false,
+          "appointment": [
+            12,
+            4,
+            6
+          ],
+          "position": [
+            13,
+            0,
+            0
+          ],
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "ACCEPTED"
+        },
+        "projectedLogsSHA256": "7b012fe03c0b27ff31b7c77a5619cd509608ca59af9c07af6f8a5352822a7d12"
+      },
+      "T1": {
+        "coreOutcome": "C97",
+        "evaluatorLogCount": 9,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": true,
+          "appointment": [
+            13,
+            4,
+            5
+          ],
+          "position": [
+            13,
+            5,
+            6
+          ],
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "ACCEPTED"
+        },
+        "projectedLogsSHA256": "a3f123848765df66a0e94c9b4679b8465aebcff28fa09f6496f3dce88c8959d9"
+      },
+      "T2": {
+        "coreOutcome": "F101",
+        "evaluatorLogCount": 8,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": null,
+          "appointment": [
+            13,
+            4,
+            5
+          ],
+          "position": null,
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "APPOINTED_NO_ACCEPTANCE"
+        },
+        "projectedLogsSHA256": "6ad0e9eaff679da7c728e67371f5505614999b13ba005da4994ee0b71bf93c6c"
+      },
+      "X1": {
+        "coreOutcome": "F101",
+        "evaluatorLogCount": 8,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": null,
+          "appointment": [
+            13,
+            4,
+            5
+          ],
+          "position": null,
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "APPOINTED_NO_ACCEPTANCE"
+        },
+        "projectedLogsSHA256": "6ad0e9eaff679da7c728e67371f5505614999b13ba005da4994ee0b71bf93c6c"
+      },
+      "X2": {
+        "coreOutcome": "C97",
+        "evaluatorLogCount": 9,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": true,
+          "appointment": [
+            13,
+            3,
+            5
+          ],
+          "position": [
+            13,
+            4,
+            6
+          ],
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "ACCEPTED"
+        },
+        "projectedLogsSHA256": "e59949419e8a29c3256c90377f9dbccd494436aa406eb8c919bfe5c03351cf6c"
+      },
+      "X3": {
+        "coreOutcome": "F101",
+        "evaluatorLogCount": 8,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": null,
+          "appointment": [
+            13,
+            4,
+            5
+          ],
+          "position": null,
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "APPOINTED_NO_ACCEPTANCE"
+        },
+        "projectedLogsSHA256": "6ad0e9eaff679da7c728e67371f5505614999b13ba005da4994ee0b71bf93c6c"
+      }
+    },
+    "legacy": {
+      "H17": {
+        "coreOutcome": "C97",
+        "evaluatorLogCount": 7,
+        "finding": {
+          "admission": null,
+          "answer": null,
+          "appointment": null,
+          "position": null,
+          "reviewer": null,
+          "state": "UNOBSERVABLE"
+        },
+        "projectedLogsSHA256": "138437378b38fa57c9b2c5710c0435c82bb383389e516609abe3ea0af6023902"
+      },
+      "H18": {
+        "coreOutcome": "F101",
+        "evaluatorLogCount": 7,
+        "finding": {
+          "admission": null,
+          "answer": null,
+          "appointment": null,
+          "position": null,
+          "reviewer": null,
+          "state": "UNOBSERVABLE"
+        },
+        "projectedLogsSHA256": "2ee3af43e535d5469c6b05ae300a10271d8f3c900924aa654b0897bcee7bdddd"
+      },
+      "T1": {
+        "coreOutcome": "C97",
+        "evaluatorLogCount": 7,
+        "finding": {
+          "admission": null,
+          "answer": null,
+          "appointment": null,
+          "position": null,
+          "reviewer": null,
+          "state": "UNOBSERVABLE"
+        },
+        "projectedLogsSHA256": "2ee3af43e535d5469c6b05ae300a10271d8f3c900924aa654b0897bcee7bdddd"
+      }
+    }
+  },
+  "window": {
+    "instrumented": {
+      "H17": {
+        "coreOutcome": "C97",
+        "evaluatorLogCount": 9,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": true,
+          "appointment": [
+            13,
+            3,
+            5
+          ],
+          "position": [
+            13,
+            4,
+            6
+          ],
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "ACCEPTED"
+        },
+        "projectedLogsSHA256": "89afb45857610a608deaeb11cfc8afce46d72532caa8c5793a4aec8b3d9aa097"
+      },
+      "H18": {
+        "coreOutcome": "F101",
+        "evaluatorLogCount": 8,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": null,
+          "appointment": [
+            13,
+            4,
+            5
+          ],
+          "position": null,
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "APPOINTED_NO_ACCEPTANCE"
+        },
+        "projectedLogsSHA256": "c2b4a1b1f408c05acb0ccdc155612df25c5a0cc0801e0b2f5e579f1db31b4f58"
+      },
+      "H19": {
+        "coreOutcome": "C97",
+        "evaluatorLogCount": 9,
+        "finding": {
+          "admission": [
+            12,
+            2,
+            3
+          ],
+          "answer": true,
+          "appointment": [
+            12,
+            4,
+            6
+          ],
+          "position": [
+            13,
+            0,
+            0
+          ],
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "ACCEPTED"
+        },
+        "projectedLogsSHA256": "4899b04a14ecf204af00d80ce98e9720332bfdbb5c8f4f0c301a313287c4a342"
+      },
+      "H5": {
+        "coreOutcome": "R97",
+        "evaluatorLogCount": 9,
+        "finding": {
+          "admission": [
+            12,
+            2,
+            3
+          ],
+          "answer": false,
+          "appointment": [
+            12,
+            4,
+            6
+          ],
+          "position": [
+            13,
+            0,
+            0
+          ],
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "ACCEPTED"
+        },
+        "projectedLogsSHA256": "f476c6f06b491c329d2f6f4219bd876e9181ce8fe6aa3655a6b6a3ef163aafa9"
+      },
+      "T1": {
+        "coreOutcome": "C97",
+        "evaluatorLogCount": 9,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": true,
+          "appointment": [
+            13,
+            4,
+            5
+          ],
+          "position": [
+            13,
+            5,
+            6
+          ],
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "ACCEPTED"
+        },
+        "projectedLogsSHA256": "8f68b7f273a7d5fa70017cda24cee21903c9850eaf2d3c0ad4d86bdd3eab4784"
+      },
+      "T2": {
+        "coreOutcome": "F101",
+        "evaluatorLogCount": 8,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": null,
+          "appointment": [
+            13,
+            4,
+            5
+          ],
+          "position": null,
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "APPOINTED_NO_ACCEPTANCE"
+        },
+        "projectedLogsSHA256": "c2b4a1b1f408c05acb0ccdc155612df25c5a0cc0801e0b2f5e579f1db31b4f58"
+      },
+      "X1": {
+        "coreOutcome": "F101",
+        "evaluatorLogCount": 8,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": null,
+          "appointment": [
+            13,
+            4,
+            5
+          ],
+          "position": null,
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "APPOINTED_NO_ACCEPTANCE"
+        },
+        "projectedLogsSHA256": "c2b4a1b1f408c05acb0ccdc155612df25c5a0cc0801e0b2f5e579f1db31b4f58"
+      },
+      "X2": {
+        "coreOutcome": "C97",
+        "evaluatorLogCount": 9,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": true,
+          "appointment": [
+            13,
+            3,
+            5
+          ],
+          "position": [
+            13,
+            4,
+            6
+          ],
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "ACCEPTED"
+        },
+        "projectedLogsSHA256": "89afb45857610a608deaeb11cfc8afce46d72532caa8c5793a4aec8b3d9aa097"
+      },
+      "X3": {
+        "coreOutcome": "F101",
+        "evaluatorLogCount": 8,
+        "finding": {
+          "admission": [
+            13,
+            1,
+            2
+          ],
+          "answer": null,
+          "appointment": [
+            13,
+            4,
+            5
+          ],
+          "position": null,
+          "reviewer": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+          "state": "APPOINTED_NO_ACCEPTANCE"
+        },
+        "projectedLogsSHA256": "c2b4a1b1f408c05acb0ccdc155612df25c5a0cc0801e0b2f5e579f1db31b4f58"
+      }
+    },
+    "legacy": {
+      "H17": {
+        "coreOutcome": "C97",
+        "evaluatorLogCount": 7,
+        "finding": {
+          "admission": null,
+          "answer": null,
+          "appointment": null,
+          "position": null,
+          "reviewer": null,
+          "state": "UNOBSERVABLE"
+        },
+        "projectedLogsSHA256": "d18152b21cf74ba49c4606c5e9107969f3c8545c23d694abf0bc3379587fb381"
+      },
+      "H18": {
+        "coreOutcome": "F101",
+        "evaluatorLogCount": 7,
+        "finding": {
+          "admission": null,
+          "answer": null,
+          "appointment": null,
+          "position": null,
+          "reviewer": null,
+          "state": "UNOBSERVABLE"
+        },
+        "projectedLogsSHA256": "3662c7cf00fbb0b29b456fec3b4e3df90404af40339a23dcb33fdbccc96c692d"
+      },
+      "T1": {
+        "coreOutcome": "C97",
+        "evaluatorLogCount": 7,
+        "finding": {
+          "admission": null,
+          "answer": null,
+          "appointment": null,
+          "position": null,
+          "reviewer": null,
+          "state": "UNOBSERVABLE"
+        },
+        "projectedLogsSHA256": "3662c7cf00fbb0b29b456fec3b4e3df90404af40339a23dcb33fdbccc96c692d"
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "checks": [
+    {
+      "bytes": 14997,
+      "canonicalResultDigest": "3ea2089159a61c1e55f91d9ae529da46b1fa30cf25777194eb0acb75316034ac",
+      "expectedSHA256": "aae74e483e5184ea73543f936c36784d972cafb822eb243347188df1d1ee38ad",
+      "label": "316 event findings vs frozen call findings",
+      "observedSHA256": "aae74e483e5184ea73543f936c36784d972cafb822eb243347188df1d1ee38ad",
+      "outcome": "VERIFIED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    },
+    {
+      "bytes": 36,
+      "canonicalResultDigest": "27ddc18c34e48ecdc93402706e1131ece31aa3fcba7b9510bca06907275db285",
+      "expectedSHA256": "ef20d961173f2e06979179cabf7e386b2c2956367e18d8655b2d4b9dcf0d1e5f",
+      "label": "H18 vs T1 revised findings",
+      "observedSHA256": "76ab97cf13a71aa1dbae63c3a756adab5f394abd252b886861c6c7ce020915d0",
+      "outcome": "REFUTED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    },
+    {
+      "bytes": 2876,
+      "canonicalResultDigest": "860b38cd16c5af5de358349c9e438623e7f23acb3a593173d64b33a977843f8f",
+      "expectedSHA256": "02470d132f1f5b772a5a1818c786586466ab3ac4e8ad44c70243fde232bf5775",
+      "label": "Legacy H18 vs T1 event projection",
+      "observedSHA256": "02470d132f1f5b772a5a1818c786586466ab3ac4e8ad44c70243fde232bf5775",
+      "outcome": "VERIFIED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    },
+    {
+      "bytes": 3305,
+      "canonicalResultDigest": "385a1b1264b2db93398fd1f84fac6d5de298fe542da317598c9bfb4d38ddb368",
+      "expectedSHA256": "b1a88e4c6d4f0ea5b19a0092bee495655fcffd2426751a11c6af5bf9c25353eb",
+      "label": "Patched H18 vs T1 event projection",
+      "observedSHA256": "35115975bea8013be399580a0545113f7b97c31d4239a311ec8c19dd7259863c",
+      "outcome": "REFUTED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    },
+    {
+      "bytes": 3305,
+      "canonicalResultDigest": "5381db981821cdbf89376f4e3377244752fe4942867668c9e6d4c8a6935acd7b",
+      "expectedSHA256": "35115975bea8013be399580a0545113f7b97c31d4239a311ec8c19dd7259863c",
+      "label": "Patched H18 vs X1 event projection",
+      "observedSHA256": "35115975bea8013be399580a0545113f7b97c31d4239a311ec8c19dd7259863c",
+      "outcome": "VERIFIED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    },
+    {
+      "bytes": 3734,
+      "canonicalResultDigest": "b1f576743cf1f2a59bb51a05f9949d3304c717cc7f45d40e17a5390037f6a0e6",
+      "expectedSHA256": "b3f08c35d8e981ea7a3b31c829c97e2a1cf0dc47ce5ba4367e2c8386332c99bb",
+      "label": "Patched H17 vs X2 event projection",
+      "observedSHA256": "b3f08c35d8e981ea7a3b31c829c97e2a1cf0dc47ce5ba4367e2c8386332c99bb",
+      "outcome": "VERIFIED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    },
+    {
+      "bytes": 3305,
+      "canonicalResultDigest": "5381db981821cdbf89376f4e3377244752fe4942867668c9e6d4c8a6935acd7b",
+      "expectedSHA256": "35115975bea8013be399580a0545113f7b97c31d4239a311ec8c19dd7259863c",
+      "label": "Patched H18 vs X3 event projection",
+      "observedSHA256": "35115975bea8013be399580a0545113f7b97c31d4239a311ec8c19dd7259863c",
+      "outcome": "VERIFIED",
+      "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "replay": "REPRODUCED"
+    }
+  ],
+  "profile": "rvr-generic-sha256-equals-v0",
+  "source": "9dd36e882dd372f264b77b179130948aa5adcbde"
+}
