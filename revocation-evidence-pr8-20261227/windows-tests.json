@@ -1,0 +1,31 @@
+{
+  "cryptography": "51.0.1",
+  "git_core_autocrlf": true,
+  "git_tree": "f4fd5dd8f51ee677c446d603538e931a31b56019",
+  "head": "2ebad88094c52851d74960be2e2fa49afaa13445",
+  "log_hashes": "SHA-256 over stdout followed by stderr with CRLF normalized to LF. Local logs include timings.",
+  "node": "22.15.0",
+  "platform": "Windows x64",
+  "python": "3.12.10",
+  "suites": {
+    "cases": {
+      "exit": 0,
+      "log_sha256": "8cddacd99a6c27420065b07fb83e56c2eca9bb217fec93b0ef44cfe716e82f28",
+      "passed": 35,
+      "skips": 0
+    },
+    "core": {
+      "exit": 0,
+      "log_sha256": "23d3bfe0bcae8f4c87caef82ad86d0f7707a45c1ebca59f7e53028e86796ce78",
+      "passed": 19,
+      "skips": 0
+    },
+    "umbrella": {
+      "exit": 0,
+      "log_sha256": "b0f844d0e99f1bb674815e1838b309e1a7b761bcbeacd781a5ea511a92bedc7f",
+      "passed": 124,
+      "skips": 0
+    }
+  },
+  "utc_completion": "2026-12-27T02:13:05Z"
+}

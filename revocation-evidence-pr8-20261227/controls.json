@@ -1,0 +1,189 @@
+{
+  "baseline": "eeecc4f236c5cf2ff3a937a87762daec5394a6ee",
+  "commit": "2ebad88094c52851d74960be2e2fa49afaa13445",
+  "export_b_preserved": {
+    "principal-passkey.txt": {
+      "bytes": 123,
+      "sha256": "f7fb51e60dd3a7ecef8dd39c33ddcae92668481e850b3cfea4a6c1e2491b3913"
+    },
+    "receipt-public-key.txt": {
+      "bytes": 123,
+      "sha256": "245c1d3c916037e42de482b4370c5a2a56770b245bb08b65e8907c1135ba8c3a"
+    },
+    "receipts.jsonl": {
+      "bytes": 31668,
+      "sha256": "ad8a3a912912d9f40c396ea1eb3f94438a2f2cd2128b7749797799787ab4a4d1"
+    },
+    "witness.json": {
+      "bytes": 178090,
+      "sha256": "5ee3e0e59ffeafa22d32a4b6a8fb329a28dafd2a0b0dae4a53834b97197f2b56"
+    }
+  },
+  "matrix_sha256": "da97994e14d1de4a3a0a76332b0b4c990f3cac022369e0e75790a2a519d05c8a",
+  "public_runs": {
+    "2026-12-15-a": {
+      "no_keys": {
+        "no_effect_after_revocation": {
+          "findings": [
+            "effect_not_orderable",
+            "sink_not_shown_live_across_revocation",
+            "sink_head_not_signed",
+            "phone_key_not_supplied"
+          ],
+          "status": "NOT_ESTABLISHED"
+        },
+        "revocation_enforced": {
+          "findings": [
+            "no_attempt_observed",
+            "phone_key_not_supplied"
+          ],
+          "status": "NOT_ESTABLISHED"
+        },
+        "revocation_issued": {
+          "findings": [
+            "time_not_witnessed",
+            "principal_key_not_supplied",
+            "phone_key_not_supplied"
+          ],
+          "status": "NOT_ESTABLISHED"
+        }
+      },
+      "time": {
+        "bitcoin": null,
+        "stated_t": "2026-12-15T13:12:18.865Z",
+        "witness": null
+      },
+      "with_keys": {
+        "no_effect_after_revocation": {
+          "findings": [
+            "effect_not_orderable",
+            "sink_not_shown_live_across_revocation",
+            "sink_head_not_signed"
+          ],
+          "status": "NOT_ESTABLISHED"
+        },
+        "revocation_enforced": {
+          "findings": [
+            "no_attempt_observed"
+          ],
+          "status": "NOT_ESTABLISHED"
+        },
+        "revocation_issued": {
+          "findings": [
+            "time_not_witnessed"
+          ],
+          "status": "NOT_ESTABLISHED"
+        }
+      }
+    },
+    "2026-12-15-b": {
+      "no_keys": {
+        "no_effect_after_revocation": {
+          "findings": [
+            "sink_not_shown_live_across_revocation",
+            "sink_head_not_signed",
+            "phone_key_not_supplied"
+          ],
+          "status": "NOT_ESTABLISHED"
+        },
+        "revocation_enforced": {
+          "findings": [
+            "phone_key_not_supplied"
+          ],
+          "status": "NOT_ESTABLISHED"
+        },
+        "revocation_issued": {
+          "findings": [
+            "time_not_witnessed",
+            "principal_key_not_supplied",
+            "phone_key_not_supplied"
+          ],
+          "status": "NOT_ESTABLISHED"
+        }
+      },
+      "time": {
+        "bitcoin": null,
+        "stated_t": "2026-12-15T13:22:44.271Z",
+        "witness": null
+      },
+      "with_keys": {
+        "no_effect_after_revocation": {
+          "findings": [
+            "sink_not_shown_live_across_revocation",
+            "sink_head_not_signed"
+          ],
+          "status": "NOT_ESTABLISHED"
+        },
+        "revocation_enforced": {
+          "findings": [],
+          "status": "ESTABLISHED"
+        },
+        "revocation_issued": {
+          "findings": [
+            "time_not_witnessed"
+          ],
+          "status": "NOT_ESTABLISHED"
+        }
+      }
+    },
+    "2026-12-17-c": {
+      "no_keys": {
+        "no_effect_after_revocation": {
+          "findings": [
+            "sink_head_not_signed",
+            "phone_key_not_supplied"
+          ],
+          "status": "NOT_ESTABLISHED"
+        },
+        "revocation_enforced": {
+          "findings": [
+            "open_session_not_tested",
+            "phone_key_not_supplied",
+            "gate_key_not_supplied"
+          ],
+          "status": "NOT_ESTABLISHED"
+        },
+        "revocation_issued": {
+          "findings": [
+            "principal_key_not_supplied",
+            "phone_key_not_supplied"
+          ],
+          "status": "NOT_ESTABLISHED"
+        }
+      },
+      "time": {
+        "bitcoin": {
+          "after_t_seconds": 23538,
+          "block": 980615,
+          "header_time": "2026-12-18T02:09:04Z"
+        },
+        "stated_t": "2026-12-17T19:36:45.766Z",
+        "witness": {
+          "after_t_seconds": 9,
+          "receipt_sha256": "907012f04e7e633c9de68dd081873914730af0c99aa54c8c87f72990ba7785a5",
+          "row": 906,
+          "time": "2026-12-17T19:36:55.205Z",
+          "under_a_checked_head": false
+        }
+      },
+      "with_keys": {
+        "no_effect_after_revocation": {
+          "findings": [
+            "sink_head_not_signed"
+          ],
+          "status": "NOT_ESTABLISHED"
+        },
+        "revocation_enforced": {
+          "findings": [
+            "open_session_not_tested"
+          ],
+          "status": "NOT_ESTABLISHED"
+        },
+        "revocation_issued": {
+          "findings": [],
+          "status": "ESTABLISHED"
+        }
+      }
+    }
+  }
+}
