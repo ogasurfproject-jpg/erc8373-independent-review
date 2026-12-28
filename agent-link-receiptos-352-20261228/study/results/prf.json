@@ -1,0 +1,1409 @@
+{
+  "ignore_event_type": {
+    "outcome": "PRESERVED",
+    "reason": "canonical-protected-semantics-equal"
+  },
+  "missing_scope": {
+    "outcome": "UNVERIFIABLE",
+    "reason": "after:incomplete-local-scope:supplied-export-set/d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255"
+  },
+  "policy": {
+    "direction_policy": "directed-exact",
+    "identity_aliases": {},
+    "identity_policy": "anchored",
+    "kind": "edge-relation",
+    "multiplicity_policy": "set-collapsed",
+    "relation_type_aliases": {},
+    "relation_type_policy": "typed-exact",
+    "scope_anchor": "supplied-export-set/d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+    "scope_policy": "local-bounded"
+  },
+  "results": [
+    {
+      "a": "S",
+      "axis": "summary",
+      "b": "A",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "references",
+      "b": "A",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "statements",
+      "b": "A",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "summary",
+      "b": "D",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "references",
+      "b": "D",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "statements",
+      "b": "D",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "summary",
+      "b": "SS",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "S",
+      "axis": "references",
+      "b": "SS",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "S",
+      "axis": "statements",
+      "b": "SS",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "S",
+      "axis": "summary",
+      "b": "AA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "references",
+      "b": "AA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "statements",
+      "b": "AA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "summary",
+      "b": "DD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "references",
+      "b": "DD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "statements",
+      "b": "DD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "summary",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "references",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "statements",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "summary",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "references",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "statements",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "summary",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "references",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "statements",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "summary",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "references",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "statements",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "summary",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "references",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "statements",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "summary",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "references",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "S",
+      "axis": "statements",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "summary",
+      "b": "D",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "references",
+      "b": "D",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "statements",
+      "b": "D",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "summary",
+      "b": "SS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "references",
+      "b": "SS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "statements",
+      "b": "SS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "summary",
+      "b": "AA",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "A",
+      "axis": "references",
+      "b": "AA",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "A",
+      "axis": "statements",
+      "b": "AA",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "A",
+      "axis": "summary",
+      "b": "DD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "references",
+      "b": "DD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "statements",
+      "b": "DD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "summary",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "references",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "statements",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "summary",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "references",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "statements",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "summary",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "references",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "statements",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "summary",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "references",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "statements",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "summary",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "references",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "statements",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "summary",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "references",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "A",
+      "axis": "statements",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "summary",
+      "b": "SS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "references",
+      "b": "SS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "statements",
+      "b": "SS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "summary",
+      "b": "AA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "references",
+      "b": "AA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "statements",
+      "b": "AA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "summary",
+      "b": "DD",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "D",
+      "axis": "references",
+      "b": "DD",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "D",
+      "axis": "statements",
+      "b": "DD",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "D",
+      "axis": "summary",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "references",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "statements",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "summary",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "references",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "statements",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "summary",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "references",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "statements",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "summary",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "references",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "statements",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "summary",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "references",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "statements",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "summary",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "references",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "D",
+      "axis": "statements",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "summary",
+      "b": "AA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "references",
+      "b": "AA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "statements",
+      "b": "AA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "summary",
+      "b": "DD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "references",
+      "b": "DD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "statements",
+      "b": "DD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "summary",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "references",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "statements",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "summary",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "references",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "statements",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "summary",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "references",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "statements",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "summary",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "references",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "statements",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "summary",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "references",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "statements",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "summary",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "references",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SS",
+      "axis": "statements",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "summary",
+      "b": "DD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "references",
+      "b": "DD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "statements",
+      "b": "DD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "summary",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "references",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "statements",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "summary",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "references",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "statements",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "summary",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "references",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "statements",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "summary",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "references",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "statements",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "summary",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "references",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "statements",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "summary",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "references",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AA",
+      "axis": "statements",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "summary",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "references",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "statements",
+      "b": "SA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "summary",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "references",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "statements",
+      "b": "AS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "summary",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "references",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "statements",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "summary",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "references",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "statements",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "summary",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "references",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "statements",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "summary",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "references",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DD",
+      "axis": "statements",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SA",
+      "axis": "summary",
+      "b": "AS",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "SA",
+      "axis": "references",
+      "b": "AS",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "SA",
+      "axis": "statements",
+      "b": "AS",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "SA",
+      "axis": "summary",
+      "b": "SD",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "SA",
+      "axis": "references",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SA",
+      "axis": "statements",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SA",
+      "axis": "summary",
+      "b": "DS",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "SA",
+      "axis": "references",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SA",
+      "axis": "statements",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SA",
+      "axis": "summary",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SA",
+      "axis": "references",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SA",
+      "axis": "statements",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SA",
+      "axis": "summary",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SA",
+      "axis": "references",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SA",
+      "axis": "statements",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AS",
+      "axis": "summary",
+      "b": "SD",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "AS",
+      "axis": "references",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AS",
+      "axis": "statements",
+      "b": "SD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AS",
+      "axis": "summary",
+      "b": "DS",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "AS",
+      "axis": "references",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AS",
+      "axis": "statements",
+      "b": "DS",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AS",
+      "axis": "summary",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AS",
+      "axis": "references",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AS",
+      "axis": "statements",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AS",
+      "axis": "summary",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AS",
+      "axis": "references",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AS",
+      "axis": "statements",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SD",
+      "axis": "summary",
+      "b": "DS",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "SD",
+      "axis": "references",
+      "b": "DS",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "SD",
+      "axis": "statements",
+      "b": "DS",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "SD",
+      "axis": "summary",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SD",
+      "axis": "references",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SD",
+      "axis": "statements",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SD",
+      "axis": "summary",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SD",
+      "axis": "references",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "SD",
+      "axis": "statements",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DS",
+      "axis": "summary",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DS",
+      "axis": "references",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DS",
+      "axis": "statements",
+      "b": "AD",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DS",
+      "axis": "summary",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DS",
+      "axis": "references",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "DS",
+      "axis": "statements",
+      "b": "DA",
+      "outcome": "VIOLATED",
+      "reason": "canonical-protected-semantics-differ"
+    },
+    {
+      "a": "AD",
+      "axis": "summary",
+      "b": "DA",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "AD",
+      "axis": "references",
+      "b": "DA",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    },
+    {
+      "a": "AD",
+      "axis": "statements",
+      "b": "DA",
+      "outcome": "PRESERVED",
+      "reason": "canonical-protected-semantics-equal"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "01-summary",
+    "axis": "summary",
+    "left": "SA",
+    "right": "SD",
+    "expected_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+    "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+    "overall": "VERIFIED",
+    "reasons": [
+      "NATIVE_CRYSTAL_ROOT_MATCH",
+      "rvr.v0.digest_match",
+      "rvr.recompute.identical"
+    ],
+    "crystal": "VERIFIED",
+    "signature": "VERIFIED",
+    "subject": "VERIFIED",
+    "native": "VERIFIED",
+    "replay": "REPRODUCED",
+    "compatibility": "COMPATIBLE",
+    "abi": "PRESERVED",
+    "evidence": "SUFFICIENT",
+    "guarantee": "NOT_REQUESTED",
+    "packet_digest": "6ba7a62e08c55b53a6db15f829063d596da91cf240a53a78b7b59a53e53f3f51"
+  },
+  {
+    "id": "02-references",
+    "axis": "references",
+    "left": "SA",
+    "right": "SD",
+    "expected_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+    "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+    "overall": "CONTRADICTED",
+    "reasons": [
+      "NATIVE_CRYSTAL_ROOT_MATCH",
+      "rvr.v0.digest_mismatch",
+      "rvr.recompute.identical",
+      "NATIVE_NEGATIVE_RESULT"
+    ],
+    "crystal": "VERIFIED",
+    "signature": "VERIFIED",
+    "subject": "VERIFIED",
+    "native": "REFUTED",
+    "replay": "REPRODUCED",
+    "compatibility": "COMPATIBLE",
+    "abi": "PRESERVED",
+    "evidence": "SUFFICIENT",
+    "guarantee": "NOT_REQUESTED",
+    "packet_digest": "fbe903aad6ebcdd8312234e0fdd38159e59cf816e9404ff64a99b63fc7dc49ef"
+  },
+  {
+    "id": "03-order",
+    "axis": "references",
+    "left": "SA",
+    "right": "AS",
+    "expected_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+    "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+    "overall": "VERIFIED",
+    "reasons": [
+      "NATIVE_CRYSTAL_ROOT_MATCH",
+      "rvr.v0.digest_match",
+      "rvr.recompute.identical"
+    ],
+    "crystal": "VERIFIED",
+    "signature": "VERIFIED",
+    "subject": "VERIFIED",
+    "native": "VERIFIED",
+    "replay": "REPRODUCED",
+    "compatibility": "COMPATIBLE",
+    "abi": "PRESERVED",
+    "evidence": "SUFFICIENT",
+    "guarantee": "NOT_REQUESTED",
+    "packet_digest": "6472479f8ced522ddf51c6881aa209077882f256080d790f0a0a7061b2d29374"
+  },
+  {
+    "id": "04-wrong-scope",
+    "axis": "summary",
+    "left": "SA",
+    "right": "SD",
+    "expected_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+    "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+    "overall": "CONTRADICTED",
+    "reasons": [
+      "NATIVE_CRYSTAL_ROOT_MATCH",
+      "rvr.v0.digest_match",
+      "rvr.recompute.identical",
+      "SCOPE_MISMATCH",
+      "SEMANTIC_ABI_TYPE_ERROR"
+    ],
+    "crystal": "VERIFIED",
+    "signature": "VERIFIED",
+    "subject": "VERIFIED",
+    "native": "VERIFIED",
+    "replay": "REPRODUCED",
+    "compatibility": "CONTRADICTED",
+    "abi": "VIOLATED",
+    "evidence": "SUFFICIENT",
+    "guarantee": "NOT_REQUESTED",
+    "packet_digest": "6ba7a62e08c55b53a6db15f829063d596da91cf240a53a78b7b59a53e53f3f51"
+  }
+]

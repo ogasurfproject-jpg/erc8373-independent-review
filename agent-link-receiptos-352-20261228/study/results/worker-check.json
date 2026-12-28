@@ -1,0 +1,65 @@
+{
+  "cases": [
+    {
+      "compatibility": "COMPATIBLE",
+      "id": "01-summary",
+      "input_bytes": 20101,
+      "input_sha256": "c6200d34a9721ea8b641651c7376840e32f99492538eff9e3855b84f250649d9",
+      "native": "VERIFIED",
+      "overall": "VERIFIED",
+      "reasons": [
+        "NATIVE_CRYSTAL_ROOT_MATCH",
+        "rvr.v0.digest_match",
+        "rvr.recompute.identical"
+      ],
+      "replay": "REPRODUCED"
+    },
+    {
+      "compatibility": "COMPATIBLE",
+      "id": "02-references",
+      "input_bytes": 22667,
+      "input_sha256": "b20106a04b3e28d09fec09cec11cba27781a9a8a61774a5f29ee8592bcf1f9f2",
+      "native": "REFUTED",
+      "overall": "CONTRADICTED",
+      "reasons": [
+        "NATIVE_CRYSTAL_ROOT_MATCH",
+        "rvr.v0.digest_mismatch",
+        "rvr.recompute.identical",
+        "NATIVE_NEGATIVE_RESULT"
+      ],
+      "replay": "REPRODUCED"
+    },
+    {
+      "compatibility": "COMPATIBLE",
+      "id": "03-order",
+      "input_bytes": 22650,
+      "input_sha256": "0f0ac67cacdc3f8102ee641c1f5922553729a39a74ad38e344b65efde4b203a1",
+      "native": "VERIFIED",
+      "overall": "VERIFIED",
+      "reasons": [
+        "NATIVE_CRYSTAL_ROOT_MATCH",
+        "rvr.v0.digest_match",
+        "rvr.recompute.identical"
+      ],
+      "replay": "REPRODUCED"
+    },
+    {
+      "compatibility": "CONTRADICTED",
+      "id": "04-wrong-scope",
+      "input_bytes": 20118,
+      "input_sha256": "d6c9364c34050c8c6b32cb65d1f7bc904f11922695a21467289a796e62975985",
+      "native": "VERIFIED",
+      "overall": "CONTRADICTED",
+      "reasons": [
+        "NATIVE_CRYSTAL_ROOT_MATCH",
+        "rvr.v0.digest_match",
+        "rvr.recompute.identical",
+        "SCOPE_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "replay": "REPRODUCED"
+    }
+  ],
+  "channel": "local Node stdin, website worker, no HTTP submission",
+  "worker_sha256": "a1ae4d631719070417b8a4c0334be5ff3a6d07e20d9a19507bfd4b620df4c9fc"
+}

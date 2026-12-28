@@ -1,0 +1,212 @@
+{
+  "only_SA": [
+    "79642ef9ea96dada8c5a030207aa017975b88154dc9e458e8ea3a29c72e17d5d"
+  ],
+  "only_SD": [
+    "7d500e29c2213698570dc6548b2da05a0f095d14c8ed8596fe6ae63e5d9fb1d3"
+  ],
+  "rehashed_report": {
+    "distinct_inputs_combined": [
+      [
+        "SA",
+        "SD"
+      ],
+      [
+        "SA",
+        "DS"
+      ],
+      [
+        "AS",
+        "SD"
+      ],
+      [
+        "AS",
+        "DS"
+      ]
+    ],
+    "same_inputs_retained": [
+      [
+        "S",
+        "SS"
+      ],
+      [
+        "A",
+        "AA"
+      ],
+      [
+        "D",
+        "DD"
+      ],
+      [
+        "SA",
+        "AS"
+      ],
+      [
+        "SD",
+        "DS"
+      ],
+      [
+        "AD",
+        "DA"
+      ]
+    ],
+    "same_inputs_split": [],
+    "unique_views": 5
+  },
+  "released": {
+    "distinct_inputs_combined": [
+      [
+        "SA",
+        "SD"
+      ],
+      [
+        "SA",
+        "DS"
+      ],
+      [
+        "AS",
+        "SD"
+      ],
+      [
+        "AS",
+        "DS"
+      ]
+    ],
+    "same_inputs_retained": [
+      [
+        "S",
+        "SS"
+      ],
+      [
+        "A",
+        "AA"
+      ],
+      [
+        "D",
+        "DD"
+      ],
+      [
+        "SA",
+        "AS"
+      ],
+      [
+        "SD",
+        "DS"
+      ],
+      [
+        "AD",
+        "DA"
+      ]
+    ],
+    "same_inputs_split": [],
+    "unique_views": 5
+  },
+  "shared": [
+    "3d248b258f88b8f6baf60428de57836edef427c35a918ceb69b251751323cfa0",
+    "62210dd4619592815b68078386c4efe14e787a12cbdc8c1181dbcd49e5da4ddb",
+    "beca6c56f495955c6654e656b039597c197760f6922b36a3ccf5295a30ec3f75",
+    "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+    "f2ee397edd395404bb6dcf303b1cb72d3216127f18c5c98d3fdfbbae325fc0a9",
+    "f556d781956b03f50d91ada79e04f7b3e82e5fc4a438fa0ff5157328b810fb0c"
+  ],
+  "sidecars": {
+    "A": {
+      "referenceViewSha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32"
+    },
+    "AA": {
+      "referenceViewSha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32"
+    },
+    "AD": {
+      "referenceViewSha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322"
+    },
+    "AS": {
+      "referenceViewSha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8"
+    },
+    "D": {
+      "referenceViewSha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be"
+    },
+    "DA": {
+      "referenceViewSha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322"
+    },
+    "DD": {
+      "referenceViewSha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be"
+    },
+    "DS": {
+      "referenceViewSha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a"
+    },
+    "S": {
+      "referenceViewSha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a"
+    },
+    "SA": {
+      "referenceViewSha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8"
+    },
+    "SD": {
+      "referenceViewSha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a"
+    },
+    "SS": {
+      "referenceViewSha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a"
+    }
+  },
+  "with_reference_index": {
+    "distinct_inputs_combined": [],
+    "same_inputs_retained": [
+      [
+        "S",
+        "SS"
+      ],
+      [
+        "A",
+        "AA"
+      ],
+      [
+        "D",
+        "DD"
+      ],
+      [
+        "SA",
+        "AS"
+      ],
+      [
+        "SD",
+        "DS"
+      ],
+      [
+        "AD",
+        "DA"
+      ]
+    ],
+    "same_inputs_split": [],
+    "unique_views": 6
+  },
+  "with_typed_observations": {
+    "distinct_inputs_combined": [],
+    "same_inputs_retained": [
+      [
+        "S",
+        "SS"
+      ],
+      [
+        "A",
+        "AA"
+      ],
+      [
+        "D",
+        "DD"
+      ],
+      [
+        "SA",
+        "AS"
+      ],
+      [
+        "SD",
+        "DS"
+      ],
+      [
+        "AD",
+        "DA"
+      ]
+    ],
+    "same_inputs_split": [],
+    "unique_views": 6
+  }
+}

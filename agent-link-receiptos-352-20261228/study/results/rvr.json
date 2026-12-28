@@ -1,0 +1,4170 @@
+{
+  "missing_evidence": {
+    "canonicalResultDigest": "687c10fbcb3eb3774a98763766e1cb3258bda22a718bb90b372ac281cdcda8ab",
+    "reasonCode": "rvr.recompute.identical",
+    "recomputationStatus": "REPRODUCED",
+    "verificationOutcome": "UNVERIFIABLE",
+    "verificationReasonCode": "rvr.v0.required_evidence_unavailable"
+  },
+  "profile_digest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+  "rows": [
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "29292eeafdbf77f17c370d229bc5d8db173848ad507e44dadebc27b5e457a8d8",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "A",
+      "observed_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "29292eeafdbf77f17c370d229bc5d8db173848ad507e44dadebc27b5e457a8d8",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "42ddd0a0ca64671be492d30f0987e590b0d76af019cd51d9bf956167a4953621",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "A",
+      "observed_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "42ddd0a0ca64671be492d30f0987e590b0d76af019cd51d9bf956167a4953621",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "68f7b80043028adb5e292f153e2a44842b20339f9c4955c7100112622bc84ea3",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "A",
+      "observed_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "68f7b80043028adb5e292f153e2a44842b20339f9c4955c7100112622bc84ea3",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "dd02aed0a96eb8642cd8a97f451a2bbf9168b3ff0a89720da3a29f7937a037d5",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "D",
+      "observed_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "dd02aed0a96eb8642cd8a97f451a2bbf9168b3ff0a89720da3a29f7937a037d5",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "b391ae7827d6cbc29e6fe9cf0c50ac0cd7ccfa3f400812a2c871df0ae049e087",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "D",
+      "observed_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "b391ae7827d6cbc29e6fe9cf0c50ac0cd7ccfa3f400812a2c871df0ae049e087",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "9d677f1aaf326d7fc7009fbccac33baa8064255e6672291db7d18fdda3999051",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "D",
+      "observed_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "9d677f1aaf326d7fc7009fbccac33baa8064255e6672291db7d18fdda3999051",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "fcb84dde78dd4d52436edaae66642b6eb9672ea2b38d70569dde2728d7e8d5d2",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "summary",
+      "b": "SS",
+      "observed_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "fcb84dde78dd4d52436edaae66642b6eb9672ea2b38d70569dde2728d7e8d5d2",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "353f4d1a26e9749e9b37ce29fbd4ed5e26d1240a73aa3e783811d87b0b22dac0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "references",
+      "b": "SS",
+      "observed_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "353f4d1a26e9749e9b37ce29fbd4ed5e26d1240a73aa3e783811d87b0b22dac0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "8ffc18bd106ff9f57d6b197132119cd829cf1c9a4efabb05ff6d514ef742c5a7",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "statements",
+      "b": "SS",
+      "observed_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "8ffc18bd106ff9f57d6b197132119cd829cf1c9a4efabb05ff6d514ef742c5a7",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "29292eeafdbf77f17c370d229bc5d8db173848ad507e44dadebc27b5e457a8d8",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AA",
+      "observed_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "29292eeafdbf77f17c370d229bc5d8db173848ad507e44dadebc27b5e457a8d8",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "42ddd0a0ca64671be492d30f0987e590b0d76af019cd51d9bf956167a4953621",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AA",
+      "observed_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "42ddd0a0ca64671be492d30f0987e590b0d76af019cd51d9bf956167a4953621",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "68f7b80043028adb5e292f153e2a44842b20339f9c4955c7100112622bc84ea3",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AA",
+      "observed_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "68f7b80043028adb5e292f153e2a44842b20339f9c4955c7100112622bc84ea3",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "dd02aed0a96eb8642cd8a97f451a2bbf9168b3ff0a89720da3a29f7937a037d5",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DD",
+      "observed_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "dd02aed0a96eb8642cd8a97f451a2bbf9168b3ff0a89720da3a29f7937a037d5",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "b391ae7827d6cbc29e6fe9cf0c50ac0cd7ccfa3f400812a2c871df0ae049e087",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DD",
+      "observed_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "b391ae7827d6cbc29e6fe9cf0c50ac0cd7ccfa3f400812a2c871df0ae049e087",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "9d677f1aaf326d7fc7009fbccac33baa8064255e6672291db7d18fdda3999051",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DD",
+      "observed_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "9d677f1aaf326d7fc7009fbccac33baa8064255e6672291db7d18fdda3999051",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SA",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "13103c62ee5e50afec749163513b43a4a94e221d34f8d4d046452c3972e1943d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SA",
+      "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "13103c62ee5e50afec749163513b43a4a94e221d34f8d4d046452c3972e1943d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "507de29d5e9ba65883d1786ffbbfbcfea1515aeb5456d5450dcccc6a569206fd",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SA",
+      "observed_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "507de29d5e9ba65883d1786ffbbfbcfea1515aeb5456d5450dcccc6a569206fd",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "13103c62ee5e50afec749163513b43a4a94e221d34f8d4d046452c3972e1943d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AS",
+      "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "13103c62ee5e50afec749163513b43a4a94e221d34f8d4d046452c3972e1943d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "507de29d5e9ba65883d1786ffbbfbcfea1515aeb5456d5450dcccc6a569206fd",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AS",
+      "observed_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "507de29d5e9ba65883d1786ffbbfbcfea1515aeb5456d5450dcccc6a569206fd",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SD",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "09efcb5468171de34ebcdc674c79a0c63236030ac89f563a27febf226490fdd0",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SD",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "09efcb5468171de34ebcdc674c79a0c63236030ac89f563a27febf226490fdd0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "b5638de8ef4ee84120ffe3bce665061a2d512eb6f155cbdf43f0650bfea56547",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SD",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "b5638de8ef4ee84120ffe3bce665061a2d512eb6f155cbdf43f0650bfea56547",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "09efcb5468171de34ebcdc674c79a0c63236030ac89f563a27febf226490fdd0",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DS",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "09efcb5468171de34ebcdc674c79a0c63236030ac89f563a27febf226490fdd0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "b5638de8ef4ee84120ffe3bce665061a2d512eb6f155cbdf43f0650bfea56547",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DS",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "b5638de8ef4ee84120ffe3bce665061a2d512eb6f155cbdf43f0650bfea56547",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "4643206c55bb31a4a1d42ee25567132a5fa33a1f2db020dddffb0ec5625ce14b",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AD",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "4643206c55bb31a4a1d42ee25567132a5fa33a1f2db020dddffb0ec5625ce14b",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "951764365e447aac975a53442838db765ae4e1686de5c3ac6a22bd2fe65ca2d6",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AD",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "951764365e447aac975a53442838db765ae4e1686de5c3ac6a22bd2fe65ca2d6",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "fa3ed380ea98c333cc1e9b3d80bf2877a7a787372956aa7439636c549f817d84",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AD",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "fa3ed380ea98c333cc1e9b3d80bf2877a7a787372956aa7439636c549f817d84",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "4643206c55bb31a4a1d42ee25567132a5fa33a1f2db020dddffb0ec5625ce14b",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DA",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "4643206c55bb31a4a1d42ee25567132a5fa33a1f2db020dddffb0ec5625ce14b",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "951764365e447aac975a53442838db765ae4e1686de5c3ac6a22bd2fe65ca2d6",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DA",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "951764365e447aac975a53442838db765ae4e1686de5c3ac6a22bd2fe65ca2d6",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "S",
+      "against_baseline": {
+        "canonicalResultDigest": "fa3ed380ea98c333cc1e9b3d80bf2877a7a787372956aa7439636c549f817d84",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DA",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "fa3ed380ea98c333cc1e9b3d80bf2877a7a787372956aa7439636c549f817d84",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "57ba49fdac92bec98976c21c3e37bf20f8a911fcace12afb7cc3d6822383ced9",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "D",
+      "observed_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "57ba49fdac92bec98976c21c3e37bf20f8a911fcace12afb7cc3d6822383ced9",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "827bc6f121dc2eb86bd7753a6c65338140b29acb26c16199f43e529b62ebf29d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "D",
+      "observed_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "827bc6f121dc2eb86bd7753a6c65338140b29acb26c16199f43e529b62ebf29d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "aba000c6c42ea55af300ca5b9282534caba8654f558db6eb349a7cdea25e6f1d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "D",
+      "observed_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "aba000c6c42ea55af300ca5b9282534caba8654f558db6eb349a7cdea25e6f1d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "5851a03313beff3cde96b636750cfdc8791c4b46147b81e5dca1d789e6d08cbb",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SS",
+      "observed_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "5851a03313beff3cde96b636750cfdc8791c4b46147b81e5dca1d789e6d08cbb",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "8033ac94acd33c801f425b8a0e4aaa949dd562ebbe3e58b59ed81330fb6874fc",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SS",
+      "observed_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "8033ac94acd33c801f425b8a0e4aaa949dd562ebbe3e58b59ed81330fb6874fc",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "5eb02847b129e5f5d97e02e0930093ed018ef76cdf1c90235198db364c3522be",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SS",
+      "observed_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "5eb02847b129e5f5d97e02e0930093ed018ef76cdf1c90235198db364c3522be",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "6ed75d9cea5801ced0c291b8a1290f2942483764ee06a5cf07f7f5bab9916e68",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "summary",
+      "b": "AA",
+      "observed_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "6ed75d9cea5801ced0c291b8a1290f2942483764ee06a5cf07f7f5bab9916e68",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "826177a5722af0d4c674a4d7f4611e592091fa3b5661bfb38e84b1e6d86b4392",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "references",
+      "b": "AA",
+      "observed_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "826177a5722af0d4c674a4d7f4611e592091fa3b5661bfb38e84b1e6d86b4392",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "03953e1d46d86cb341155b0c82aa03215469add49e09e8f7adc2311e6c8315ef",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "statements",
+      "b": "AA",
+      "observed_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "03953e1d46d86cb341155b0c82aa03215469add49e09e8f7adc2311e6c8315ef",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "57ba49fdac92bec98976c21c3e37bf20f8a911fcace12afb7cc3d6822383ced9",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DD",
+      "observed_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "57ba49fdac92bec98976c21c3e37bf20f8a911fcace12afb7cc3d6822383ced9",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "827bc6f121dc2eb86bd7753a6c65338140b29acb26c16199f43e529b62ebf29d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DD",
+      "observed_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "827bc6f121dc2eb86bd7753a6c65338140b29acb26c16199f43e529b62ebf29d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "aba000c6c42ea55af300ca5b9282534caba8654f558db6eb349a7cdea25e6f1d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DD",
+      "observed_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "aba000c6c42ea55af300ca5b9282534caba8654f558db6eb349a7cdea25e6f1d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SA",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "eafcb5870565b98aa236c130f467434233689fc8e4c38afe212939d987b2ed8c",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SA",
+      "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "eafcb5870565b98aa236c130f467434233689fc8e4c38afe212939d987b2ed8c",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "2201feb39815e9ae06d865a891f98974600f1460b03d0716aaf07f5b15602d72",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SA",
+      "observed_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "2201feb39815e9ae06d865a891f98974600f1460b03d0716aaf07f5b15602d72",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "eafcb5870565b98aa236c130f467434233689fc8e4c38afe212939d987b2ed8c",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AS",
+      "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "eafcb5870565b98aa236c130f467434233689fc8e4c38afe212939d987b2ed8c",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "2201feb39815e9ae06d865a891f98974600f1460b03d0716aaf07f5b15602d72",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AS",
+      "observed_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "2201feb39815e9ae06d865a891f98974600f1460b03d0716aaf07f5b15602d72",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SD",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "5ab43db3da849d83c9d7be3448db808d6e963e5d5eb181ea82424cbbfa4e96e5",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SD",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "5ab43db3da849d83c9d7be3448db808d6e963e5d5eb181ea82424cbbfa4e96e5",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "7062c887b72bf80e8efc34d7dcb9b41a72fb03419aa556fd51b2619e7b56be23",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SD",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "7062c887b72bf80e8efc34d7dcb9b41a72fb03419aa556fd51b2619e7b56be23",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "5ab43db3da849d83c9d7be3448db808d6e963e5d5eb181ea82424cbbfa4e96e5",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DS",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "5ab43db3da849d83c9d7be3448db808d6e963e5d5eb181ea82424cbbfa4e96e5",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "7062c887b72bf80e8efc34d7dcb9b41a72fb03419aa556fd51b2619e7b56be23",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DS",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "7062c887b72bf80e8efc34d7dcb9b41a72fb03419aa556fd51b2619e7b56be23",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "b82ea6c53ba04d3b74a8aebcf4db08b6af1e9bcae49cb8fedec7fa117253bfb0",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AD",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "b82ea6c53ba04d3b74a8aebcf4db08b6af1e9bcae49cb8fedec7fa117253bfb0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "0cd448883a892368cf27bd24ebd0122a07b023df003af2f45274e9fa22fc33a3",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AD",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "0cd448883a892368cf27bd24ebd0122a07b023df003af2f45274e9fa22fc33a3",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "a627af970ef643fb57cdd644d5072d24e0ff9b992a5288eb3ad143a578ea0aa7",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AD",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "a627af970ef643fb57cdd644d5072d24e0ff9b992a5288eb3ad143a578ea0aa7",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "b82ea6c53ba04d3b74a8aebcf4db08b6af1e9bcae49cb8fedec7fa117253bfb0",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DA",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "b82ea6c53ba04d3b74a8aebcf4db08b6af1e9bcae49cb8fedec7fa117253bfb0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "0cd448883a892368cf27bd24ebd0122a07b023df003af2f45274e9fa22fc33a3",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DA",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "0cd448883a892368cf27bd24ebd0122a07b023df003af2f45274e9fa22fc33a3",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "A",
+      "against_baseline": {
+        "canonicalResultDigest": "a627af970ef643fb57cdd644d5072d24e0ff9b992a5288eb3ad143a578ea0aa7",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DA",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "a627af970ef643fb57cdd644d5072d24e0ff9b992a5288eb3ad143a578ea0aa7",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "c90d6561ab2cdc8da798772189bd51645e95d2bf20a69efe1e2dfdc3dc524d1d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SS",
+      "observed_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "c90d6561ab2cdc8da798772189bd51645e95d2bf20a69efe1e2dfdc3dc524d1d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "e5ecb6f90d76de38c3e8cd591edf296d2d75bd596cefcbd129a1cfe0ddf210a9",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SS",
+      "observed_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "e5ecb6f90d76de38c3e8cd591edf296d2d75bd596cefcbd129a1cfe0ddf210a9",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "f5b19ad0e395f42ade69544dba1b85c29d7ded1292f331d5f19c73409e5024d9",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SS",
+      "observed_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "f5b19ad0e395f42ade69544dba1b85c29d7ded1292f331d5f19c73409e5024d9",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "635dd0e739293f22f3f56bff2dd9b58460d3074a21f027e70725252b3e52434f",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AA",
+      "observed_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "635dd0e739293f22f3f56bff2dd9b58460d3074a21f027e70725252b3e52434f",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "7269c6eaef6dc71467831ef4fa1c2fd1b00571b946466f2e0627c3d31547b86d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AA",
+      "observed_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "7269c6eaef6dc71467831ef4fa1c2fd1b00571b946466f2e0627c3d31547b86d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "758f61aa777d65eb6977c28bd1a26f6430c172907a2735f8afdb05abb24214de",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AA",
+      "observed_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "758f61aa777d65eb6977c28bd1a26f6430c172907a2735f8afdb05abb24214de",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "b3445cd4961a2c54a306d1d112d0c54bcdd70a6ae3c321c013af46a668b77cd9",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "summary",
+      "b": "DD",
+      "observed_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "b3445cd4961a2c54a306d1d112d0c54bcdd70a6ae3c321c013af46a668b77cd9",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "26f5cb261f9af494bacea79e2ba5e1f6f894a0a164ce76ffd94f7cabe3542f61",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "references",
+      "b": "DD",
+      "observed_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "26f5cb261f9af494bacea79e2ba5e1f6f894a0a164ce76ffd94f7cabe3542f61",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "2c4ad153de47ab247a985228153c64db07241edce1edab0d783389cda96a6800",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "statements",
+      "b": "DD",
+      "observed_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "2c4ad153de47ab247a985228153c64db07241edce1edab0d783389cda96a6800",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SA",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "59fbcfd8d618423aad462deed5ab40d683213f93dc0d89e4927fb9cf8b77226f",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SA",
+      "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "59fbcfd8d618423aad462deed5ab40d683213f93dc0d89e4927fb9cf8b77226f",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "f25d3382281d3ce0e0967521f08c14ee4b0d5ca0a765ee4648a0263b08d12847",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SA",
+      "observed_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "f25d3382281d3ce0e0967521f08c14ee4b0d5ca0a765ee4648a0263b08d12847",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "59fbcfd8d618423aad462deed5ab40d683213f93dc0d89e4927fb9cf8b77226f",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AS",
+      "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "59fbcfd8d618423aad462deed5ab40d683213f93dc0d89e4927fb9cf8b77226f",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "f25d3382281d3ce0e0967521f08c14ee4b0d5ca0a765ee4648a0263b08d12847",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AS",
+      "observed_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "f25d3382281d3ce0e0967521f08c14ee4b0d5ca0a765ee4648a0263b08d12847",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SD",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "41155664505ae1fefe12fd32c926f39c0ff66c0d2e5613b7032e5825109ed253",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SD",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "41155664505ae1fefe12fd32c926f39c0ff66c0d2e5613b7032e5825109ed253",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "dc2889561ea54385cf7484e445dd7d6b222253186ed70124d8f5c9066c1356b0",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SD",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "dc2889561ea54385cf7484e445dd7d6b222253186ed70124d8f5c9066c1356b0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "41155664505ae1fefe12fd32c926f39c0ff66c0d2e5613b7032e5825109ed253",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DS",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "41155664505ae1fefe12fd32c926f39c0ff66c0d2e5613b7032e5825109ed253",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "dc2889561ea54385cf7484e445dd7d6b222253186ed70124d8f5c9066c1356b0",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DS",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "dc2889561ea54385cf7484e445dd7d6b222253186ed70124d8f5c9066c1356b0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "a413b52600ece8fd9086ee42669d2585967f763fb31b9a9a5e5b84190f4215f1",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AD",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "a413b52600ece8fd9086ee42669d2585967f763fb31b9a9a5e5b84190f4215f1",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "e178ace970c1d0bd25334785b41ded8a34a870f3104174686946726f50a380a7",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AD",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "e178ace970c1d0bd25334785b41ded8a34a870f3104174686946726f50a380a7",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "0085e1fde3ffb8ebe73680c79a4c395df7a520c07cf595f0e80e248e88b114ac",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AD",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "0085e1fde3ffb8ebe73680c79a4c395df7a520c07cf595f0e80e248e88b114ac",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "a413b52600ece8fd9086ee42669d2585967f763fb31b9a9a5e5b84190f4215f1",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DA",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "a413b52600ece8fd9086ee42669d2585967f763fb31b9a9a5e5b84190f4215f1",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "e178ace970c1d0bd25334785b41ded8a34a870f3104174686946726f50a380a7",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DA",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "e178ace970c1d0bd25334785b41ded8a34a870f3104174686946726f50a380a7",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "D",
+      "against_baseline": {
+        "canonicalResultDigest": "0085e1fde3ffb8ebe73680c79a4c395df7a520c07cf595f0e80e248e88b114ac",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DA",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "0085e1fde3ffb8ebe73680c79a4c395df7a520c07cf595f0e80e248e88b114ac",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "29292eeafdbf77f17c370d229bc5d8db173848ad507e44dadebc27b5e457a8d8",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AA",
+      "observed_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "29292eeafdbf77f17c370d229bc5d8db173848ad507e44dadebc27b5e457a8d8",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "42ddd0a0ca64671be492d30f0987e590b0d76af019cd51d9bf956167a4953621",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AA",
+      "observed_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "42ddd0a0ca64671be492d30f0987e590b0d76af019cd51d9bf956167a4953621",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "68f7b80043028adb5e292f153e2a44842b20339f9c4955c7100112622bc84ea3",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AA",
+      "observed_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "68f7b80043028adb5e292f153e2a44842b20339f9c4955c7100112622bc84ea3",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "dd02aed0a96eb8642cd8a97f451a2bbf9168b3ff0a89720da3a29f7937a037d5",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DD",
+      "observed_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "dd02aed0a96eb8642cd8a97f451a2bbf9168b3ff0a89720da3a29f7937a037d5",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "b391ae7827d6cbc29e6fe9cf0c50ac0cd7ccfa3f400812a2c871df0ae049e087",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DD",
+      "observed_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "b391ae7827d6cbc29e6fe9cf0c50ac0cd7ccfa3f400812a2c871df0ae049e087",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "9d677f1aaf326d7fc7009fbccac33baa8064255e6672291db7d18fdda3999051",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DD",
+      "observed_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "9d677f1aaf326d7fc7009fbccac33baa8064255e6672291db7d18fdda3999051",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SA",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "13103c62ee5e50afec749163513b43a4a94e221d34f8d4d046452c3972e1943d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SA",
+      "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "13103c62ee5e50afec749163513b43a4a94e221d34f8d4d046452c3972e1943d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "507de29d5e9ba65883d1786ffbbfbcfea1515aeb5456d5450dcccc6a569206fd",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SA",
+      "observed_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "507de29d5e9ba65883d1786ffbbfbcfea1515aeb5456d5450dcccc6a569206fd",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "13103c62ee5e50afec749163513b43a4a94e221d34f8d4d046452c3972e1943d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AS",
+      "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "13103c62ee5e50afec749163513b43a4a94e221d34f8d4d046452c3972e1943d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "507de29d5e9ba65883d1786ffbbfbcfea1515aeb5456d5450dcccc6a569206fd",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AS",
+      "observed_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "507de29d5e9ba65883d1786ffbbfbcfea1515aeb5456d5450dcccc6a569206fd",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SD",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "09efcb5468171de34ebcdc674c79a0c63236030ac89f563a27febf226490fdd0",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SD",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "09efcb5468171de34ebcdc674c79a0c63236030ac89f563a27febf226490fdd0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "b5638de8ef4ee84120ffe3bce665061a2d512eb6f155cbdf43f0650bfea56547",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SD",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "b5638de8ef4ee84120ffe3bce665061a2d512eb6f155cbdf43f0650bfea56547",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "4d1c51f29a3162b91e76e598e52427d40cced8bebf76cd2c3cd57940f9b7cd81",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "09efcb5468171de34ebcdc674c79a0c63236030ac89f563a27febf226490fdd0",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DS",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "09efcb5468171de34ebcdc674c79a0c63236030ac89f563a27febf226490fdd0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "b5638de8ef4ee84120ffe3bce665061a2d512eb6f155cbdf43f0650bfea56547",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DS",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "b5638de8ef4ee84120ffe3bce665061a2d512eb6f155cbdf43f0650bfea56547",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "4643206c55bb31a4a1d42ee25567132a5fa33a1f2db020dddffb0ec5625ce14b",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AD",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "4643206c55bb31a4a1d42ee25567132a5fa33a1f2db020dddffb0ec5625ce14b",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "951764365e447aac975a53442838db765ae4e1686de5c3ac6a22bd2fe65ca2d6",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AD",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "951764365e447aac975a53442838db765ae4e1686de5c3ac6a22bd2fe65ca2d6",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "fa3ed380ea98c333cc1e9b3d80bf2877a7a787372956aa7439636c549f817d84",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AD",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "fa3ed380ea98c333cc1e9b3d80bf2877a7a787372956aa7439636c549f817d84",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "4643206c55bb31a4a1d42ee25567132a5fa33a1f2db020dddffb0ec5625ce14b",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DA",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "eecbd99fd51b9c4c4d9308e0ec30f499b5a0f39b2fc798f19f0e64efc3aaa3b5",
+      "self_replay": {
+        "canonicalResultDigest": "4643206c55bb31a4a1d42ee25567132a5fa33a1f2db020dddffb0ec5625ce14b",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "951764365e447aac975a53442838db765ae4e1686de5c3ac6a22bd2fe65ca2d6",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DA",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "0bf3f9700fbb623c7ae5ad9b9e3aec9fdd8c9abedee9f663785bf2d1d9a79f4a",
+      "self_replay": {
+        "canonicalResultDigest": "951764365e447aac975a53442838db765ae4e1686de5c3ac6a22bd2fe65ca2d6",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SS",
+      "against_baseline": {
+        "canonicalResultDigest": "fa3ed380ea98c333cc1e9b3d80bf2877a7a787372956aa7439636c549f817d84",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DA",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "19da02bed1c215420d5f60b9beeabe27d884e67b7b408424576a320cfed6ae3c",
+      "self_replay": {
+        "canonicalResultDigest": "fa3ed380ea98c333cc1e9b3d80bf2877a7a787372956aa7439636c549f817d84",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "57ba49fdac92bec98976c21c3e37bf20f8a911fcace12afb7cc3d6822383ced9",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DD",
+      "observed_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "57ba49fdac92bec98976c21c3e37bf20f8a911fcace12afb7cc3d6822383ced9",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "827bc6f121dc2eb86bd7753a6c65338140b29acb26c16199f43e529b62ebf29d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DD",
+      "observed_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "827bc6f121dc2eb86bd7753a6c65338140b29acb26c16199f43e529b62ebf29d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "aba000c6c42ea55af300ca5b9282534caba8654f558db6eb349a7cdea25e6f1d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DD",
+      "observed_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "aba000c6c42ea55af300ca5b9282534caba8654f558db6eb349a7cdea25e6f1d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SA",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "eafcb5870565b98aa236c130f467434233689fc8e4c38afe212939d987b2ed8c",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SA",
+      "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "eafcb5870565b98aa236c130f467434233689fc8e4c38afe212939d987b2ed8c",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "2201feb39815e9ae06d865a891f98974600f1460b03d0716aaf07f5b15602d72",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SA",
+      "observed_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "2201feb39815e9ae06d865a891f98974600f1460b03d0716aaf07f5b15602d72",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "eafcb5870565b98aa236c130f467434233689fc8e4c38afe212939d987b2ed8c",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AS",
+      "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "eafcb5870565b98aa236c130f467434233689fc8e4c38afe212939d987b2ed8c",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "2201feb39815e9ae06d865a891f98974600f1460b03d0716aaf07f5b15602d72",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AS",
+      "observed_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "2201feb39815e9ae06d865a891f98974600f1460b03d0716aaf07f5b15602d72",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SD",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "5ab43db3da849d83c9d7be3448db808d6e963e5d5eb181ea82424cbbfa4e96e5",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SD",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "5ab43db3da849d83c9d7be3448db808d6e963e5d5eb181ea82424cbbfa4e96e5",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "7062c887b72bf80e8efc34d7dcb9b41a72fb03419aa556fd51b2619e7b56be23",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SD",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "7062c887b72bf80e8efc34d7dcb9b41a72fb03419aa556fd51b2619e7b56be23",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "d3b2faaa0b93285f562a3feb08adffda434bcf0bec2db007b260e7d7d6c08e20",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "5ab43db3da849d83c9d7be3448db808d6e963e5d5eb181ea82424cbbfa4e96e5",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DS",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "5ab43db3da849d83c9d7be3448db808d6e963e5d5eb181ea82424cbbfa4e96e5",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "7062c887b72bf80e8efc34d7dcb9b41a72fb03419aa556fd51b2619e7b56be23",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DS",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "7062c887b72bf80e8efc34d7dcb9b41a72fb03419aa556fd51b2619e7b56be23",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "b82ea6c53ba04d3b74a8aebcf4db08b6af1e9bcae49cb8fedec7fa117253bfb0",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AD",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "b82ea6c53ba04d3b74a8aebcf4db08b6af1e9bcae49cb8fedec7fa117253bfb0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "0cd448883a892368cf27bd24ebd0122a07b023df003af2f45274e9fa22fc33a3",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AD",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "0cd448883a892368cf27bd24ebd0122a07b023df003af2f45274e9fa22fc33a3",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "a627af970ef643fb57cdd644d5072d24e0ff9b992a5288eb3ad143a578ea0aa7",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AD",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "a627af970ef643fb57cdd644d5072d24e0ff9b992a5288eb3ad143a578ea0aa7",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "b82ea6c53ba04d3b74a8aebcf4db08b6af1e9bcae49cb8fedec7fa117253bfb0",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DA",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "a382f02ff65f8639edb3521386115f4655e80c301c96c1f8e4d222e8d9663758",
+      "self_replay": {
+        "canonicalResultDigest": "b82ea6c53ba04d3b74a8aebcf4db08b6af1e9bcae49cb8fedec7fa117253bfb0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "0cd448883a892368cf27bd24ebd0122a07b023df003af2f45274e9fa22fc33a3",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DA",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "d96875cfedb4cfe12effca15dc7297cc18085767f2b413433491854475877a32",
+      "self_replay": {
+        "canonicalResultDigest": "0cd448883a892368cf27bd24ebd0122a07b023df003af2f45274e9fa22fc33a3",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AA",
+      "against_baseline": {
+        "canonicalResultDigest": "a627af970ef643fb57cdd644d5072d24e0ff9b992a5288eb3ad143a578ea0aa7",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DA",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "6b020836cf18a02e7aff423ef01742a6532a249ad5749e7cbfb95312fcf4473d",
+      "self_replay": {
+        "canonicalResultDigest": "a627af970ef643fb57cdd644d5072d24e0ff9b992a5288eb3ad143a578ea0aa7",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SA",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "59fbcfd8d618423aad462deed5ab40d683213f93dc0d89e4927fb9cf8b77226f",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SA",
+      "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "59fbcfd8d618423aad462deed5ab40d683213f93dc0d89e4927fb9cf8b77226f",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "f25d3382281d3ce0e0967521f08c14ee4b0d5ca0a765ee4648a0263b08d12847",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SA",
+      "observed_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "f25d3382281d3ce0e0967521f08c14ee4b0d5ca0a765ee4648a0263b08d12847",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "59fbcfd8d618423aad462deed5ab40d683213f93dc0d89e4927fb9cf8b77226f",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AS",
+      "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "59fbcfd8d618423aad462deed5ab40d683213f93dc0d89e4927fb9cf8b77226f",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "f25d3382281d3ce0e0967521f08c14ee4b0d5ca0a765ee4648a0263b08d12847",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AS",
+      "observed_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "f25d3382281d3ce0e0967521f08c14ee4b0d5ca0a765ee4648a0263b08d12847",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "SD",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "41155664505ae1fefe12fd32c926f39c0ff66c0d2e5613b7032e5825109ed253",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SD",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "41155664505ae1fefe12fd32c926f39c0ff66c0d2e5613b7032e5825109ed253",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "dc2889561ea54385cf7484e445dd7d6b222253186ed70124d8f5c9066c1356b0",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SD",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "dc2889561ea54385cf7484e445dd7d6b222253186ed70124d8f5c9066c1356b0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "6ef58facfee67d3e6d2011eb40cd3f34bda574d08d14db0d149cb142ee0d0a97",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "41155664505ae1fefe12fd32c926f39c0ff66c0d2e5613b7032e5825109ed253",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DS",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "41155664505ae1fefe12fd32c926f39c0ff66c0d2e5613b7032e5825109ed253",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "dc2889561ea54385cf7484e445dd7d6b222253186ed70124d8f5c9066c1356b0",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DS",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "dc2889561ea54385cf7484e445dd7d6b222253186ed70124d8f5c9066c1356b0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "a413b52600ece8fd9086ee42669d2585967f763fb31b9a9a5e5b84190f4215f1",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AD",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "a413b52600ece8fd9086ee42669d2585967f763fb31b9a9a5e5b84190f4215f1",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "e178ace970c1d0bd25334785b41ded8a34a870f3104174686946726f50a380a7",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AD",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "e178ace970c1d0bd25334785b41ded8a34a870f3104174686946726f50a380a7",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "0085e1fde3ffb8ebe73680c79a4c395df7a520c07cf595f0e80e248e88b114ac",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AD",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "0085e1fde3ffb8ebe73680c79a4c395df7a520c07cf595f0e80e248e88b114ac",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "a413b52600ece8fd9086ee42669d2585967f763fb31b9a9a5e5b84190f4215f1",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DA",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "aadb49dfe2538d0659e6e7a513de9a2533f80ae49b0eeb7b08571d302a39a846",
+      "self_replay": {
+        "canonicalResultDigest": "a413b52600ece8fd9086ee42669d2585967f763fb31b9a9a5e5b84190f4215f1",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "e178ace970c1d0bd25334785b41ded8a34a870f3104174686946726f50a380a7",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DA",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "c2adbc28019d1ab646d9df76bd624066e5450c2666c8ba1f7148b5ae2d8a29be",
+      "self_replay": {
+        "canonicalResultDigest": "e178ace970c1d0bd25334785b41ded8a34a870f3104174686946726f50a380a7",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DD",
+      "against_baseline": {
+        "canonicalResultDigest": "0085e1fde3ffb8ebe73680c79a4c395df7a520c07cf595f0e80e248e88b114ac",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DA",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "3dfc12859d74bb3fe608255d79d286daf653cc3a3124a5239541d0cb671ab740",
+      "self_replay": {
+        "canonicalResultDigest": "0085e1fde3ffb8ebe73680c79a4c395df7a520c07cf595f0e80e248e88b114ac",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "a31a629e6be69e613b5a0d3a83bf4e9dcf5ce6aabc7d45cb732dea07b61f113a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "summary",
+      "b": "AS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "a31a629e6be69e613b5a0d3a83bf4e9dcf5ce6aabc7d45cb732dea07b61f113a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "2b1e5ab1b4f20378cc3e98d7c9852ad8d3b483584493918023ad8e83ba3a0e6b",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "references",
+      "b": "AS",
+      "observed_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "reference_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "self_replay": {
+        "canonicalResultDigest": "2b1e5ab1b4f20378cc3e98d7c9852ad8d3b483584493918023ad8e83ba3a0e6b",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "ffafa1ae599d59cd9b149c3d27f97717684692d53cc436738f70a53f449f65f2",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "statements",
+      "b": "AS",
+      "observed_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "reference_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "self_replay": {
+        "canonicalResultDigest": "ffafa1ae599d59cd9b149c3d27f97717684692d53cc436738f70a53f449f65f2",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "a31a629e6be69e613b5a0d3a83bf4e9dcf5ce6aabc7d45cb732dea07b61f113a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "summary",
+      "b": "SD",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "a31a629e6be69e613b5a0d3a83bf4e9dcf5ce6aabc7d45cb732dea07b61f113a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "f6bcd68d64c3302c719e2cf68b91d4577a9925036c7f07eefb0acaf41d10a7e6",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SD",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "self_replay": {
+        "canonicalResultDigest": "f6bcd68d64c3302c719e2cf68b91d4577a9925036c7f07eefb0acaf41d10a7e6",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "7789ce980d078ae96b656087b815806b8f3ed4422466ae494c2e16300c776b3d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SD",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "self_replay": {
+        "canonicalResultDigest": "7789ce980d078ae96b656087b815806b8f3ed4422466ae494c2e16300c776b3d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "a31a629e6be69e613b5a0d3a83bf4e9dcf5ce6aabc7d45cb732dea07b61f113a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "summary",
+      "b": "DS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "a31a629e6be69e613b5a0d3a83bf4e9dcf5ce6aabc7d45cb732dea07b61f113a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "f6bcd68d64c3302c719e2cf68b91d4577a9925036c7f07eefb0acaf41d10a7e6",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DS",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "self_replay": {
+        "canonicalResultDigest": "f6bcd68d64c3302c719e2cf68b91d4577a9925036c7f07eefb0acaf41d10a7e6",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "7789ce980d078ae96b656087b815806b8f3ed4422466ae494c2e16300c776b3d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DS",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "self_replay": {
+        "canonicalResultDigest": "7789ce980d078ae96b656087b815806b8f3ed4422466ae494c2e16300c776b3d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AD",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "21bf6557f6a8783a5c65c019ebebb5610d9f9a8b3d5fde58cce65a9e9f94904d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AD",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "self_replay": {
+        "canonicalResultDigest": "21bf6557f6a8783a5c65c019ebebb5610d9f9a8b3d5fde58cce65a9e9f94904d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "ff5fdd5f3deff166b1f8b1df5d0d42d12f2ceb21ecf028c1c7f99dba58cbb980",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AD",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "self_replay": {
+        "canonicalResultDigest": "ff5fdd5f3deff166b1f8b1df5d0d42d12f2ceb21ecf028c1c7f99dba58cbb980",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DA",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "21bf6557f6a8783a5c65c019ebebb5610d9f9a8b3d5fde58cce65a9e9f94904d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DA",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "self_replay": {
+        "canonicalResultDigest": "21bf6557f6a8783a5c65c019ebebb5610d9f9a8b3d5fde58cce65a9e9f94904d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SA",
+      "against_baseline": {
+        "canonicalResultDigest": "ff5fdd5f3deff166b1f8b1df5d0d42d12f2ceb21ecf028c1c7f99dba58cbb980",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DA",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "self_replay": {
+        "canonicalResultDigest": "ff5fdd5f3deff166b1f8b1df5d0d42d12f2ceb21ecf028c1c7f99dba58cbb980",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AS",
+      "against_baseline": {
+        "canonicalResultDigest": "a31a629e6be69e613b5a0d3a83bf4e9dcf5ce6aabc7d45cb732dea07b61f113a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "summary",
+      "b": "SD",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "a31a629e6be69e613b5a0d3a83bf4e9dcf5ce6aabc7d45cb732dea07b61f113a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "AS",
+      "against_baseline": {
+        "canonicalResultDigest": "f6bcd68d64c3302c719e2cf68b91d4577a9925036c7f07eefb0acaf41d10a7e6",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "SD",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "self_replay": {
+        "canonicalResultDigest": "f6bcd68d64c3302c719e2cf68b91d4577a9925036c7f07eefb0acaf41d10a7e6",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AS",
+      "against_baseline": {
+        "canonicalResultDigest": "7789ce980d078ae96b656087b815806b8f3ed4422466ae494c2e16300c776b3d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "SD",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "self_replay": {
+        "canonicalResultDigest": "7789ce980d078ae96b656087b815806b8f3ed4422466ae494c2e16300c776b3d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AS",
+      "against_baseline": {
+        "canonicalResultDigest": "a31a629e6be69e613b5a0d3a83bf4e9dcf5ce6aabc7d45cb732dea07b61f113a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "summary",
+      "b": "DS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "a31a629e6be69e613b5a0d3a83bf4e9dcf5ce6aabc7d45cb732dea07b61f113a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "AS",
+      "against_baseline": {
+        "canonicalResultDigest": "f6bcd68d64c3302c719e2cf68b91d4577a9925036c7f07eefb0acaf41d10a7e6",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DS",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "self_replay": {
+        "canonicalResultDigest": "f6bcd68d64c3302c719e2cf68b91d4577a9925036c7f07eefb0acaf41d10a7e6",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AS",
+      "against_baseline": {
+        "canonicalResultDigest": "7789ce980d078ae96b656087b815806b8f3ed4422466ae494c2e16300c776b3d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DS",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "self_replay": {
+        "canonicalResultDigest": "7789ce980d078ae96b656087b815806b8f3ed4422466ae494c2e16300c776b3d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AS",
+      "against_baseline": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AD",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AS",
+      "against_baseline": {
+        "canonicalResultDigest": "21bf6557f6a8783a5c65c019ebebb5610d9f9a8b3d5fde58cce65a9e9f94904d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AD",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "self_replay": {
+        "canonicalResultDigest": "21bf6557f6a8783a5c65c019ebebb5610d9f9a8b3d5fde58cce65a9e9f94904d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AS",
+      "against_baseline": {
+        "canonicalResultDigest": "ff5fdd5f3deff166b1f8b1df5d0d42d12f2ceb21ecf028c1c7f99dba58cbb980",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AD",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "self_replay": {
+        "canonicalResultDigest": "ff5fdd5f3deff166b1f8b1df5d0d42d12f2ceb21ecf028c1c7f99dba58cbb980",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AS",
+      "against_baseline": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DA",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AS",
+      "against_baseline": {
+        "canonicalResultDigest": "21bf6557f6a8783a5c65c019ebebb5610d9f9a8b3d5fde58cce65a9e9f94904d",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DA",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "8e9ebbf6b8d10be1edd2109ec955eb332d9bcb744f91318d9cbf9700b3943fb8",
+      "self_replay": {
+        "canonicalResultDigest": "21bf6557f6a8783a5c65c019ebebb5610d9f9a8b3d5fde58cce65a9e9f94904d",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AS",
+      "against_baseline": {
+        "canonicalResultDigest": "ff5fdd5f3deff166b1f8b1df5d0d42d12f2ceb21ecf028c1c7f99dba58cbb980",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DA",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "ca04bba380dd72184541a7c0ec2cab99dd3079b2d15a798ea219de4f192766c5",
+      "self_replay": {
+        "canonicalResultDigest": "ff5fdd5f3deff166b1f8b1df5d0d42d12f2ceb21ecf028c1c7f99dba58cbb980",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SD",
+      "against_baseline": {
+        "canonicalResultDigest": "a31a629e6be69e613b5a0d3a83bf4e9dcf5ce6aabc7d45cb732dea07b61f113a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "summary",
+      "b": "DS",
+      "observed_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "a31a629e6be69e613b5a0d3a83bf4e9dcf5ce6aabc7d45cb732dea07b61f113a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "SD",
+      "against_baseline": {
+        "canonicalResultDigest": "6bd97c912d67f49ac0d24b812a9f4123f66422d0263f276777fc8bfa926c8804",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "references",
+      "b": "DS",
+      "observed_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "reference_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "self_replay": {
+        "canonicalResultDigest": "6bd97c912d67f49ac0d24b812a9f4123f66422d0263f276777fc8bfa926c8804",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "SD",
+      "against_baseline": {
+        "canonicalResultDigest": "65f58f266b848102ed84046633ffbf44c50b79808d289ab008cbcdc8cdad26bd",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "statements",
+      "b": "DS",
+      "observed_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "reference_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "self_replay": {
+        "canonicalResultDigest": "65f58f266b848102ed84046633ffbf44c50b79808d289ab008cbcdc8cdad26bd",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "SD",
+      "against_baseline": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AD",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SD",
+      "against_baseline": {
+        "canonicalResultDigest": "1ae0509ba000c8bdffe9031f996c14e38e7d9d82d5412c32c581e5b440a2bdc2",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AD",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "self_replay": {
+        "canonicalResultDigest": "1ae0509ba000c8bdffe9031f996c14e38e7d9d82d5412c32c581e5b440a2bdc2",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SD",
+      "against_baseline": {
+        "canonicalResultDigest": "7738ff7e7f718ef6bafb1bb5ca694256d118632c6e4f6a5d967817e7c5ea28bb",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AD",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "self_replay": {
+        "canonicalResultDigest": "7738ff7e7f718ef6bafb1bb5ca694256d118632c6e4f6a5d967817e7c5ea28bb",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SD",
+      "against_baseline": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DA",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SD",
+      "against_baseline": {
+        "canonicalResultDigest": "1ae0509ba000c8bdffe9031f996c14e38e7d9d82d5412c32c581e5b440a2bdc2",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DA",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "self_replay": {
+        "canonicalResultDigest": "1ae0509ba000c8bdffe9031f996c14e38e7d9d82d5412c32c581e5b440a2bdc2",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "SD",
+      "against_baseline": {
+        "canonicalResultDigest": "7738ff7e7f718ef6bafb1bb5ca694256d118632c6e4f6a5d967817e7c5ea28bb",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DA",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "self_replay": {
+        "canonicalResultDigest": "7738ff7e7f718ef6bafb1bb5ca694256d118632c6e4f6a5d967817e7c5ea28bb",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DS",
+      "against_baseline": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "AD",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DS",
+      "against_baseline": {
+        "canonicalResultDigest": "1ae0509ba000c8bdffe9031f996c14e38e7d9d82d5412c32c581e5b440a2bdc2",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "AD",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "self_replay": {
+        "canonicalResultDigest": "1ae0509ba000c8bdffe9031f996c14e38e7d9d82d5412c32c581e5b440a2bdc2",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DS",
+      "against_baseline": {
+        "canonicalResultDigest": "7738ff7e7f718ef6bafb1bb5ca694256d118632c6e4f6a5d967817e7c5ea28bb",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "AD",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "self_replay": {
+        "canonicalResultDigest": "7738ff7e7f718ef6bafb1bb5ca694256d118632c6e4f6a5d967817e7c5ea28bb",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DS",
+      "against_baseline": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "summary",
+      "b": "DA",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4",
+      "self_replay": {
+        "canonicalResultDigest": "6de44a8076193e8b9ae82dc53f7c1e8731ca5dc028c5ab72601b0652bf7d670a",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DS",
+      "against_baseline": {
+        "canonicalResultDigest": "1ae0509ba000c8bdffe9031f996c14e38e7d9d82d5412c32c581e5b440a2bdc2",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "references",
+      "b": "DA",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "3334d9976e72562f6f4625a984cc1e7478d6d395efe73da8ae4fe12a5038ef3a",
+      "self_replay": {
+        "canonicalResultDigest": "1ae0509ba000c8bdffe9031f996c14e38e7d9d82d5412c32c581e5b440a2bdc2",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "DS",
+      "against_baseline": {
+        "canonicalResultDigest": "7738ff7e7f718ef6bafb1bb5ca694256d118632c6e4f6a5d967817e7c5ea28bb",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "axis": "statements",
+      "b": "DA",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "3ecca73f189aae8d29fadb691d10e9b4ab43c115f4fb5b323b978d6c19e8fb17",
+      "self_replay": {
+        "canonicalResultDigest": "7738ff7e7f718ef6bafb1bb5ca694256d118632c6e4f6a5d967817e7c5ea28bb",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      }
+    },
+    {
+      "a": "AD",
+      "against_baseline": {
+        "canonicalResultDigest": "9903253927f3cac6dcfda536a40e64914b649cb60c3515fcf81c7d6371cfd181",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "summary",
+      "b": "DA",
+      "observed_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "reference_sha256": "4a8f2c5ba6aa4226b21aab2c348641472f2d9bf632de4a34500549b3680bf9ce",
+      "self_replay": {
+        "canonicalResultDigest": "9903253927f3cac6dcfda536a40e64914b649cb60c3515fcf81c7d6371cfd181",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "AD",
+      "against_baseline": {
+        "canonicalResultDigest": "4fe90eeff8b32c152e506eaee23e21cffd6c83db7eb55e80fc5d4af442585aaa",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "references",
+      "b": "DA",
+      "observed_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "reference_sha256": "8a1a8674e2a1a0e50e898be3f078025e1acf105be5ff9e2edc64711e94eaa322",
+      "self_replay": {
+        "canonicalResultDigest": "4fe90eeff8b32c152e506eaee23e21cffd6c83db7eb55e80fc5d4af442585aaa",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    },
+    {
+      "a": "AD",
+      "against_baseline": {
+        "canonicalResultDigest": "5cb68a79938e5bc4e6fd58ab3b813ca99bc9b45f442301680e131dcbc8ff75a0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "axis": "statements",
+      "b": "DA",
+      "observed_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "reference_sha256": "f57c1a718792630de56551d5819cca5bb13ad6248798b19bee03f65b1b59e58d",
+      "self_replay": {
+        "canonicalResultDigest": "5cb68a79938e5bc4e6fd58ab3b813ca99bc9b45f442301680e131dcbc8ff75a0",
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      }
+    }
+  ]
+}

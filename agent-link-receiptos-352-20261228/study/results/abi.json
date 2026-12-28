@@ -1,0 +1,2540 @@
+{
+  "comparisons": [
+    {
+      "a": "S",
+      "b": "A",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "A",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "A",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "D",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "D",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "D",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "SS",
+      "axis": "references",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "S",
+      "b": "SS",
+      "axis": "statements",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "S",
+      "b": "SS",
+      "axis": "summary",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "S",
+      "b": "AA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "AA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "AA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "DD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "DD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "DD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "SA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "SA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "SA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "AS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "AS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "AS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "SD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "SD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "SD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "DS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "DS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "DS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "AD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "AD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "AD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "DA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "DA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "S",
+      "b": "DA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "D",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "D",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "D",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "SS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "SS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "SS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "AA",
+      "axis": "references",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "A",
+      "b": "AA",
+      "axis": "statements",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "A",
+      "b": "AA",
+      "axis": "summary",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "A",
+      "b": "DD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "DD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "DD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "SA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "SA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "SA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "AS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "AS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "AS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "SD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "SD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "SD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "DS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "DS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "DS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "AD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "AD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "AD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "DA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "DA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "A",
+      "b": "DA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "SS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "SS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "SS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "AA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "AA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "AA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "DD",
+      "axis": "references",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "D",
+      "b": "DD",
+      "axis": "statements",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "D",
+      "b": "DD",
+      "axis": "summary",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "D",
+      "b": "SA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "SA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "SA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "AS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "AS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "AS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "SD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "SD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "SD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "DS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "DS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "DS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "AD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "AD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "AD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "DA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "DA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "D",
+      "b": "DA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "AA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "AA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "AA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "DD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "DD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "DD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "SA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "SA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "SA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "AS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "AS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "AS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "SD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "SD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "SD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "DS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "DS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "DS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "AD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "AD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "AD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "DA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "DA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SS",
+      "b": "DA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "DD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "DD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "DD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "SA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "SA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "SA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "AS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "AS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "AS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "SD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "SD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "SD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "DS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "DS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "DS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "AD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "AD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "AD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "DA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "DA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AA",
+      "b": "DA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "SA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "SA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "SA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "AS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "AS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "AS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "SD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "SD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "SD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "DS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "DS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "DS",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "AD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "AD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "AD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "DA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "DA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DD",
+      "b": "DA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SA",
+      "b": "AS",
+      "axis": "references",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "SA",
+      "b": "AS",
+      "axis": "statements",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "SA",
+      "b": "AS",
+      "axis": "summary",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "SA",
+      "b": "SD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SA",
+      "b": "SD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SA",
+      "b": "SD",
+      "axis": "summary",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "SA",
+      "b": "DS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SA",
+      "b": "DS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SA",
+      "b": "DS",
+      "axis": "summary",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "SA",
+      "b": "AD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SA",
+      "b": "AD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SA",
+      "b": "AD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SA",
+      "b": "DA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SA",
+      "b": "DA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SA",
+      "b": "DA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AS",
+      "b": "SD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AS",
+      "b": "SD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AS",
+      "b": "SD",
+      "axis": "summary",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "AS",
+      "b": "DS",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AS",
+      "b": "DS",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AS",
+      "b": "DS",
+      "axis": "summary",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "AS",
+      "b": "AD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AS",
+      "b": "AD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AS",
+      "b": "AD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AS",
+      "b": "DA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AS",
+      "b": "DA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AS",
+      "b": "DA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SD",
+      "b": "DS",
+      "axis": "references",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "SD",
+      "b": "DS",
+      "axis": "statements",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "SD",
+      "b": "DS",
+      "axis": "summary",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "SD",
+      "b": "AD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SD",
+      "b": "AD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SD",
+      "b": "AD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SD",
+      "b": "DA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SD",
+      "b": "DA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "SD",
+      "b": "DA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DS",
+      "b": "AD",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DS",
+      "b": "AD",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DS",
+      "b": "AD",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DS",
+      "b": "DA",
+      "axis": "references",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DS",
+      "b": "DA",
+      "axis": "statements",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "DS",
+      "b": "DA",
+      "axis": "summary",
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "v1_carried_observation": "VIOLATED"
+    },
+    {
+      "a": "AD",
+      "b": "DA",
+      "axis": "references",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "AD",
+      "b": "DA",
+      "axis": "statements",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    },
+    {
+      "a": "AD",
+      "b": "DA",
+      "axis": "summary",
+      "status": "COMPATIBLE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [],
+      "v1_carried_observation": "PRESERVED"
+    }
+  ],
+  "controls": {
+    "acknowledgement_as_execution": {
+      "status": "CONTRADICTED",
+      "edge": "VIOLATED",
+      "valid": false,
+      "reasons": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ]
+    },
+    "no_evidence_basis": {
+      "status": "INSUFFICIENT_EVIDENCE",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [
+        "EVIDENCE_BASIS_UNESTABLISHED"
+      ]
+    },
+    "different_subject": {
+      "status": "CONTRADICTED",
+      "edge": "PRESERVED",
+      "valid": true,
+      "reasons": [
+        "SUBJECT_MISMATCH"
+      ]
+    },
+    "missing_v1_observation": "UNVERIFIABLE"
+  }
+}

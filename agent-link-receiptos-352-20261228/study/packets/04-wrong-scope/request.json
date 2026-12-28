@@ -1,0 +1,72 @@
+{
+  "schema": "receiptos.verify.request.v2",
+  "verification_profile": "receiptos.verify.generic.v2",
+  "adapter": "rvr",
+  "claim": {
+    "id": "agent-link:summary-equals-SA",
+    "kind": "SHA256_EQUALS",
+    "parameters": {
+      "expected_digest": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4"
+    }
+  },
+  "subject": {
+    "kind": "synthetic-agent-link-export-comparison",
+    "id": "job:d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+    "version": "1",
+    "artifact_digest": "b97fbc8071ee2d37d6ed51c5490a8dc867f88e3c47f1edd442c00dde7c1ae9c4"
+  },
+  "scope": {
+    "evidence_member": "signed-payload-references"
+  },
+  "authority": {
+    "id": "synthetic-operator-agent-link-review",
+    "class": "INDEPENDENT_RECOMPUTATION"
+  },
+  "policy": {
+    "id": "local-agent-link-comparison",
+    "version": "1",
+    "trusted_keys": [
+      {
+        "id": "synthetic-operator-agent-link-review",
+        "spki_base64": "MCowBQYDK2VwAyEATatBA0KSavYPWU7/dOe+mOg6DLRYyBLwELp7DByvwVY="
+      }
+    ],
+    "accepted_authorities": [
+      {
+        "id": "synthetic-operator-agent-link-review",
+        "class": "INDEPENDENT_RECOMPUTATION"
+      }
+    ],
+    "required_layers": [
+      "INTEGRITY",
+      "AUTHENTICITY",
+      "SUBJECT_BINDING",
+      "RECOMPUTATION",
+      "EVIDENCE_SUFFICIENCY",
+      "SEMANTIC_COMPATIBILITY"
+    ],
+    "minimum_grade": "LOCAL_RECOMPUTATION",
+    "verification_time": 1,
+    "established_assumptions": [],
+    "dependency_results": []
+  },
+  "version": "1",
+  "time": {
+    "not_before": 0,
+    "not_after": 2
+  },
+  "assumptions": [],
+  "dependencies": [],
+  "evidence_requirements": [
+    "artifact",
+    "adapter-input",
+    "native-result",
+    "execution"
+  ],
+  "evidence": [
+    "artifact",
+    "adapter-input",
+    "native-result"
+  ],
+  "requested_guarantees": []
+}

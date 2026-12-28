@@ -1,0 +1,1394 @@
+{
+  "rows": [
+    {
+      "a": "S",
+      "b": "A",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "A",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "A",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "D",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "D",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "D",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "SS",
+      "axis": "references",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "SS",
+      "axis": "statements",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "SS",
+      "axis": "summary",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "AA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "AA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "AA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "DD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "DD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "DD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "SA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "SA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "SA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "AS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "AS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "AS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "SD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "SD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "SD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "DS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "DS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "DS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "AD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "AD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "AD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "DA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "DA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "S",
+      "b": "DA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "D",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "D",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "D",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "SS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "SS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "SS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "AA",
+      "axis": "references",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "AA",
+      "axis": "statements",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "AA",
+      "axis": "summary",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "DD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "DD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "DD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "SA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "SA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "SA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "AS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "AS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "AS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "SD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "SD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "SD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "DS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "DS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "DS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "AD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "AD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "AD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "DA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "DA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "A",
+      "b": "DA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "SS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "SS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "SS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "AA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "AA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "AA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "DD",
+      "axis": "references",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "DD",
+      "axis": "statements",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "DD",
+      "axis": "summary",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "SA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "SA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "SA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "AS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "AS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "AS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "SD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "SD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "SD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "DS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "DS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "DS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "AD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "AD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "AD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "DA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "DA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "D",
+      "b": "DA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "AA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "AA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "AA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "DD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "DD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "DD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "SA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "SA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "SA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "AS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "AS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "AS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "SD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "SD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "SD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "DS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "DS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "DS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "AD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "AD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "AD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "DA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "DA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SS",
+      "b": "DA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "DD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "DD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "DD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "SA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "SA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "SA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "AS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "AS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "AS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "SD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "SD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "SD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "DS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "DS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "DS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "AD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "AD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "AD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "DA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "DA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AA",
+      "b": "DA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "SA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "SA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "SA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "AS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "AS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "AS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "SD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "SD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "SD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "DS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "DS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "DS",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "AD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "AD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "AD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "DA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "DA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DD",
+      "b": "DA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "AS",
+      "axis": "references",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "AS",
+      "axis": "statements",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "AS",
+      "axis": "summary",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "SD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "SD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "SD",
+      "axis": "summary",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "DS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "DS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "DS",
+      "axis": "summary",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "AD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "AD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "AD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "DA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "DA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SA",
+      "b": "DA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AS",
+      "b": "SD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AS",
+      "b": "SD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AS",
+      "b": "SD",
+      "axis": "summary",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "AS",
+      "b": "DS",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AS",
+      "b": "DS",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AS",
+      "b": "DS",
+      "axis": "summary",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "AS",
+      "b": "AD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AS",
+      "b": "AD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AS",
+      "b": "AD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AS",
+      "b": "DA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AS",
+      "b": "DA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AS",
+      "b": "DA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SD",
+      "b": "DS",
+      "axis": "references",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "SD",
+      "b": "DS",
+      "axis": "statements",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "SD",
+      "b": "DS",
+      "axis": "summary",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "SD",
+      "b": "AD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SD",
+      "b": "AD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SD",
+      "b": "AD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SD",
+      "b": "DA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SD",
+      "b": "DA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "SD",
+      "b": "DA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DS",
+      "b": "AD",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DS",
+      "b": "AD",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DS",
+      "b": "AD",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DS",
+      "b": "DA",
+      "axis": "references",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DS",
+      "b": "DA",
+      "axis": "statements",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "DS",
+      "b": "DA",
+      "axis": "summary",
+      "classification": "violation",
+      "coverage": 4
+    },
+    {
+      "a": "AD",
+      "b": "DA",
+      "axis": "references",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "AD",
+      "b": "DA",
+      "axis": "statements",
+      "classification": "stable",
+      "coverage": 4
+    },
+    {
+      "a": "AD",
+      "b": "DA",
+      "axis": "summary",
+      "classification": "stable",
+      "coverage": 4
+    }
+  ],
+  "different_job_control": {
+    "classification": "violation",
+    "forbidden_variant_match": false
+  }
+}

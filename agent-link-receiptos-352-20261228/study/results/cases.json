@@ -1,0 +1,1319 @@
+{
+  "excluded": [
+    "AX",
+    "DX",
+    "SX",
+    "X",
+    "XA",
+    "XD",
+    "XS",
+    "XX",
+    "wrong-A",
+    "wrong-AA",
+    "wrong-AD",
+    "wrong-AS",
+    "wrong-D",
+    "wrong-DA",
+    "wrong-DD",
+    "wrong-DS",
+    "wrong-S",
+    "wrong-SA",
+    "wrong-SD",
+    "wrong-SS"
+  ],
+  "job": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+  "pairs": [
+    {
+      "a": "S",
+      "b": "A",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "S",
+      "b": "D",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "S",
+      "b": "SS",
+      "same": {
+        "references": true,
+        "statements": true,
+        "summary": true
+      },
+      "stdout_equal": {
+        "node": true,
+        "python": true
+      }
+    },
+    {
+      "a": "S",
+      "b": "AA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "S",
+      "b": "DD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "S",
+      "b": "SA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "S",
+      "b": "AS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "S",
+      "b": "SD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "S",
+      "b": "DS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "S",
+      "b": "AD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "S",
+      "b": "DA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "A",
+      "b": "D",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "A",
+      "b": "SS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "A",
+      "b": "AA",
+      "same": {
+        "references": true,
+        "statements": true,
+        "summary": true
+      },
+      "stdout_equal": {
+        "node": true,
+        "python": true
+      }
+    },
+    {
+      "a": "A",
+      "b": "DD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "A",
+      "b": "SA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "A",
+      "b": "AS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "A",
+      "b": "SD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "A",
+      "b": "DS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "A",
+      "b": "AD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "A",
+      "b": "DA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "D",
+      "b": "SS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "D",
+      "b": "AA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "D",
+      "b": "DD",
+      "same": {
+        "references": true,
+        "statements": true,
+        "summary": true
+      },
+      "stdout_equal": {
+        "node": true,
+        "python": true
+      }
+    },
+    {
+      "a": "D",
+      "b": "SA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "D",
+      "b": "AS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "D",
+      "b": "SD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "D",
+      "b": "DS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "D",
+      "b": "AD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "D",
+      "b": "DA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "SS",
+      "b": "AA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "SS",
+      "b": "DD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "SS",
+      "b": "SA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "SS",
+      "b": "AS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "SS",
+      "b": "SD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "SS",
+      "b": "DS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "SS",
+      "b": "AD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "SS",
+      "b": "DA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "AA",
+      "b": "DD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "AA",
+      "b": "SA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "AA",
+      "b": "AS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "AA",
+      "b": "SD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "AA",
+      "b": "DS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "AA",
+      "b": "AD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "AA",
+      "b": "DA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "DD",
+      "b": "SA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "DD",
+      "b": "AS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "DD",
+      "b": "SD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "DD",
+      "b": "DS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "DD",
+      "b": "AD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "DD",
+      "b": "DA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "SA",
+      "b": "AS",
+      "same": {
+        "references": true,
+        "statements": true,
+        "summary": true
+      },
+      "stdout_equal": {
+        "node": true,
+        "python": true
+      }
+    },
+    {
+      "a": "SA",
+      "b": "SD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": true
+      },
+      "stdout_equal": {
+        "node": true,
+        "python": true
+      }
+    },
+    {
+      "a": "SA",
+      "b": "DS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": true
+      },
+      "stdout_equal": {
+        "node": true,
+        "python": true
+      }
+    },
+    {
+      "a": "SA",
+      "b": "AD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "SA",
+      "b": "DA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "AS",
+      "b": "SD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": true
+      },
+      "stdout_equal": {
+        "node": true,
+        "python": true
+      }
+    },
+    {
+      "a": "AS",
+      "b": "DS",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": true
+      },
+      "stdout_equal": {
+        "node": true,
+        "python": true
+      }
+    },
+    {
+      "a": "AS",
+      "b": "AD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "AS",
+      "b": "DA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "SD",
+      "b": "DS",
+      "same": {
+        "references": true,
+        "statements": true,
+        "summary": true
+      },
+      "stdout_equal": {
+        "node": true,
+        "python": true
+      }
+    },
+    {
+      "a": "SD",
+      "b": "AD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "SD",
+      "b": "DA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "DS",
+      "b": "AD",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "DS",
+      "b": "DA",
+      "same": {
+        "references": false,
+        "statements": false,
+        "summary": false
+      },
+      "stdout_equal": {
+        "node": false,
+        "python": false
+      }
+    },
+    {
+      "a": "AD",
+      "b": "DA",
+      "same": {
+        "references": true,
+        "statements": true,
+        "summary": true
+      },
+      "stdout_equal": {
+        "node": true,
+        "python": true
+      }
+    }
+  ],
+  "rows": {
+    "A": {
+      "references": {
+        "profile": "agent-link.references.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "signed_payload_refs": [
+          "3d248b258f88b8f6baf60428de57836edef427c35a918ceb69b251751323cfa0",
+          "79642ef9ea96dada8c5a030207aa017975b88154dc9e458e8ea3a29c72e17d5d",
+          "beca6c56f495955c6654e656b039597c197760f6922b36a3ccf5295a30ec3f75",
+          "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+          "f556d781956b03f50d91ada79e04f7b3e82e5fc4a438fa0ff5157328b810fb0c"
+        ]
+      },
+      "statements": {
+        "profile": "agent-link.statements.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "terminal_observations": [
+          "CALLER_ACCEPTED"
+        ]
+      },
+      "summary": {
+        "authorization": "none",
+        "codeMatched": true,
+        "costStopped": null,
+        "distinctRecords": 1,
+        "executionStopped": null,
+        "historyOnly": true,
+        "inferenceChecked": false,
+        "outcome": "caller_accepted",
+        "scope": "desktop-request",
+        "signatures": 5,
+        "signaturesVerified": true,
+        "state": "verified",
+        "verified": true
+      }
+    },
+    "AA": {
+      "references": {
+        "profile": "agent-link.references.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "signed_payload_refs": [
+          "3d248b258f88b8f6baf60428de57836edef427c35a918ceb69b251751323cfa0",
+          "79642ef9ea96dada8c5a030207aa017975b88154dc9e458e8ea3a29c72e17d5d",
+          "beca6c56f495955c6654e656b039597c197760f6922b36a3ccf5295a30ec3f75",
+          "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+          "f556d781956b03f50d91ada79e04f7b3e82e5fc4a438fa0ff5157328b810fb0c"
+        ]
+      },
+      "statements": {
+        "profile": "agent-link.statements.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "terminal_observations": [
+          "CALLER_ACCEPTED"
+        ]
+      },
+      "summary": {
+        "authorization": "none",
+        "codeMatched": true,
+        "costStopped": null,
+        "distinctRecords": 1,
+        "executionStopped": null,
+        "historyOnly": true,
+        "inferenceChecked": false,
+        "outcome": "caller_accepted",
+        "scope": "desktop-request",
+        "signatures": 5,
+        "signaturesVerified": true,
+        "state": "verified",
+        "verified": true
+      }
+    },
+    "AD": {
+      "references": {
+        "profile": "agent-link.references.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "signed_payload_refs": [
+          "3d248b258f88b8f6baf60428de57836edef427c35a918ceb69b251751323cfa0",
+          "79642ef9ea96dada8c5a030207aa017975b88154dc9e458e8ea3a29c72e17d5d",
+          "7d500e29c2213698570dc6548b2da05a0f095d14c8ed8596fe6ae63e5d9fb1d3",
+          "beca6c56f495955c6654e656b039597c197760f6922b36a3ccf5295a30ec3f75",
+          "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+          "f556d781956b03f50d91ada79e04f7b3e82e5fc4a438fa0ff5157328b810fb0c"
+        ]
+      },
+      "statements": {
+        "profile": "agent-link.statements.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "terminal_observations": [
+          "CALLER_ACCEPTED",
+          "CALLER_DISPUTED"
+        ]
+      },
+      "summary": {
+        "authorization": "none",
+        "codeMatched": true,
+        "costStopped": null,
+        "distinctRecords": 2,
+        "executionStopped": null,
+        "historyOnly": true,
+        "inferenceChecked": false,
+        "outcome": "conflict",
+        "scope": "desktop-request",
+        "signatures": 6,
+        "signaturesVerified": true,
+        "state": "review_required",
+        "verified": false
+      }
+    },
+    "AS": {
+      "references": {
+        "profile": "agent-link.references.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "signed_payload_refs": [
+          "3d248b258f88b8f6baf60428de57836edef427c35a918ceb69b251751323cfa0",
+          "62210dd4619592815b68078386c4efe14e787a12cbdc8c1181dbcd49e5da4ddb",
+          "79642ef9ea96dada8c5a030207aa017975b88154dc9e458e8ea3a29c72e17d5d",
+          "beca6c56f495955c6654e656b039597c197760f6922b36a3ccf5295a30ec3f75",
+          "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+          "f2ee397edd395404bb6dcf303b1cb72d3216127f18c5c98d3fdfbbae325fc0a9",
+          "f556d781956b03f50d91ada79e04f7b3e82e5fc4a438fa0ff5157328b810fb0c"
+        ]
+      },
+      "statements": {
+        "profile": "agent-link.statements.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "terminal_observations": [
+          "CALLER_ACCEPTED",
+          "PROVIDER_SAW_STOP"
+        ]
+      },
+      "summary": {
+        "authorization": "none",
+        "codeMatched": true,
+        "costStopped": null,
+        "distinctRecords": 2,
+        "executionStopped": null,
+        "historyOnly": true,
+        "inferenceChecked": false,
+        "outcome": "conflict",
+        "scope": "desktop-request",
+        "signatures": 7,
+        "signaturesVerified": true,
+        "state": "review_required",
+        "verified": false
+      }
+    },
+    "D": {
+      "references": {
+        "profile": "agent-link.references.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "signed_payload_refs": [
+          "3d248b258f88b8f6baf60428de57836edef427c35a918ceb69b251751323cfa0",
+          "7d500e29c2213698570dc6548b2da05a0f095d14c8ed8596fe6ae63e5d9fb1d3",
+          "beca6c56f495955c6654e656b039597c197760f6922b36a3ccf5295a30ec3f75",
+          "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+          "f556d781956b03f50d91ada79e04f7b3e82e5fc4a438fa0ff5157328b810fb0c"
+        ]
+      },
+      "statements": {
+        "profile": "agent-link.statements.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "terminal_observations": [
+          "CALLER_DISPUTED"
+        ]
+      },
+      "summary": {
+        "authorization": "none",
+        "codeMatched": true,
+        "costStopped": null,
+        "distinctRecords": 1,
+        "executionStopped": null,
+        "historyOnly": true,
+        "inferenceChecked": false,
+        "outcome": "caller_disputed",
+        "scope": "desktop-request",
+        "signatures": 5,
+        "signaturesVerified": true,
+        "state": "verified",
+        "verified": true
+      }
+    },
+    "DA": {
+      "references": {
+        "profile": "agent-link.references.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "signed_payload_refs": [
+          "3d248b258f88b8f6baf60428de57836edef427c35a918ceb69b251751323cfa0",
+          "79642ef9ea96dada8c5a030207aa017975b88154dc9e458e8ea3a29c72e17d5d",
+          "7d500e29c2213698570dc6548b2da05a0f095d14c8ed8596fe6ae63e5d9fb1d3",
+          "beca6c56f495955c6654e656b039597c197760f6922b36a3ccf5295a30ec3f75",
+          "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+          "f556d781956b03f50d91ada79e04f7b3e82e5fc4a438fa0ff5157328b810fb0c"
+        ]
+      },
+      "statements": {
+        "profile": "agent-link.statements.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "terminal_observations": [
+          "CALLER_ACCEPTED",
+          "CALLER_DISPUTED"
+        ]
+      },
+      "summary": {
+        "authorization": "none",
+        "codeMatched": true,
+        "costStopped": null,
+        "distinctRecords": 2,
+        "executionStopped": null,
+        "historyOnly": true,
+        "inferenceChecked": false,
+        "outcome": "conflict",
+        "scope": "desktop-request",
+        "signatures": 6,
+        "signaturesVerified": true,
+        "state": "review_required",
+        "verified": false
+      }
+    },
+    "DD": {
+      "references": {
+        "profile": "agent-link.references.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "signed_payload_refs": [
+          "3d248b258f88b8f6baf60428de57836edef427c35a918ceb69b251751323cfa0",
+          "7d500e29c2213698570dc6548b2da05a0f095d14c8ed8596fe6ae63e5d9fb1d3",
+          "beca6c56f495955c6654e656b039597c197760f6922b36a3ccf5295a30ec3f75",
+          "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+          "f556d781956b03f50d91ada79e04f7b3e82e5fc4a438fa0ff5157328b810fb0c"
+        ]
+      },
+      "statements": {
+        "profile": "agent-link.statements.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "terminal_observations": [
+          "CALLER_DISPUTED"
+        ]
+      },
+      "summary": {
+        "authorization": "none",
+        "codeMatched": true,
+        "costStopped": null,
+        "distinctRecords": 1,
+        "executionStopped": null,
+        "historyOnly": true,
+        "inferenceChecked": false,
+        "outcome": "caller_disputed",
+        "scope": "desktop-request",
+        "signatures": 5,
+        "signaturesVerified": true,
+        "state": "verified",
+        "verified": true
+      }
+    },
+    "DS": {
+      "references": {
+        "profile": "agent-link.references.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "signed_payload_refs": [
+          "3d248b258f88b8f6baf60428de57836edef427c35a918ceb69b251751323cfa0",
+          "62210dd4619592815b68078386c4efe14e787a12cbdc8c1181dbcd49e5da4ddb",
+          "7d500e29c2213698570dc6548b2da05a0f095d14c8ed8596fe6ae63e5d9fb1d3",
+          "beca6c56f495955c6654e656b039597c197760f6922b36a3ccf5295a30ec3f75",
+          "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+          "f2ee397edd395404bb6dcf303b1cb72d3216127f18c5c98d3fdfbbae325fc0a9",
+          "f556d781956b03f50d91ada79e04f7b3e82e5fc4a438fa0ff5157328b810fb0c"
+        ]
+      },
+      "statements": {
+        "profile": "agent-link.statements.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "terminal_observations": [
+          "CALLER_DISPUTED",
+          "PROVIDER_SAW_STOP"
+        ]
+      },
+      "summary": {
+        "authorization": "none",
+        "codeMatched": true,
+        "costStopped": null,
+        "distinctRecords": 2,
+        "executionStopped": null,
+        "historyOnly": true,
+        "inferenceChecked": false,
+        "outcome": "conflict",
+        "scope": "desktop-request",
+        "signatures": 7,
+        "signaturesVerified": true,
+        "state": "review_required",
+        "verified": false
+      }
+    },
+    "S": {
+      "references": {
+        "profile": "agent-link.references.v1",
+        "signed_call_ref": null,
+        "signed_payload_refs": [
+          "3d248b258f88b8f6baf60428de57836edef427c35a918ceb69b251751323cfa0",
+          "62210dd4619592815b68078386c4efe14e787a12cbdc8c1181dbcd49e5da4ddb",
+          "f2ee397edd395404bb6dcf303b1cb72d3216127f18c5c98d3fdfbbae325fc0a9"
+        ]
+      },
+      "statements": {
+        "profile": "agent-link.statements.v1",
+        "signed_call_ref": null,
+        "terminal_observations": [
+          "PROVIDER_SAW_STOP"
+        ]
+      },
+      "summary": {
+        "authorization": "none",
+        "codeMatched": true,
+        "costStopped": null,
+        "distinctRecords": 1,
+        "executionStopped": null,
+        "historyOnly": true,
+        "inferenceChecked": false,
+        "outcome": "provider_saw_stop",
+        "scope": "desktop-request",
+        "signatures": 3,
+        "signaturesVerified": true,
+        "state": "verified",
+        "verified": true
+      }
+    },
+    "SA": {
+      "references": {
+        "profile": "agent-link.references.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "signed_payload_refs": [
+          "3d248b258f88b8f6baf60428de57836edef427c35a918ceb69b251751323cfa0",
+          "62210dd4619592815b68078386c4efe14e787a12cbdc8c1181dbcd49e5da4ddb",
+          "79642ef9ea96dada8c5a030207aa017975b88154dc9e458e8ea3a29c72e17d5d",
+          "beca6c56f495955c6654e656b039597c197760f6922b36a3ccf5295a30ec3f75",
+          "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+          "f2ee397edd395404bb6dcf303b1cb72d3216127f18c5c98d3fdfbbae325fc0a9",
+          "f556d781956b03f50d91ada79e04f7b3e82e5fc4a438fa0ff5157328b810fb0c"
+        ]
+      },
+      "statements": {
+        "profile": "agent-link.statements.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "terminal_observations": [
+          "CALLER_ACCEPTED",
+          "PROVIDER_SAW_STOP"
+        ]
+      },
+      "summary": {
+        "authorization": "none",
+        "codeMatched": true,
+        "costStopped": null,
+        "distinctRecords": 2,
+        "executionStopped": null,
+        "historyOnly": true,
+        "inferenceChecked": false,
+        "outcome": "conflict",
+        "scope": "desktop-request",
+        "signatures": 7,
+        "signaturesVerified": true,
+        "state": "review_required",
+        "verified": false
+      }
+    },
+    "SD": {
+      "references": {
+        "profile": "agent-link.references.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "signed_payload_refs": [
+          "3d248b258f88b8f6baf60428de57836edef427c35a918ceb69b251751323cfa0",
+          "62210dd4619592815b68078386c4efe14e787a12cbdc8c1181dbcd49e5da4ddb",
+          "7d500e29c2213698570dc6548b2da05a0f095d14c8ed8596fe6ae63e5d9fb1d3",
+          "beca6c56f495955c6654e656b039597c197760f6922b36a3ccf5295a30ec3f75",
+          "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+          "f2ee397edd395404bb6dcf303b1cb72d3216127f18c5c98d3fdfbbae325fc0a9",
+          "f556d781956b03f50d91ada79e04f7b3e82e5fc4a438fa0ff5157328b810fb0c"
+        ]
+      },
+      "statements": {
+        "profile": "agent-link.statements.v1",
+        "signed_call_ref": "d4d22083ac8dce3373fe291334d38ed924b60c87cf7bb2cefc4d76a71477e255",
+        "terminal_observations": [
+          "CALLER_DISPUTED",
+          "PROVIDER_SAW_STOP"
+        ]
+      },
+      "summary": {
+        "authorization": "none",
+        "codeMatched": true,
+        "costStopped": null,
+        "distinctRecords": 2,
+        "executionStopped": null,
+        "historyOnly": true,
+        "inferenceChecked": false,
+        "outcome": "conflict",
+        "scope": "desktop-request",
+        "signatures": 7,
+        "signaturesVerified": true,
+        "state": "review_required",
+        "verified": false
+      }
+    },
+    "SS": {
+      "references": {
+        "profile": "agent-link.references.v1",
+        "signed_call_ref": null,
+        "signed_payload_refs": [
+          "3d248b258f88b8f6baf60428de57836edef427c35a918ceb69b251751323cfa0",
+          "62210dd4619592815b68078386c4efe14e787a12cbdc8c1181dbcd49e5da4ddb",
+          "f2ee397edd395404bb6dcf303b1cb72d3216127f18c5c98d3fdfbbae325fc0a9"
+        ]
+      },
+      "statements": {
+        "profile": "agent-link.statements.v1",
+        "signed_call_ref": null,
+        "terminal_observations": [
+          "PROVIDER_SAW_STOP"
+        ]
+      },
+      "summary": {
+        "authorization": "none",
+        "codeMatched": true,
+        "costStopped": null,
+        "distinctRecords": 1,
+        "executionStopped": null,
+        "historyOnly": true,
+        "inferenceChecked": false,
+        "outcome": "provider_saw_stop",
+        "scope": "desktop-request",
+        "signatures": 3,
+        "signaturesVerified": true,
+        "state": "verified",
+        "verified": true
+      }
+    }
+  }
+}
