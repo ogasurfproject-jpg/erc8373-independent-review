@@ -1,0 +1,386 @@
+[
+  {
+    "classification": "VERIFIED_PIN",
+    "cli_refusal": null,
+    "control": "original",
+    "exit": 0,
+    "fixture": "R0",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": true,
+      "has_head": true,
+      "pin_verifies": true,
+      "same_key": true,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "NO_PIN",
+    "cli_refusal": null,
+    "control": "omitted",
+    "exit": 0,
+    "fixture": "R0",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": true,
+      "has_head": true,
+      "pin_verifies": null,
+      "same_key": null,
+      "supplied": "absent"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "KEY_CONFLICT",
+    "cli_refusal": "witness-head.json: signature doesn't verify",
+    "control": "alternate",
+    "exit": 2,
+    "fixture": "R0",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": true,
+      "has_head": true,
+      "pin_verifies": false,
+      "same_key": false,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": true
+  },
+  {
+    "classification": "VERIFIED_PIN",
+    "cli_refusal": null,
+    "control": "no_bundle_match",
+    "exit": 0,
+    "fixture": "R0",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": null,
+      "has_head": true,
+      "pin_verifies": true,
+      "same_key": null,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "UNRESOLVED",
+    "cli_refusal": "witness-head.json: signature doesn't verify",
+    "control": "no_bundle_other",
+    "exit": 2,
+    "fixture": "R0",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": null,
+      "has_head": true,
+      "pin_verifies": false,
+      "same_key": null,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "UNRESOLVED",
+    "cli_refusal": "witness-head.json: signature doesn't verify",
+    "control": "different_signature_match",
+    "exit": 2,
+    "fixture": "R0",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": false,
+      "has_head": true,
+      "pin_verifies": false,
+      "same_key": true,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "UNRESOLVED",
+    "cli_refusal": "witness-head.json: signature doesn't verify",
+    "control": "different_signature_other",
+    "exit": 2,
+    "fixture": "R0",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": false,
+      "has_head": true,
+      "pin_verifies": false,
+      "same_key": false,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "SNAPSHOT_MISMATCH",
+    "cli_refusal": "witness row 4 isn't the one the witness signed (rows changed or removed, then chained again)",
+    "control": "other_snapshot_match",
+    "exit": 2,
+    "fixture": "R0",
+    "observation": {
+      "bound_snapshot": false,
+      "bundled_verifies": true,
+      "has_head": true,
+      "pin_verifies": true,
+      "same_key": true,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "SNAPSHOT_MISMATCH",
+    "cli_refusal": "witness-head.json: signature doesn't verify",
+    "control": "other_snapshot_other",
+    "exit": 2,
+    "fixture": "R0",
+    "observation": {
+      "bound_snapshot": false,
+      "bundled_verifies": true,
+      "has_head": true,
+      "pin_verifies": false,
+      "same_key": false,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "MALFORMED_PIN",
+    "cli_refusal": "malformed input: ValueError: An Ed25519 public key is 32 bytes long",
+    "control": "wrong_key_format",
+    "exit": 2,
+    "fixture": "R0",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": true,
+      "has_head": true,
+      "pin_verifies": null,
+      "same_key": null,
+      "supplied": "malformed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "NO_SIGNED_HEAD",
+    "cli_refusal": "witness-public-key.txt is here but witness-head.json is missing",
+    "control": "head_absent_key_present",
+    "exit": 2,
+    "fixture": "R0",
+    "observation": {
+      "bound_snapshot": null,
+      "bundled_verifies": null,
+      "has_head": false,
+      "pin_verifies": null,
+      "same_key": false,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "VERIFIED_PIN",
+    "cli_refusal": null,
+    "control": "bundle_disagrees_but_pin_verifies",
+    "exit": 0,
+    "fixture": "R0",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": false,
+      "has_head": true,
+      "pin_verifies": true,
+      "same_key": false,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "VERIFIED_PIN",
+    "cli_refusal": null,
+    "control": "original",
+    "exit": 0,
+    "fixture": "R5",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": true,
+      "has_head": true,
+      "pin_verifies": true,
+      "same_key": true,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "NO_PIN",
+    "cli_refusal": null,
+    "control": "omitted",
+    "exit": 0,
+    "fixture": "R5",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": true,
+      "has_head": true,
+      "pin_verifies": null,
+      "same_key": null,
+      "supplied": "absent"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "KEY_CONFLICT",
+    "cli_refusal": "witness-head.json: signature doesn't verify",
+    "control": "alternate",
+    "exit": 2,
+    "fixture": "R5",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": true,
+      "has_head": true,
+      "pin_verifies": false,
+      "same_key": false,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": true
+  },
+  {
+    "classification": "VERIFIED_PIN",
+    "cli_refusal": null,
+    "control": "no_bundle_match",
+    "exit": 0,
+    "fixture": "R5",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": null,
+      "has_head": true,
+      "pin_verifies": true,
+      "same_key": null,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "UNRESOLVED",
+    "cli_refusal": "witness-head.json: signature doesn't verify",
+    "control": "no_bundle_other",
+    "exit": 2,
+    "fixture": "R5",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": null,
+      "has_head": true,
+      "pin_verifies": false,
+      "same_key": null,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "UNRESOLVED",
+    "cli_refusal": "witness-head.json: signature doesn't verify",
+    "control": "different_signature_match",
+    "exit": 2,
+    "fixture": "R5",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": false,
+      "has_head": true,
+      "pin_verifies": false,
+      "same_key": true,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "UNRESOLVED",
+    "cli_refusal": "witness-head.json: signature doesn't verify",
+    "control": "different_signature_other",
+    "exit": 2,
+    "fixture": "R5",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": false,
+      "has_head": true,
+      "pin_verifies": false,
+      "same_key": false,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "SNAPSHOT_MISMATCH",
+    "cli_refusal": "witness row 4 isn't the one the witness signed (rows changed or removed, then chained again)",
+    "control": "other_snapshot_match",
+    "exit": 2,
+    "fixture": "R5",
+    "observation": {
+      "bound_snapshot": false,
+      "bundled_verifies": true,
+      "has_head": true,
+      "pin_verifies": true,
+      "same_key": true,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "SNAPSHOT_MISMATCH",
+    "cli_refusal": "witness-head.json: signature doesn't verify",
+    "control": "other_snapshot_other",
+    "exit": 2,
+    "fixture": "R5",
+    "observation": {
+      "bound_snapshot": false,
+      "bundled_verifies": true,
+      "has_head": true,
+      "pin_verifies": false,
+      "same_key": false,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "MALFORMED_PIN",
+    "cli_refusal": "malformed input: ValueError: An Ed25519 public key is 32 bytes long",
+    "control": "wrong_key_format",
+    "exit": 2,
+    "fixture": "R5",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": true,
+      "has_head": true,
+      "pin_verifies": null,
+      "same_key": null,
+      "supplied": "malformed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "NO_SIGNED_HEAD",
+    "cli_refusal": "witness-public-key.txt is here but witness-head.json is missing",
+    "control": "head_absent_key_present",
+    "exit": 2,
+    "fixture": "R5",
+    "observation": {
+      "bound_snapshot": null,
+      "bundled_verifies": null,
+      "has_head": false,
+      "pin_verifies": null,
+      "same_key": false,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  },
+  {
+    "classification": "VERIFIED_PIN",
+    "cli_refusal": null,
+    "control": "bundle_disagrees_but_pin_verifies",
+    "exit": 0,
+    "fixture": "R5",
+    "observation": {
+      "bound_snapshot": true,
+      "bundled_verifies": false,
+      "has_head": true,
+      "pin_verifies": true,
+      "same_key": false,
+      "supplied": "well_formed"
+    },
+    "separate_diagnostic": false
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "classification": "VERIFIED_PIN",
+    "fixture": "R0",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [],
+      "passkey_signatures": 1,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "bound",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": true,
+        "same_key": true,
+        "supplied": "well_formed"
+      }
+    },
+    "witness_mode": "SAMPLE"
+  },
+  {
+    "classification": "NO_PIN",
+    "fixture": "R0",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [],
+      "passkey_signatures": 1,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "bound",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": null,
+        "same_key": null,
+        "supplied": "absent"
+      }
+    },
+    "witness_mode": "ABSENT"
+  },
+  {
+    "classification": "KEY_CONFLICT",
+    "fixture": "R0",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [],
+      "passkey_signatures": 1,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "bound",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": false,
+        "same_key": false,
+        "supplied": "well_formed"
+      }
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "classification": "VERIFIED_PIN",
+    "fixture": "R1",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [],
+      "passkey_signatures": 0,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "unsigned",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": true,
+        "same_key": true,
+        "supplied": "well_formed"
+      }
+    },
+    "witness_mode": "SAMPLE"
+  },
+  {
+    "classification": "NO_PIN",
+    "fixture": "R1",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [],
+      "passkey_signatures": 0,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "unsigned",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": null,
+        "same_key": null,
+        "supplied": "absent"
+      }
+    },
+    "witness_mode": "ABSENT"
+  },
+  {
+    "classification": "KEY_CONFLICT",
+    "fixture": "R1",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [],
+      "passkey_signatures": 0,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "unsigned",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": false,
+        "same_key": false,
+        "supplied": "well_formed"
+      }
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "classification": "VERIFIED_PIN",
+    "fixture": "R1B",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [],
+      "passkey_signatures": 1,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "different_signer",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": true,
+        "same_key": true,
+        "supplied": "well_formed"
+      }
+    },
+    "witness_mode": "SAMPLE"
+  },
+  {
+    "classification": "NO_PIN",
+    "fixture": "R1B",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [],
+      "passkey_signatures": 1,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "different_signer",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": null,
+        "same_key": null,
+        "supplied": "absent"
+      }
+    },
+    "witness_mode": "ABSENT"
+  },
+  {
+    "classification": "KEY_CONFLICT",
+    "fixture": "R1B",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [],
+      "passkey_signatures": 1,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "different_signer",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": false,
+        "same_key": false,
+        "supplied": "well_formed"
+      }
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "classification": "VERIFIED_PIN",
+    "fixture": "R4",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [],
+      "passkey_signatures": 1,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "statement_time_mismatch",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": true,
+        "same_key": true,
+        "supplied": "well_formed"
+      }
+    },
+    "witness_mode": "SAMPLE"
+  },
+  {
+    "classification": "NO_PIN",
+    "fixture": "R4",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [],
+      "passkey_signatures": 1,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "statement_time_mismatch",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": null,
+        "same_key": null,
+        "supplied": "absent"
+      }
+    },
+    "witness_mode": "ABSENT"
+  },
+  {
+    "classification": "KEY_CONFLICT",
+    "fixture": "R4",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [],
+      "passkey_signatures": 1,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "statement_time_mismatch",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": false,
+        "same_key": false,
+        "supplied": "well_formed"
+      }
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "classification": "VERIFIED_PIN",
+    "fixture": "R5",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [
+        4
+      ],
+      "passkey_signatures": 1,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "bound",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": true,
+        "same_key": true,
+        "supplied": "well_formed"
+      }
+    },
+    "witness_mode": "SAMPLE"
+  },
+  {
+    "classification": "NO_PIN",
+    "fixture": "R5",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [
+        4
+      ],
+      "passkey_signatures": 1,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "bound",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": null,
+        "same_key": null,
+        "supplied": "absent"
+      }
+    },
+    "witness_mode": "ABSENT"
+  },
+  {
+    "classification": "KEY_CONFLICT",
+    "fixture": "R5",
+    "observation": {
+      "anchor_row": 3,
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ],
+      "later_rows": [
+        4
+      ],
+      "passkey_signatures": 1,
+      "phone_valid": true,
+      "phone_verified": 8,
+      "revoked_seq": 4,
+      "statement": "bound",
+      "witness": {
+        "bound_snapshot": true,
+        "bundled_verifies": true,
+        "has_head": true,
+        "pin_verifies": false,
+        "same_key": false,
+        "supplied": "well_formed"
+      }
+    },
+    "witness_mode": "OTHER"
+  }
+]

@@ -1,0 +1,24 @@
+test_each_fact_alone (test_check.ClaimOneFindingsTest.test_each_fact_alone) ... ok
+test_a_lookalike_before_the_revocation_or_next_to_a_real_effect_changes_nothing (test_check.FixtureTest.test_a_lookalike_before_the_revocation_or_next_to_a_real_effect_changes_nothing) ... ok
+test_a_malformed_head_is_refused (test_check.FixtureTest.test_a_malformed_head_is_refused) ... ok
+test_a_missing_field_is_refused_not_judged (test_check.FixtureTest.test_a_missing_field_is_refused_not_judged) ... ok
+test_a_witness_row_before_the_stated_time_doesnt_excuse_a_later_effect (test_check.FixtureTest.test_a_witness_row_before_the_stated_time_doesnt_excuse_a_later_effect) ... ok
+test_a_witness_row_before_the_stated_time_unsettles_claim_3_only_past_the_skew (test_check.FixtureTest.test_a_witness_row_before_the_stated_time_unsettles_claim_3_only_past_the_skew) ... ok
+test_a_witness_row_well_before_the_stated_time_is_flagged (test_check.FixtureTest.test_a_witness_row_well_before_the_stated_time_is_flagged) ... ok
+test_an_empty_sink_after_t_never_passes (test_check.FixtureTest.test_an_empty_sink_after_t_never_passes) ... ok
+test_deleting_anything_never_raises_a_claim (test_check.FixtureTest.test_deleting_anything_never_raises_a_claim) ... ok
+test_every_case_gives_its_expected_result (test_check.FixtureTest.test_every_case_gives_its_expected_result) ... ok
+test_json_that_could_be_read_two_ways_is_refused (test_check.FixtureTest.test_json_that_could_be_read_two_ways_is_refused) ... ok
+test_one_change_moves_only_its_own_claim (test_check.FixtureTest.test_one_change_moves_only_its_own_claim) ... ok
+test_only_a_witness_row_before_an_effect_orders_it_after_the_revocation (test_check.FixtureTest.test_only_a_witness_row_before_an_effect_orders_it_after_the_revocation) ... ok
+test_only_three_statuses_and_every_claim_reaches_each_it_can (test_check.FixtureTest.test_only_three_statuses_and_every_claim_reaches_each_it_can) ... ok
+test_rows_removed_after_the_signed_head_are_not_seen (test_check.FixtureTest.test_rows_removed_after_the_signed_head_are_not_seen) ... ok
+test_taking_the_witness_row_away_never_establishes_claim_3 (test_check.FixtureTest.test_taking_the_witness_row_away_never_establishes_claim_3) ... ok
+test_the_sink_must_be_live_after_the_witness_row (test_check.FixtureTest.test_the_sink_must_be_live_after_the_witness_row) ... ok
+test_things_of_the_wrong_kind_are_refused (test_check.FixtureTest.test_things_of_the_wrong_kind_are_refused) ... ok
+test_which_names_look_alike (test_check.FixtureTest.test_which_names_look_alike) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.067s
+
+OK

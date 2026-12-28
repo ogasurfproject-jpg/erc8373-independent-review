@@ -1,0 +1,58 @@
+{
+  "commit": "704ac723bf70d4e024a52ef30d9a47839d412f74",
+  "controls": {
+    "classifications": {
+      "KEY_CONFLICT": 2,
+      "MALFORMED_PIN": 2,
+      "NO_PIN": 2,
+      "NO_SIGNED_HEAD": 2,
+      "SNAPSHOT_MISMATCH": 4,
+      "UNRESOLVED": 6,
+      "VERIFIED_PIN": 6
+    },
+    "diagnostic": 2,
+    "identical_signature_errors": 10,
+    "qualified_of_identical": 2,
+    "refusals": 16,
+    "trials": 24
+  },
+  "dependency": {
+    "changes": {
+      "findings_no_effect_after_revocation": 45,
+      "findings_revocation_enforced": 0,
+      "findings_revocation_issued": 36,
+      "status_no_effect_after_revocation": 9,
+      "status_revocation_enforced": 0,
+      "status_revocation_issued": 2
+    },
+    "trials": 45,
+    "upstream_comparisons": 90
+  },
+  "matrix": {
+    "claim3_contradicted_with_absent_pin": 9,
+    "claim3_status_changes_sample_vs_absent": 12,
+    "first_two_results_equal_sample_vs_absent": 45,
+    "groups_without_head_identical": 45,
+    "refused": 45,
+    "reports": 225,
+    "signed_groups": 45,
+    "trials": 270
+  },
+  "prior_pr8_matches": {
+    "refusals": 18,
+    "reports": 63,
+    "rows": 81
+  },
+  "protocol_sha256": "ea392655b9b95f90dcfead89dc8f5af2213f154e7c7c6d92e68b43920abc6344",
+  "separate_diagnostics": {
+    "copies_with_disputed_row_4": 9,
+    "phone_observations": 15,
+    "phone_receipts_checked": 40,
+    "signed_heads_checked": 5,
+    "statement_checks": 5,
+    "statement_signatures_checked": 4,
+    "statements_bound_to_receipt": 2,
+    "trials": 45
+  },
+  "tree": "ae272a7fd9bd3d90b1e85ea868590fccba30c244"
+}

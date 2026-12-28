@@ -1,0 +1,860 @@
+[
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R0",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": "bound",
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R0",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R0",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R0",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R0",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R0",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R0",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R0",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R0",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": "unsigned",
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1B",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": "different_signer",
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1B",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1B",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1B",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1B",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1B",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1B",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1B",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R1B",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R4",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": "statement_time_mismatch",
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R4",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R4",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R4",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R4",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R4",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R4",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R4",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R4",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R5",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": "bound",
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [
+        4
+      ],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R5",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [
+        4
+      ],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R5",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "MATCH",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [
+        4
+      ],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R5",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [
+        4
+      ],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R5",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [
+        4
+      ],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R5",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "MISSING",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [
+        4
+      ],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R5",
+    "phone_log": {
+      "denied_new": [
+        6,
+        7
+      ],
+      "denied_open": [
+        8
+      ]
+    },
+    "phone_pin": "MATCH",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [
+        4
+      ],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R5",
+    "phone_log": null,
+    "phone_pin": "MISSING",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [
+        4
+      ],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  },
+  {
+    "decision": "REFUSED",
+    "exit": 2,
+    "fixture": "R5",
+    "phone_log": null,
+    "phone_pin": "DIFFERENT",
+    "principal_pin": "DIFFERENT",
+    "reason": "KEY_CONFLICT",
+    "statement": null,
+    "trusted_witness_time": false,
+    "witness": {
+      "later_rows": [
+        4
+      ],
+      "source": "untrusted_snapshot"
+    },
+    "witness_mode": "OTHER"
+  }
+]
