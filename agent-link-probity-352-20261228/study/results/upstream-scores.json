@@ -1,0 +1,34 @@
+{
+  "local-release-windows.json": {
+    "checks": 34,
+    "claim": "fixture-verdicts-only",
+    "failures": [],
+    "passed": 34,
+    "report": "65677e0e325ea17715163812fd618e8f599c7c87a54738c968c2428d0e3e2bcf"
+  },
+  "reviewed_files": {
+    "README.md": "5543119c3b9651e7d84e1302009c73c51b01222a13b0de9480301b144aecb1c4",
+    "agent-link-mcp.mjs": "401df864e37b1d0a4467c746fd0f10fa398b4e8966cef0c96c041e7890615bfb",
+    "capture.py": "a6dc8e04e44a329969378edab361751575119141a7145673bf5c1e376342aa22",
+    "request_check.py": "aa349fe83c2dda0da08bbd154f31d840c4d65699a185b052b3161e40b775ebb6",
+    "runs/ubuntu.json": "b3560e60339d9090e3caebb72ec7019acdabe1b9ccfaba1cf23f3b9557f073c1",
+    "runs/windows.json": "53f1150fc249d9bf85cb5d6f285c53ae6afb8dd09920b26434af5d7e4b5762cd",
+    "score.py": "bfead2111cf0c84d8878d8fca803bac089e38f83fdd12e9a0dde5725c78da456",
+    "test_score.py": "832ef24acefeeb219e5cd8c316aa8e1e8696a35b5d9df251308d8f4f10a8fe80"
+  },
+  "ubuntu.json": {
+    "checks": 34,
+    "claim": "fixture-verdicts-only",
+    "failures": [],
+    "passed": 34,
+    "report": "b3560e60339d9090e3caebb72ec7019acdabe1b9ccfaba1cf23f3b9557f073c1"
+  },
+  "upstream_scorer_tests": ".......\r\n----------------------------------------------------------------------\r\nRan 7 tests in 0.023s\r\n\r\nOK\r\n",
+  "windows.json": {
+    "checks": 34,
+    "claim": "fixture-verdicts-only",
+    "failures": [],
+    "passed": 34,
+    "report": "53f1150fc249d9bf85cb5d6f285c53ae6afb8dd09920b26434af5d7e4b5762cd"
+  }
+}

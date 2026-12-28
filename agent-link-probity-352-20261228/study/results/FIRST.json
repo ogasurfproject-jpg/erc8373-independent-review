@@ -1,0 +1,28 @@
+{
+  "files": {
+    "PLAN.md": "0b78dc757a89954cf9434de5df893b54bedaebb00575ebc43fdf7f18bef19a38",
+    "independent/reader.mjs": "b3fcfd66f17a42661feb88a7a4f0dad8e0cd263acecf0410d378d66973669c0f",
+    "independent/reader.py": "c88e21a89dc4d009ebab8433b35ad865c7a791d403e1985e810e5bab83370276",
+    "independent/run.py": "01030c8475785d8f77c2c6272c48da1c10fc5752721ec45a00ad73b664f39cf0",
+    "results/independent.json": "c0f8e0f40fc2ae909e9b06bb08093dc84f06832360f419fb9e7e0c47e1f6c289"
+  },
+  "inputs": {
+    "AgentLink-First-Link-MCP-1.3.0.zip": "b4bf5dd32da914ccc5ed2dded42aac41ae01b868414f7762a8eadadb502604a8",
+    "REQUEST.md": "c6ef25c5dbe3e9c6b2f74a6b3c1f5a104c616d59356b3ee8c33c7b3f65a07703",
+    "inputs.json": "9e4bbb19151a67d854d7be476db04ace305db5f7db624f5ae4f41e2fdcd54189",
+    "request-cases/SHA256SUMS": "52740ec5cd3d5e905b7962b143a37346d00799cdf401916b6329dfd6f39e0779",
+    "request-cases/accept.json": "bf5f1c2d2f1b9de9513d37da553a377543727787ba9fff7c51788c44123c3f7b",
+    "request-cases/code.txt": "603c0a79583e965d5a633ebfd2b1a9bcfe23a5fed01dbb7feb216050b32c2d48",
+    "request-cases/dispute.json": "bf1951be29cb4ef857bd90ded4a66bd3d3909a9f9035672c7ea5407750154ccf",
+    "request-cases/stop.json": "342d6b5ab57d5033cf5149f56796e4fc5aeeac17661e6e5e9a1abbce70510102"
+  },
+  "ordered_step": 1,
+  "runtime": {
+    "arch": "AMD64",
+    "cryptography": "51.0.1",
+    "node": "v24.22.3",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10"
+  },
+  "utc_local_clock": "2026-12-28T02:24:40.507701+00:00"
+}

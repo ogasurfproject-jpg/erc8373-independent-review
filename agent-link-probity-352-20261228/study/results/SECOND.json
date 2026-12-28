@@ -1,0 +1,9 @@
+{
+  "bytes": 13521,
+  "capture": "local-release-windows.json",
+  "first_record_sha256": "1c8d1431f404f1f9ae983d75a7de3f6fca4dfc7332ed753d3c19435fe176705e",
+  "ordered_step": 2,
+  "pre_scoring": true,
+  "sha256": "65677e0e325ea17715163812fd618e8f599c7c87a54738c968c2428d0e3e2bcf",
+  "utc_local_clock": "2026-12-28T02:25:29.791063+00:00"
+}

@@ -1,0 +1,400 @@
+{
+  "environment": {
+    "arch": "AMD64",
+    "cryptography": "51.0.1",
+    "node": "v24.22.3",
+    "os": "Windows",
+    "python": "3.12.10"
+  },
+  "readers": {
+    "agent-link-mcp.mjs": "401df864e37b1d0a4467c746fd0f10fa398b4e8966cef0c96c041e7890615bfb",
+    "request_check.py": "aa349fe83c2dda0da08bbd154f31d840c4d65699a185b052b3161e40b775ebb6"
+  },
+  "results": {
+    "A": {
+      "node": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"verified\",\"verified\":true,\"signaturesVerified\":true,\"signatures\":5,\"codeMatched\":true,\"distinctRecords\":1,\"outcome\":\"caller_accepted\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\n"
+      },
+      "python": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"verified\",\"verified\":true,\"signaturesVerified\":true,\"signatures\":5,\"codeMatched\":true,\"distinctRecords\":1,\"outcome\":\"caller_accepted\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\r\n"
+      }
+    },
+    "AA": {
+      "node": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"verified\",\"verified\":true,\"signaturesVerified\":true,\"signatures\":5,\"codeMatched\":true,\"distinctRecords\":1,\"outcome\":\"caller_accepted\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\n"
+      },
+      "python": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"verified\",\"verified\":true,\"signaturesVerified\":true,\"signatures\":5,\"codeMatched\":true,\"distinctRecords\":1,\"outcome\":\"caller_accepted\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\r\n"
+      }
+    },
+    "AD": {
+      "node": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"review_required\",\"verified\":false,\"signaturesVerified\":true,\"signatures\":6,\"codeMatched\":true,\"distinctRecords\":2,\"outcome\":\"conflict\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\n"
+      },
+      "python": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"review_required\",\"verified\":false,\"signaturesVerified\":true,\"signatures\":6,\"codeMatched\":true,\"distinctRecords\":2,\"outcome\":\"conflict\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\r\n"
+      }
+    },
+    "AS": {
+      "node": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"review_required\",\"verified\":false,\"signaturesVerified\":true,\"signatures\":7,\"codeMatched\":true,\"distinctRecords\":2,\"outcome\":\"conflict\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\n"
+      },
+      "python": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"review_required\",\"verified\":false,\"signaturesVerified\":true,\"signatures\":7,\"codeMatched\":true,\"distinctRecords\":2,\"outcome\":\"conflict\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\r\n"
+      }
+    },
+    "AX": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "D": {
+      "node": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"verified\",\"verified\":true,\"signaturesVerified\":true,\"signatures\":5,\"codeMatched\":true,\"distinctRecords\":1,\"outcome\":\"caller_disputed\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\n"
+      },
+      "python": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"verified\",\"verified\":true,\"signaturesVerified\":true,\"signatures\":5,\"codeMatched\":true,\"distinctRecords\":1,\"outcome\":\"caller_disputed\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\r\n"
+      }
+    },
+    "DA": {
+      "node": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"review_required\",\"verified\":false,\"signaturesVerified\":true,\"signatures\":6,\"codeMatched\":true,\"distinctRecords\":2,\"outcome\":\"conflict\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\n"
+      },
+      "python": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"review_required\",\"verified\":false,\"signaturesVerified\":true,\"signatures\":6,\"codeMatched\":true,\"distinctRecords\":2,\"outcome\":\"conflict\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\r\n"
+      }
+    },
+    "DD": {
+      "node": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"verified\",\"verified\":true,\"signaturesVerified\":true,\"signatures\":5,\"codeMatched\":true,\"distinctRecords\":1,\"outcome\":\"caller_disputed\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\n"
+      },
+      "python": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"verified\",\"verified\":true,\"signaturesVerified\":true,\"signatures\":5,\"codeMatched\":true,\"distinctRecords\":1,\"outcome\":\"caller_disputed\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\r\n"
+      }
+    },
+    "DS": {
+      "node": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"review_required\",\"verified\":false,\"signaturesVerified\":true,\"signatures\":7,\"codeMatched\":true,\"distinctRecords\":2,\"outcome\":\"conflict\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\n"
+      },
+      "python": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"review_required\",\"verified\":false,\"signaturesVerified\":true,\"signatures\":7,\"codeMatched\":true,\"distinctRecords\":2,\"outcome\":\"conflict\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\r\n"
+      }
+    },
+    "DX": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "S": {
+      "node": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"verified\",\"verified\":true,\"signaturesVerified\":true,\"signatures\":3,\"codeMatched\":true,\"distinctRecords\":1,\"outcome\":\"provider_saw_stop\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\n"
+      },
+      "python": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"verified\",\"verified\":true,\"signaturesVerified\":true,\"signatures\":3,\"codeMatched\":true,\"distinctRecords\":1,\"outcome\":\"provider_saw_stop\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\r\n"
+      }
+    },
+    "SA": {
+      "node": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"review_required\",\"verified\":false,\"signaturesVerified\":true,\"signatures\":7,\"codeMatched\":true,\"distinctRecords\":2,\"outcome\":\"conflict\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\n"
+      },
+      "python": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"review_required\",\"verified\":false,\"signaturesVerified\":true,\"signatures\":7,\"codeMatched\":true,\"distinctRecords\":2,\"outcome\":\"conflict\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\r\n"
+      }
+    },
+    "SD": {
+      "node": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"review_required\",\"verified\":false,\"signaturesVerified\":true,\"signatures\":7,\"codeMatched\":true,\"distinctRecords\":2,\"outcome\":\"conflict\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\n"
+      },
+      "python": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"review_required\",\"verified\":false,\"signaturesVerified\":true,\"signatures\":7,\"codeMatched\":true,\"distinctRecords\":2,\"outcome\":\"conflict\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\r\n"
+      }
+    },
+    "SS": {
+      "node": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"verified\",\"verified\":true,\"signaturesVerified\":true,\"signatures\":3,\"codeMatched\":true,\"distinctRecords\":1,\"outcome\":\"provider_saw_stop\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\n"
+      },
+      "python": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "{\"scope\":\"desktop-request\",\"state\":\"verified\",\"verified\":true,\"signaturesVerified\":true,\"signatures\":3,\"codeMatched\":true,\"distinctRecords\":1,\"outcome\":\"provider_saw_stop\",\"historyOnly\":true,\"authorization\":\"none\",\"inferenceChecked\":false,\"executionStopped\":null,\"costStopped\":null}\r\n"
+      }
+    },
+    "SX": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "X": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "XA": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "XD": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "XS": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "XX": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "wrong-A": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "wrong-AA": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "wrong-AD": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "wrong-AS": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "wrong-D": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "wrong-DA": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "wrong-DD": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "wrong-DS": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "wrong-S": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "wrong-SA": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "wrong-SD": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    },
+    "wrong-SS": {
+      "node": {
+        "exit": 1,
+        "stderr": "Stopped. Check the selected mode, protected folder, record and independent code. See the MCP guide.\n",
+        "stdout": ""
+      },
+      "python": {
+        "exit": 1,
+        "stderr": "No verdict. Use request_check.py ORIGINAL_CODE RECEIPT [SECOND_RECEIPT].\r\n",
+        "stdout": ""
+      }
+    }
+  },
+  "zip": "b4bf5dd32da914ccc5ed2dded42aac41ae01b868414f7762a8eadadb502604a8"
+}
