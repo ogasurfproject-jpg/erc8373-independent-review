@@ -1,0 +1,54 @@
+{
+  "base": "a088a33dbfdc5c4125a034b6b35bd9bee056486d",
+  "ci": {
+    "reproducible-one": {
+      "archive_sha256_github_metadata": "4374399e414c68e0b489a3bd745d8464cfd7ea5be16da19e3605a8a609af9fc6",
+      "id": 17783139163,
+      "unpacked_files_measured": {
+        "SHA256SUMS": "8bb30fa8aa50c73a54e1b587c618717156e42d1684a0948c52640afa4bca7c6d",
+        "aigov_audit": "1e22e22af1af6a5fcbd91b9b0c2cec72db2beb8570801353444b49a4990606c9",
+        "aigov_py-0.4.0rc1-py3-none-any.whl": "1fd76e29a0939eba7ef600a7da6c5d57838634b799087f737863550e4b25302f",
+        "environment.txt": "ad8d23033762f51860bc4c7475fae18a91c67ed60d408eb6a2ca1e2dc87fd0d4"
+      }
+    },
+    "reproducible-two": {
+      "archive_sha256_github_metadata": "3c492a210168dfc05cd9465a367358254b4b0a59ae160babbc7c2b9301ad7877",
+      "id": 17784009995,
+      "unpacked_files_measured": {
+        "SHA256SUMS": "8bb30fa8aa50c73a54e1b587c618717156e42d1684a0948c52640afa4bca7c6d",
+        "aigov_audit": "1e22e22af1af6a5fcbd91b9b0c2cec72db2beb8570801353444b49a4990606c9",
+        "aigov_py-0.4.0rc1-py3-none-any.whl": "1fd76e29a0939eba7ef600a7da6c5d57838634b799087f737863550e4b25302f",
+        "environment.txt": "ad8d23033762f51860bc4c7475fae18a91c67ed60d408eb6a2ca1e2dc87fd0d4"
+      }
+    }
+  },
+  "ci_url": "https://github.com/AIGovDev/aigov-core/actions/runs/51625865546",
+  "head": "be05d0169913d5410ec3ec11a75c5a4262fe89ac",
+  "internal_sha256": {
+    "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "NOTICE": "5890942c27b0548924a5f4305d9049f53661ae1a714be7b481c7a5a9dea510f6",
+    "ORIGINAL-CI-SHA256SUMS": "8bb30fa8aa50c73a54e1b587c618717156e42d1684a0948c52640afa4bca7c6d",
+    "PROVENANCE.json": "bdabd7bba1999155eee76243f3db5f22ffc182ca65dc6b3818246544827de1e2",
+    "README.md": "d738615c9c7939bc3496d798b01711653358f27727d5bb51ea3b1cfbc06d4d3d",
+    "aigov_audit": "1e22e22af1af6a5fcbd91b9b0c2cec72db2beb8570801353444b49a4990606c9",
+    "aigov_py-0.4.0rc1-py3-none-any.whl": "1fd76e29a0939eba7ef600a7da6c5d57838634b799087f737863550e4b25302f",
+    "environment.txt": "ad8d23033762f51860bc4c7475fae18a91c67ed60d408eb6a2ca1e2dc87fd0d4",
+    "quickstart/VALIDATION.md": "5019f6105c01c606224a252bff30aeaed3c21a326235c870f11f062eb527ed29",
+    "quickstart/quickstart.sh": "213fd6f105ab94d5b8ea900a1ee7388699b12e7b1a467e7b4aabb792952d1431",
+    "quickstart/requirements.constraints.txt": "d06a884ec683e6fe77346db1af5482bc1c779d33867b19b482e97431e4815d1a",
+    "quickstart/run.py": "56b6daca334b57392a51aee2225f2dabaa5ca2f0e2e797434e86bb64967163c8"
+  },
+  "origin": "https://github.com/probityai/agent-evidence-vectors/issues/352#issuecomment-8130642757",
+  "pr_sha256": {
+    "README.md": "e0e1bb189cb7e20902774ca8dc7e63f915051541a3501c39670a8f10b6288913",
+    "VALIDATION.md": "6cc052df9b8ef9ab43b76284e9f82f315b14ca44517aec30595c5811c74eeaaa",
+    "quickstart.sh": "213fd6f105ab94d5b8ea900a1ee7388699b12e7b1a467e7b4aabb792952d1431",
+    "requirements.constraints.txt": "d06a884ec683e6fe77346db1af5482bc1c779d33867b19b482e97431e4815d1a",
+    "run.py": "56b6daca334b57392a51aee2225f2dabaa5ca2f0e2e797434e86bb64967163c8"
+  },
+  "release_quickstart_revision": "d0a961b9b6db79ee7ae4f1c985034b1cd0520675",
+  "release_sha256": "7739cb1479321c46a2e917a70e7c5353dde493d4fcdf0b4b587405719fbead2f",
+  "release_url": "https://github.com/AIGovDev/aigov-integrations/releases/download/core-repro-b5c898ec/aigov-core-repro-b5c898ec-linux-x86_64.tar.gz",
+  "runtime": "b5c898ec5218e21e39a0e42031c149a6f3a33e9d",
+  "upstream_pr": "https://github.com/AIGovDev/aigov-core/pull/721"
+}

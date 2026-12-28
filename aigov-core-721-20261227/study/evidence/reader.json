@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "runtime": "b5c898ec5218e21e39a0e42031c149a6f3a33e9d",
+  "baseline_scenarios": 4,
+  "baseline_sdk_checks": 22,
+  "separate_matrix_runs": 2,
+  "scenarios_per_matrix": 8,
+  "sdk_checks_per_matrix": 44,
+  "ed25519_authorizations_verified": 8,
+  "local_inconsistencies_rejected": [
+    "missing_case",
+    "missing_receipt",
+    "absent_observer",
+    "premature_change",
+    "unexpected_call",
+    "wrong_review",
+    "incorrect_initial_state",
+    "different_result",
+    "missing_transition",
+    "duplicate_receipt",
+    "swapped_receipt",
+    "missing_sdk_check"
+  ],
+  "matched_rows": [
+    {
+      "case": "pending-reject-changed",
+      "review": "reject",
+      "decision": "DENY",
+      "invocations": 0,
+      "receipts": 0,
+      "before": "pending",
+      "after": "pending",
+      "changes": 0,
+      "result_digest": null
+    },
+    {
+      "case": "pending-approve-changed",
+      "review": "approve",
+      "decision": "ALLOW",
+      "invocations": 1,
+      "receipts": 1,
+      "before": "pending",
+      "after": "resolved",
+      "changes": 1,
+      "result_digest": "1bff1ce9494f80e149182ba3b174ede892b39b886812687bf4b5b98a801532db"
+    },
+    {
+      "case": "pending-unreachable-changed",
+      "review": "approve",
+      "decision": "INDETERMINATE",
+      "invocations": 0,
+      "receipts": 0,
+      "before": "pending",
+      "after": "pending",
+      "changes": 0,
+      "result_digest": null
+    },
+    {
+      "case": "pending-approve-ack",
+      "review": "approve",
+      "decision": "ALLOW",
+      "invocations": 1,
+      "receipts": 1,
+      "before": "pending",
+      "after": "resolved",
+      "changes": 1,
+      "result_digest": "d06de181e00f95b13dba28fafee631cbb8e0a3cc44387a783b766df3bf0feb5e"
+    },
+    {
+      "case": "resolved-reject-changed",
+      "review": "reject",
+      "decision": "DENY",
+      "invocations": 0,
+      "receipts": 0,
+      "before": "resolved",
+      "after": "resolved",
+      "changes": 0,
+      "result_digest": null
+    },
+    {
+      "case": "resolved-approve-changed",
+      "review": "approve",
+      "decision": "ALLOW",
+      "invocations": 1,
+      "receipts": 1,
+      "before": "resolved",
+      "after": "resolved",
+      "changes": 0,
+      "result_digest": "2c0ca167d4e8d6d2041b6228ebd0a017fb2b4792a74dbb88aea68d0d3f9dd3f0"
+    },
+    {
+      "case": "resolved-unreachable-changed",
+      "review": "approve",
+      "decision": "INDETERMINATE",
+      "invocations": 0,
+      "receipts": 0,
+      "before": "resolved",
+      "after": "resolved",
+      "changes": 0,
+      "result_digest": null
+    },
+    {
+      "case": "resolved-approve-ack",
+      "review": "approve",
+      "decision": "ALLOW",
+      "invocations": 1,
+      "receipts": 1,
+      "before": "resolved",
+      "after": "resolved",
+      "changes": 0,
+      "result_digest": "d06de181e00f95b13dba28fafee631cbb8e0a3cc44387a783b766df3bf0feb5e"
+    }
+  ]
+}

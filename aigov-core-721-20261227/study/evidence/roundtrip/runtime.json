@@ -1,0 +1,13 @@
+{
+  "image": "sha256:d262b817b8ab52c22a9f3b71446f70637366acdcf536b6fd8744d032cb9ae06e",
+  "environment": [
+    "Python 3.12.16",
+    "postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)",
+    "x86_64"
+  ],
+  "wall_seconds": {
+    "baseline.log": 18.672,
+    "matrix-A.jsonl": 24.235,
+    "matrix-B.jsonl": 24.531
+  }
+}
