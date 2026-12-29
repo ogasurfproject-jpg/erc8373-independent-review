@@ -1,0 +1,382 @@
+{
+  "head": "c5640848bc48b12106c07ac2f2cca6b0f98f461c",
+  "foundry": {
+    "system": "Windows",
+    "forge": "1.7.1",
+    "forgeCommit": "4072e48705af9d93e3c0f6e29e93b5e9a40caed8",
+    "solc": "0.8.28",
+    "build": "successful with warnings",
+    "buildLogSHA256": "3c1e60109e6f7900e44c9d789c3b23273f833fa0635c24340f17547db52ad21f",
+    "seed": "0x35",
+    "upstream": {
+      "rawLogSHA256": "da3955ff0a304c7d53d8e445d2807d6e3d2ed2dcbd6895e239bccbdf0f23c760",
+      "passed": 417,
+      "failed": 0,
+      "skipped": 305,
+      "suites": [
+        {
+          "suite": "test/ArcBountyDisputeFork.t.sol:ArcBountyDisputeForkTest",
+          "passed": 0,
+          "failed": 0,
+          "skipped": 16
+        },
+        {
+          "suite": "test/ArcBountyTestnetFork.t.sol:ArcBountyTestnetForkTest",
+          "passed": 0,
+          "failed": 0,
+          "skipped": 2
+        },
+        {
+          "suite": "test/ArcMainnetFork.t.sol:ArcMainnetForkTest",
+          "passed": 0,
+          "failed": 0,
+          "skipped": 10
+        },
+        {
+          "suite": "test/JudgeArbitrator.t.sol:JudgeArbitratorTest",
+          "passed": 44,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/JudgeAttestor.t.sol:JudgeAttestorTest",
+          "passed": 10,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/JudgeDeterministicPolicy.t.sol:JudgeDeterministicPolicyTest",
+          "passed": 36,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/JudgeEvaluator.t.sol:JudgeEvaluatorTest",
+          "passed": 29,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/JudgeEvaluatorBaseLayout.t.sol:JudgeEvaluatorBaseLayoutTest",
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/JudgeOnBnbKernelFork.t.sol:JudgeOnBnbKernelFork",
+          "passed": 0,
+          "failed": 0,
+          "skipped": 7
+        },
+        {
+          "suite": "test/JudgeReputationHookV2.t.sol:JudgeReputationHookV2Test",
+          "passed": 45,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/MutationKills.t.sol:JudgeArbitratorMutationKillsTest",
+          "passed": 7,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/MutationKills.t.sol:JudgeDeterministicPolicyMutationKillsTest",
+          "passed": 8,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/MutationKills.t.sol:JudgeEvaluatorBaseLayoutMutationKillsTest",
+          "passed": 21,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/MutationKills.t.sol:JudgeEvaluatorMutationKillsTest",
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/MutationKills.t.sol:JudgeReputationHookV2MutationKillsTest",
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/MutationKills.t.sol:JudgeRouterMutationKillsTest",
+          "passed": 6,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/OlympixReviewArbitrator.t.sol:OlympixReviewArbitratorTest",
+          "passed": 9,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/OlympixReviewEvaluator.t.sol:OlympixReviewEvaluatorTest",
+          "passed": 17,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/OlympixReviewHookPolicy.t.sol:OlympixReviewHookPolicyTest",
+          "passed": 6,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/OlympixScanBnb.t.sol:OlympixScanBnbTest",
+          "passed": 15,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/SettlementDeadline.t.sol:SettlementDeadlineBaseLayoutTest",
+          "passed": 4,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/SettlementDeadline.t.sol:SettlementDeadlineTest",
+          "passed": 7,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/conformance/BaseContracts.t.sol:ConformanceBaseContracts142e669",
+          "passed": 0,
+          "failed": 0,
+          "skipped": 36
+        },
+        {
+          "suite": "test/conformance/EvaluatorFeeIncentive.t.sol:EvaluatorFeeIncentiveTest",
+          "passed": 2,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/conformance/Targets.t.sol:ConformanceArcBountyArcMainnet",
+          "passed": 0,
+          "failed": 0,
+          "skipped": 36
+        },
+        {
+          "suite": "test/conformance/Targets.t.sol:ConformanceCircleArcTestnet",
+          "passed": 0,
+          "failed": 0,
+          "skipped": 36
+        },
+        {
+          "suite": "test/conformance/Targets.t.sol:ConformanceG2JobsArcMainnet",
+          "passed": 0,
+          "failed": 0,
+          "skipped": 36
+        },
+        {
+          "suite": "test/conformance/Targets.t.sol:ConformanceProposedSelfCheck",
+          "passed": 36,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/conformance/Targets.t.sol:ConformanceReferenceImplementation",
+          "passed": 0,
+          "failed": 0,
+          "skipped": 36
+        },
+        {
+          "suite": "test/conformance/Targets.t.sol:ConformanceReferencePR2144",
+          "passed": 30,
+          "failed": 0,
+          "skipped": 6
+        },
+        {
+          "suite": "test/conformance/Targets.t.sol:ConformanceReferencePR2144Narrowed",
+          "passed": 0,
+          "failed": 0,
+          "skipped": 36
+        },
+        {
+          "suite": "test/conformance/Targets.t.sol:ConformanceSuiteSelfCheck",
+          "passed": 30,
+          "failed": 0,
+          "skipped": 6
+        },
+        {
+          "suite": "test/conformance/Targets.t.sol:ConformanceSuiteSelfCheckWithFee",
+          "passed": 30,
+          "failed": 0,
+          "skipped": 6
+        },
+        {
+          "suite": "test/conformance/Targets.t.sol:ConformanceVirtualsBase",
+          "passed": 0,
+          "failed": 0,
+          "skipped": 36
+        }
+      ]
+    },
+    "review": {
+      "rawLogSHA256": "c11a7cb40558f5576c2c7d50950a94bcacdafd049c0da61182ae73b36bea046c",
+      "passed": 40,
+      "failed": 0,
+      "skipped": 0,
+      "suites": [
+        {
+          "suite": "test/ReviewBoundary.t.sol:ReviewBnb",
+          "passed": 8,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/ReviewBoundary.t.sol:ReviewGrace",
+          "passed": 16,
+          "failed": 0,
+          "skipped": 0
+        },
+        {
+          "suite": "test/ReviewBoundary.t.sol:ReviewReference",
+          "passed": 16,
+          "failed": 0,
+          "skipped": 0
+        }
+      ]
+    }
+  },
+  "node": {
+    "ubuntu": {
+      "version": "22.24.0",
+      "distribution": "WSL Ubuntu x86_64",
+      "results": {
+        "judge-service": {
+          "tests": 349,
+          "pass": 349,
+          "fail": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "todo": 0,
+          "rawLogSHA256": "8aba908c393571159bc72ab0a9600f8e3b9e9ec5863af0291b2310b7dfb5891a"
+        },
+        "web": {
+          "tests": 148,
+          "pass": 148,
+          "fail": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "todo": 0,
+          "rawLogSHA256": "00df55a6dfe6b05eba6486b1c346241e1b2edd64fa01d148ae29ad4edc7b0ae5"
+        },
+        "kit": {
+          "tests": 45,
+          "pass": 45,
+          "fail": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "todo": 0,
+          "rawLogSHA256": "fa1610151bb248ba399d022ea85478efc1b51d5568d8a862b4de8b7015363482"
+        },
+        "mcp": {
+          "tests": 20,
+          "pass": 20,
+          "fail": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "todo": 0,
+          "rawLogSHA256": "e8abfc747fe000e30634cd5bd6b25ffad70025150521cfab5a7623e979cd01b5"
+        },
+        "agent": {
+          "tests": 75,
+          "pass": 75,
+          "fail": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "todo": 0,
+          "rawLogSHA256": "b95cd16546a675fdc99ad58c4e5d5db580fd055c7aac20e85df6a80bc9663168"
+        }
+      }
+    },
+    "windows": {
+      "version": "22.15.0",
+      "results": {
+        "judge-service": {
+          "tests": 349,
+          "pass": 348,
+          "fail": 1,
+          "skipped": 0,
+          "cancelled": 0,
+          "todo": 0,
+          "rawLogSHA256": "8f96fd2f01fe269eaec092e08b80de885b282f8c24daf1b1000b236bb4163862"
+        },
+        "web": {
+          "tests": 148,
+          "pass": 147,
+          "fail": 1,
+          "skipped": 0,
+          "cancelled": 0,
+          "todo": 0,
+          "rawLogSHA256": "3821c5ac77fa806616697a85ed65b7e65f23bf89658555acde8422a24c7fa070"
+        },
+        "kit": {
+          "tests": 45,
+          "pass": 45,
+          "fail": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "todo": 0,
+          "rawLogSHA256": "36d7d9c407287376eaee81c30c386beb0b0a9603de3bbd0c3f7a02a2b1a7d7ae"
+        },
+        "mcp": {
+          "tests": 20,
+          "pass": 20,
+          "fail": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "todo": 0,
+          "rawLogSHA256": "d3ba334fd34d870f38cecf47496495a62f782d322651629f8678b4fc56a14dfc"
+        },
+        "agent": {
+          "tests": 75,
+          "pass": 75,
+          "fail": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "todo": 0,
+          "rawLogSHA256": "0644ea3c3fd6797a90f47925eeb6d250d2ab0ea6a6227868c1d85fb3f842f426"
+        }
+      },
+      "failures": [
+        {
+          "path": "judge-service/test/bnb.test.js:169",
+          "cause": "/dev/null absent on Windows"
+        },
+        {
+          "path": "web/test/copy.test.mjs:77",
+          "cause": "POSIX true unavailable in default shell"
+        }
+      ]
+    }
+  },
+  "clockProbeSHA256": {
+    "ubuntu": "e410569d6d2b3e70c5835a8733908b934e9a10fc04a7fc5d72a199ec6a98b3f2",
+    "windows": "e410569d6d2b3e70c5835a8733908b934e9a10fc04a7fc5d72a199ec6a98b3f2"
+  },
+  "rvr": {
+    "environment": "Ubuntu Python 3.12.3",
+    "gate": "RVR_JUDGE_PROTOCOL_V0_PASS",
+    "namedCases": 31,
+    "semanticCases": 31,
+    "gateCases": 74,
+    "byteContractVectors": 5,
+    "test_exact_gate": "passed",
+    "rawAdapterLogSHA256": "3908cf608ad7176daecca284179d39190129338e99d5810f2cbc40fd5ea85868",
+    "rawTestLogSHA256": "3d5d62a79c4399cbebe35b051c840ff8d98b0ce7ab1247aea8fd222da9248d9f"
+  },
+  "domProbeSHA256": {
+    "ubuntu": "cdf837b5cefdab8efde83e9547bd8882631ff1ea13b77c0f291b98960ea7ecf5",
+    "windows": "cdf837b5cefdab8efde83e9547bd8882631ff1ea13b77c0f291b98960ea7ecf5"
+  }
+}

@@ -1,0 +1,426 @@
+Compiling 1 files with Solc 0.8.28
+Solc 0.8.28 finished in 6.09s
+Compiler run successful!
+
+Ran 16 tests for test/ReviewBoundary.t.sol:ReviewReference
+[PASS] test_Review_Direct_No_After() (gas: 398454)
+Logs:
+  deadline: 1800086400
+  at: 1800086401
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Direct_No_At() (gas: 398499)
+Logs:
+  deadline: 1800086400
+  at: 1800086400
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Direct_No_Before() (gas: 559119)
+Logs:
+  deadline: 1800086400
+  at: 1800086399
+  final: 4
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 1
+
+[PASS] test_Review_Direct_No_RefundFirst() (gas: 385480)
+Logs:
+  deadline: 1800086400
+  at: 1800086400
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Direct_Yes_After() (gas: 398466)
+Logs:
+  deadline: 1800086400
+  at: 1800086401
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Direct_Yes_At() (gas: 398488)
+Logs:
+  deadline: 1800086400
+  at: 1800086400
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Direct_Yes_Before() (gas: 586417)
+Logs:
+  deadline: 1800086400
+  at: 1800086399
+  final: 3
+  returned: 0
+  paid: 5000000
+  held: 0
+  recorded: 1
+
+[PASS] test_Review_Direct_Yes_RefundFirst() (gas: 385450)
+Logs:
+  deadline: 1800086400
+  at: 1800086400
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Relay_No_After() (gas: 395710)
+Logs:
+  deadline: 1800086400
+  at: 1800086401
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Relay_No_At() (gas: 395798)
+Logs:
+  deadline: 1800086400
+  at: 1800086400
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Relay_No_Before() (gas: 556422)
+Logs:
+  deadline: 1800086400
+  at: 1800086399
+  final: 4
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 1
+
+[PASS] test_Review_Relay_No_RefundFirst() (gas: 382740)
+Logs:
+  deadline: 1800086400
+  at: 1800086400
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Relay_Yes_After() (gas: 395768)
+Logs:
+  deadline: 1800086400
+  at: 1800086401
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Relay_Yes_At() (gas: 395722)
+Logs:
+  deadline: 1800086400
+  at: 1800086400
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Relay_Yes_Before() (gas: 583652)
+Logs:
+  deadline: 1800086400
+  at: 1800086399
+  final: 3
+  returned: 0
+  paid: 5000000
+  held: 0
+  recorded: 1
+
+[PASS] test_Review_Relay_Yes_RefundFirst() (gas: 382686)
+Logs:
+  deadline: 1800086400
+  at: 1800086400
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+Suite result: ok. 16 passed; 0 failed; 0 skipped; finished in 10.30ms (10.78ms CPU time)
+
+Ran 8 tests for test/ReviewBoundary.t.sol:ReviewBnb
+[PASS] test_Review_Router_No_After() (gas: 516461)
+Logs:
+  deadline: 1700604800
+  at: 1700604801
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+
+[PASS] test_Review_Router_No_At() (gas: 516481)
+Logs:
+  deadline: 1700604800
+  at: 1700604800
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+
+[PASS] test_Review_Router_No_Before() (gas: 513745)
+Logs:
+  deadline: 1700604800
+  at: 1700604799
+  final: 4
+  returned: 5000000
+  paid: 0
+  held: 0
+
+[PASS] test_Review_Router_No_RefundFirst() (gas: 503693)
+Logs:
+  deadline: 1700604800
+  at: 1700604800
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+
+[PASS] test_Review_Router_Yes_After() (gas: 516490)
+Logs:
+  deadline: 1700604800
+  at: 1700604801
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+
+[PASS] test_Review_Router_Yes_At() (gas: 516555)
+Logs:
+  deadline: 1700604800
+  at: 1700604800
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+
+[PASS] test_Review_Router_Yes_Before() (gas: 536288)
+Logs:
+  deadline: 1700604800
+  at: 1700604799
+  final: 3
+  returned: 0
+  paid: 5000000
+  held: 0
+
+[PASS] test_Review_Router_Yes_RefundFirst() (gas: 503789)
+Logs:
+  deadline: 1700604800
+  at: 1700604800
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+
+Suite result: ok. 8 passed; 0 failed; 0 skipped; finished in 10.40ms (8.61ms CPU time)
+
+Ran 16 tests for test/ReviewBoundary.t.sol:ReviewGrace
+[PASS] test_Review_Direct_No_After() (gas: 357518)
+Logs:
+  deadline: 1800090000
+  at: 1800090001
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Direct_No_At() (gas: 357497)
+Logs:
+  deadline: 1800090000
+  at: 1800090000
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Direct_No_Before() (gas: 515983)
+Logs:
+  deadline: 1800090000
+  at: 1800089999
+  final: 4
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 1
+
+[PASS] test_Review_Direct_No_RefundFirst() (gas: 342811)
+Logs:
+  deadline: 1800090000
+  at: 1800090000
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Direct_Yes_After() (gas: 357442)
+Logs:
+  deadline: 1800090000
+  at: 1800090001
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Direct_Yes_At() (gas: 357508)
+Logs:
+  deadline: 1800090000
+  at: 1800090000
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Direct_Yes_Before() (gas: 543632)
+Logs:
+  deadline: 1800090000
+  at: 1800089999
+  final: 3
+  returned: 0
+  paid: 5000000
+  held: 0
+  recorded: 1
+
+[PASS] test_Review_Direct_Yes_RefundFirst() (gas: 342781)
+Logs:
+  deadline: 1800090000
+  at: 1800090000
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Relay_No_After() (gas: 356881)
+Logs:
+  deadline: 1800090000
+  at: 1800090001
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Relay_No_At() (gas: 356902)
+Logs:
+  deadline: 1800090000
+  at: 1800090000
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Relay_No_Before() (gas: 515370)
+Logs:
+  deadline: 1800090000
+  at: 1800089999
+  final: 4
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 1
+
+[PASS] test_Review_Relay_No_RefundFirst() (gas: 342155)
+Logs:
+  deadline: 1800090000
+  at: 1800090000
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Relay_Yes_After() (gas: 356850)
+Logs:
+  deadline: 1800090000
+  at: 1800090001
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Relay_Yes_At() (gas: 356848)
+Logs:
+  deadline: 1800090000
+  at: 1800090000
+  afterRefusal: 2
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+[PASS] test_Review_Relay_Yes_Before() (gas: 543062)
+Logs:
+  deadline: 1800090000
+  at: 1800089999
+  final: 3
+  returned: 0
+  paid: 5000000
+  held: 0
+  recorded: 1
+
+[PASS] test_Review_Relay_Yes_RefundFirst() (gas: 342167)
+Logs:
+  deadline: 1800090000
+  at: 1800090000
+  final: 5
+  returned: 5000000
+  paid: 0
+  held: 0
+  recorded: 0
+
+Suite result: ok. 16 passed; 0 failed; 0 skipped; finished in 10.46ms (15.23ms CPU time)
+
+Ran 3 test suites in 16.42ms (31.16ms CPU time): 40 tests passed, 0 failed, 0 skipped (40 total tests)

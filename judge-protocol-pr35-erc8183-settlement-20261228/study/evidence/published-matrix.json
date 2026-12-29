@@ -1,0 +1,118 @@
+{
+  "scope": "Counts transcribed from the PR table. No deployment replay or independent eight-target comparison.",
+  "url": "https://github.com/vijaygopalbalasa/judge-protocol/blob/c5640848bc48b12106c07ac2f2cca6b0f98f461c/docs/conformance-matrix.md#L37-L49",
+  "columns": [
+    {
+      "column": "ERC reference code",
+      "deadline": "expiredAt",
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "fail"
+      ]
+    },
+    {
+      "column": "Circle, Arc testnet",
+      "deadline": "expiredAt",
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "fail"
+      ]
+    },
+    {
+      "column": "ArcBounty, Arc mainnet",
+      "deadline": "expiredAt",
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "fail"
+      ]
+    },
+    {
+      "column": "G2 Jobs, Arc mainnet",
+      "deadline": "submission + review window",
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "fail",
+        "pass"
+      ]
+    },
+    {
+      "column": "Virtuals V3, Base",
+      "deadline": "expiredAt + 15 minutes",
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "fail"
+      ]
+    },
+    {
+      "column": "ERC reference code as proposed in ethereum/ERCs#2144",
+      "deadline": "expiredAt",
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "fail"
+      ]
+    },
+    {
+      "column": "the same PR narrowed to the expectedBudget check (56c28eb)",
+      "deadline": "expiredAt",
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "fail"
+      ]
+    },
+    {
+      "column": "erc-8183/base-contracts at 142e669",
+      "deadline": "expiredAt + 1 hour",
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "fail"
+      ]
+    }
+  ],
+  "checkNames": [
+    "complete works one second before settleBy",
+    "complete reverts at settleBy",
+    "reject of submitted work reverts at settleBy",
+    "claimRefund of submitted work reverts one second before settleBy",
+    "claimRefund of submitted work succeeds at settleBy",
+    "complete and claimRefund in one block at settleBy: either order ends the same way"
+  ],
+  "failCounts": [
+    0,
+    8,
+    7,
+    0,
+    1,
+    7
+  ]
+}

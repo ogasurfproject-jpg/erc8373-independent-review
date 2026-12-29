@@ -1,0 +1,70 @@
+[
+  {
+    "seconds": 61,
+    "button": "Ask the judge to rule now",
+    "getResult": "pending",
+    "status": "Submitted"
+  },
+  {
+    "seconds": 60,
+    "button": "Ask the judge to rule now",
+    "getResult": "expired",
+    "status": "Submitted",
+    "answer": {
+      "jobId": 983070,
+      "result": "expired",
+      "writes": 0
+    },
+    "stillEnabled": true
+  },
+  {
+    "seconds": 31,
+    "button": "Ask the judge to rule now",
+    "getResult": "expired",
+    "status": "Submitted",
+    "answer": {
+      "jobId": 983041,
+      "result": "expired",
+      "writes": 0
+    },
+    "stillEnabled": true
+  },
+  {
+    "seconds": 30,
+    "button": "Ask the judge to rule now",
+    "getResult": "expired",
+    "status": "Submitted",
+    "answer": {
+      "jobId": 983040,
+      "result": "expired",
+      "writes": 0
+    },
+    "stillEnabled": true
+  },
+  {
+    "seconds": 1,
+    "button": "Ask the judge to rule now",
+    "getResult": "expired",
+    "status": "Submitted",
+    "answer": {
+      "jobId": 983011,
+      "result": "expired",
+      "writes": 0
+    },
+    "stillEnabled": true
+  },
+  {
+    "seconds": 0,
+    "button": null,
+    "getResult": "expired",
+    "status": "Submitted",
+    "refundText": true
+  },
+  {
+    "seconds": -1,
+    "button": null,
+    "getResult": "expired",
+    "status": "Submitted",
+    "refundText": true
+  }
+]
