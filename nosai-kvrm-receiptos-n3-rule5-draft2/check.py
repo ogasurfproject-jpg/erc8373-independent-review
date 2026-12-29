@@ -9,6 +9,7 @@ import os
 import shutil
 import subprocess
 import sys
+import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.dont_write_bytecode = True
@@ -101,6 +102,19 @@ def main():
         say(code == 0 and json.loads(out)["reasonCode"] == "RECEIPT_MISMATCH", "F under the original claim: the %s reader stops at rule 4" % name)
         code, out = run(reader, f)
         say(code == 0 and json.loads(out)["reasonCode"] == "CONFIG_BINDING_MISMATCH", "F under its own claim: the %s reader stops at rule 5" % name)
+
+    # The length counts too. C with one figure changed: the receipt and its digest stay, and only the byteLength of the receipt says 2549.
+    told, one_more = data(case["C"][2]), None
+    if told.count(b'"byteLength":"2548"') == 1:
+        one_more = told.replace(b'"byteLength":"2548"', b'"byteLength":"2549"')
+    with tempfile.TemporaryDirectory() as d:
+        path = os.path.join(d, "evidence.json")
+        with open(path, "wb") as out:
+            out.write(one_more or b"")
+        for name, reader in readers.items():
+            code, got = run(reader, case["C"][:2] + [path] + case["C"][3:])
+            say(one_more is not None and code == 3 and json.loads(got) == {"transfer": "damaged", "member": "receipt", "differs": ["byteLength"]},
+                "C with a receipt length one too high: the %s reader stops at rule 1 and gives no verdict" % name)
     print("%s" % ("all of it holds" if not bad else "%d of these do not hold" % len(bad)))
     return 1 if bad else 0
 
